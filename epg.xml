@@ -21,459 +21,511 @@
   <channel id="starz-stz9">
     <display-name>STARZ Encore (STZ9)</display-name>
   </channel>
-  <programme start="20261128045200 +0100" stop="20261128060800 +0100" channel="starz-stz1">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261128060800 +0100" stop="20261128072100 +0100" channel="starz-stz1">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261128072100 +0100" stop="20261128081000 +0100" channel="starz-stz1">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20261128081000 +0100" stop="20261128092400 +0100" channel="starz-stz1">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261128092400 +0100" stop="20261128105800 +0100" channel="starz-stz1">
-    <title lang="en">Serendipity</title>
-    <desc lang="en">A chance meeting leads Jonathan and Sara to trust fate. Years later, they remain unable to forget each other despite new lives and commitments.</desc>
-  </programme>
-  <programme start="20261128105800 +0100" stop="20261128121500 +0100" channel="starz-stz1">
-    <title lang="en">Adam Sandler's Eight Crazy Nights</title>
-    <desc lang="en">A local troublemaker spends Hanukkah dodging consequences, clashing with townspeople, and stumbling toward redemption.</desc>
-  </programme>
-  <programme start="20261128121500 +0100" stop="20261128135000 +0100" channel="starz-stz1">
-    <title lang="en">Black Nativity</title>
-    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
-  </programme>
-  <programme start="20261128135000 +0100" stop="20261128152000 +0100" channel="starz-stz1">
-    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
-    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
-  </programme>
-  <programme start="20261128152000 +0100" stop="20261128173100 +0100" channel="starz-stz1">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261128173100 +0100" stop="20261128182000 +0100" channel="starz-stz1">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20261128182000 +0100" stop="20261128193500 +0100" channel="starz-stz1">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261128193500 +0100" stop="20261128202400 +0100" channel="starz-stz1">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20261128202400 +0100" stop="20261128220000 +0100" channel="starz-stz1">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
-  </programme>
-  <programme start="20261128220000 +0100" stop="20261128231600 +0100" channel="starz-stz1">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261128231600 +0100" stop="20261129000500 +0100" channel="starz-stz1">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20261129000500 +0100" stop="20261129021500 +0100" channel="starz-stz1">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261129021500 +0100" stop="20261129033100 +0100" channel="starz-stz1">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261129033100 +0100" stop="20261129052000 +0100" channel="starz-stz1">
-    <title lang="en">A Bad Moms Christmas</title>
-    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
-  </programme>
   <programme start="20261129052000 +0100" stop="20261129063600 +0100" channel="starz-stz1">
     <title lang="en">S2 E10 - Twelfth Night</title>
     <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
   </programme>
-  <programme start="20261128050800 +0100" stop="20261128064800 +0100" channel="starz-stz3">
-    <title lang="en">Premium</title>
-    <desc lang="en">Cool, a struggling actor, tries to win back his ex-fiancée before her wedding, learning the biggest role of his life may change everything.</desc>
+  <programme start="20261129063600 +0100" stop="20261129072500 +0100" channel="starz-stz1">
+    <title lang="en">S1 E10 - Hard Exit</title>
+    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
   </programme>
-  <programme start="20261128064800 +0100" stop="20261128081200 +0100" channel="starz-stz3">
-    <title lang="en">Saturday Church</title>
-    <desc lang="en">A 14 year-old struggling with gender identity and religion begins to use fantasy to escape life in the inner city and find passion in the process.</desc>
+  <programme start="20261129072500 +0100" stop="20261129084100 +0100" channel="starz-stz1">
+    <title lang="en">S2 E10 - Twelfth Night</title>
+    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
   </programme>
-  <programme start="20261128081200 +0100" stop="20261128102400 +0100" channel="starz-stz3">
-    <title lang="en">The Last Face</title>
-    <desc lang="en">A charming Spanish doctor and a compassionate relief worker must balance their new love for each other with their passion for the work they are doing.</desc>
+  <programme start="20261129084100 +0100" stop="20261129100800 +0100" channel="starz-stz1">
+    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
+    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
   </programme>
-  <programme start="20261128102400 +0100" stop="20261128120300 +0100" channel="starz-stz3">
-    <title lang="en">First Sunday</title>
-    <desc lang="en">Two desperate men try to rob a church, but when the money disappears, they hold the congregation hostage to find out who stole it first.</desc>
+  <programme start="20261129100800 +0100" stop="20261129114000 +0100" channel="starz-stz1">
+    <title lang="en">Mo' Money</title>
+    <desc lang="en">A con man falls for sexy credit card company executive and gets a job at her company - but soon he and his brother are mixed up in an elaborate scam.</desc>
   </programme>
-  <programme start="20261128120300 +0100" stop="20261128134800 +0100" channel="starz-stz3">
-    <title lang="en">The Bounce Back</title>
-    <desc lang="en">A relationship guru finds himself falling for an attractive licensed therapist who questions his methods and disagrees with his theories on love.</desc>
+  <programme start="20261129114000 +0100" stop="20261129135000 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
   </programme>
-  <programme start="20261128134800 +0100" stop="20261128153100 +0100" channel="starz-stz3">
-    <title lang="en">The Details</title>
-    <desc lang="en">When a family of raccoons discover Jeff and Nealy's backyard, the pest problem causes a chain reaction of domestic mayhem.</desc>
+  <programme start="20261129135000 +0100" stop="20261129162600 +0100" channel="starz-stz1">
+    <title lang="en">Ray</title>
+    <desc lang="en">Blind since childhood, Ray Charles overcomes poverty, hardship and addiction, becoming an American music legend in the process.</desc>
   </programme>
-  <programme start="20261128153100 +0100" stop="20261128172900 +0100" channel="starz-stz3">
-    <title lang="en">What Men Want</title>
-    <desc lang="en">After gaining the ability to hear men’s thoughts, sports agent Ali uses her new power to outplay her coworkers and chase chase a superstar client.</desc>
+  <programme start="20261129162600 +0100" stop="20261129171500 +0100" channel="starz-stz1">
+    <title lang="en">S1 E10 - Hard Exit</title>
+    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
   </programme>
-  <programme start="20261128172900 +0100" stop="20261128194100 +0100" channel="starz-stz3">
-    <title lang="en">The Last Face</title>
-    <desc lang="en">A charming Spanish doctor and a compassionate relief worker must balance their new love for each other with their passion for the work they are doing.</desc>
+  <programme start="20261129171500 +0100" stop="20261129183000 +0100" channel="starz-stz1">
+    <title lang="en">S2 E10 - Twelfth Night</title>
+    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
   </programme>
-  <programme start="20261128194100 +0100" stop="20261128212600 +0100" channel="starz-stz3">
-    <title lang="en">The Bounce Back</title>
-    <desc lang="en">A relationship guru finds himself falling for an attractive licensed therapist who questions his methods and disagrees with his theories on love.</desc>
+  <programme start="20261129183000 +0100" stop="20261129203000 +0100" channel="starz-stz1">
+    <title lang="en">This Christmas</title>
+    <desc lang="en">When the Whitfields reunite for Christmas, secrets emerge and relationships are tested as they rediscover the meaning of family.</desc>
   </programme>
-  <programme start="20261128212600 +0100" stop="20261128230500 +0100" channel="starz-stz3">
-    <title lang="en">First Sunday</title>
-    <desc lang="en">Two desperate men try to rob a church, but when the money disappears, they hold the congregation hostage to find out who stole it first.</desc>
+  <programme start="20261129203000 +0100" stop="20261129212100 +0100" channel="starz-stz1">
+    <title lang="en">S1 E1 - Clean Entry</title>
+    <desc lang="en">After a fatal decision costs him his career, Hondo Harrelson gets one shot at redemption: build a brand-new S.W.A.T. unit from LA's overlooked talent.</desc>
   </programme>
-  <programme start="20261128230500 +0100" stop="20261129004800 +0100" channel="starz-stz3">
-    <title lang="en">The Details</title>
-    <desc lang="en">When a family of raccoons discover Jeff and Nealy's backyard, the pest problem causes a chain reaction of domestic mayhem.</desc>
+  <programme start="20261129212100 +0100" stop="20261129221100 +0100" channel="starz-stz1">
+    <title lang="en">S1 E2 - Take the Shot</title>
+    <desc lang="en">Taking point as Scout for the first time, Malik faces an impossible call; one that will haunt him, and the squad, long after the smoke clears.</desc>
   </programme>
-  <programme start="20261129004800 +0100" stop="20261129030000 +0100" channel="starz-stz3">
-    <title lang="en">The Last Face</title>
-    <desc lang="en">A charming Spanish doctor and a compassionate relief worker must balance their new love for each other with their passion for the work they are doing.</desc>
+  <programme start="20261129221100 +0100" stop="20261129230100 +0100" channel="starz-stz1">
+    <title lang="en">S1 E3 - Burn Zone</title>
+    <desc lang="en">When a decision Hondo made comes back to bite him, he realizes someone close to him may already know more than they're letting on.</desc>
   </programme>
-  <programme start="20261129030000 +0100" stop="20261129045800 +0100" channel="starz-stz3">
-    <title lang="en">What Men Want</title>
-    <desc lang="en">After gaining the ability to hear men’s thoughts, sports agent Ali uses her new power to outplay her coworkers and chase chase a superstar client.</desc>
+  <programme start="20261129230100 +0100" stop="20261129235100 +0100" channel="starz-stz1">
+    <title lang="en">S1 E4 - Get Clear</title>
+    <desc lang="en">Called before a Force Review Board after a chaotic ICE raid, Hondo uncovers footage that changes everything he thought he knew about his squad.</desc>
+  </programme>
+  <programme start="20261129235100 +0100" stop="20261130004000 +0100" channel="starz-stz1">
+    <title lang="en">S1 E5 - Molotov Cocktail Attire</title>
+    <desc lang="en">The Exiles race to protect a targeted dignitary at a gala. Malik's growing web of secrets puts him on a collision course with the rest of the team.</desc>
+  </programme>
+  <programme start="20261130004000 +0100" stop="20261130013000 +0100" channel="starz-stz1">
+    <title lang="en">S1 E6 - Hate Crime</title>
+    <desc lang="en">Pulled back undercover by the FBI, Jude infiltrates a white supremacist crew, forcing the Exiles to question if they can still trust him.</desc>
+  </programme>
+  <programme start="20261130013000 +0100" stop="20261130022000 +0100" channel="starz-stz1">
+    <title lang="en">S1 E7 - The Project</title>
+    <desc lang="en">Malik's abrupt transfer sends shockwaves through the squad, but only Hondo and Ethan know just how deep undercover he's about to go.</desc>
+  </programme>
+  <programme start="20261130022000 +0100" stop="20261130031000 +0100" channel="starz-stz1">
+    <title lang="en">S1 E8 - Edgemont</title>
+    <desc lang="en">A school lockdown turns personal when an AI-radicalized student targets his old campus. The Exiles realize the real threat may be wearing a badge.</desc>
+  </programme>
+  <programme start="20261130031000 +0100" stop="20261130040000 +0100" channel="starz-stz1">
+    <title lang="en">S1 E9 - The Vault</title>
+    <desc lang="en">Hondo is pulled into an off-the-books mission after a conspiracy surfaces. As the Exiles close in on the truth, the line between ally and enemy blurs.</desc>
+  </programme>
+  <programme start="20261130040000 +0100" stop="20261130045000 +0100" channel="starz-stz1">
+    <title lang="en">S1 E10 - Hard Exit</title>
+    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
+  </programme>
+  <programme start="20261130045000 +0100" stop="20261130060600 +0100" channel="starz-stz1">
+    <title lang="en">S2 E10 - Twelfth Night</title>
+    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
   </programme>
   <programme start="20261129045800 +0100" stop="20261129063700 +0100" channel="starz-stz3">
     <title lang="en">First Sunday</title>
     <desc lang="en">Two desperate men try to rob a church, but when the money disappears, they hold the congregation hostage to find out who stole it first.</desc>
   </programme>
-  <programme start="20261128055400 +0100" stop="20261128072400 +0100" channel="starz-stz5">
-    <title lang="en">Ingenious</title>
-    <desc lang="en">Matt and Sam chase a life-changing idea, lose everything, and discover that rock bottom sparks their most brilliant plan yet.</desc>
+  <programme start="20261129063700 +0100" stop="20261129075600 +0100" channel="starz-stz3">
+    <title lang="en">After Sex</title>
+    <desc lang="en">What do we talk about when sex is over? Eight couples face pleasure, anger, confusion, regret and laughter in intimacy’s emotional aftermath.</desc>
   </programme>
-  <programme start="20261128072400 +0100" stop="20261128090900 +0100" channel="starz-stz5">
-    <title lang="en">Coffee Wars</title>
-    <desc lang="en">A vegan barista competes on a global stage at the World Barista Championship.</desc>
+  <programme start="20261129075600 +0100" stop="20261129094300 +0100" channel="starz-stz3">
+    <title lang="en">Mindhunters</title>
+    <desc lang="en">Young FBI profilers train on a remote island, but when deaths occur, they realize one of them has become a killer - and escape may be impossible.</desc>
   </programme>
-  <programme start="20261128090900 +0100" stop="20261128105400 +0100" channel="starz-stz5">
-    <title lang="en">The Vow</title>
-    <desc lang="en">A young married woman loses her memory after a car crash - can her disconsolate husband convince his wife to fall in love with him all over again?</desc>
+  <programme start="20261129094300 +0100" stop="20261129112800 +0100" channel="starz-stz3">
+    <title lang="en">The Bounce Back</title>
+    <desc lang="en">A relationship guru finds himself falling for an attractive licensed therapist who questions his methods and disagrees with his theories on love.</desc>
   </programme>
-  <programme start="20261128105400 +0100" stop="20261128122700 +0100" channel="starz-stz5">
-    <title lang="en">Singing In My Sleep</title>
-    <desc lang="en">A talented teen songwriter grapples with her late father's musical legacy, confronting his absence as the 20th anniversary of his debut album looms.</desc>
+  <programme start="20261129112800 +0100" stop="20261129130100 +0100" channel="starz-stz3">
+    <title lang="en">John Henry</title>
+    <desc lang="en">An ex-gang member seeks peace, but when two immigrant kids flee his old crew, he must face his past or stay in the shadows.</desc>
   </programme>
-  <programme start="20261128122700 +0100" stop="20261128140100 +0100" channel="starz-stz5">
-    <title lang="en">The Benefactor</title>
-    <desc lang="en">Consumed by guilt over the accidental death of a couple, an eccentric Philadelphia philanthropist provides financial assistance to their daughter.</desc>
+  <programme start="20261129130100 +0100" stop="20261129150300 +0100" channel="starz-stz3">
+    <title lang="en">Idlewild</title>
+    <desc lang="en">A musical set in the Prohibition-era American South, where a performer and his piano player contend with gangsters who have their eyes on the club.</desc>
   </programme>
-  <programme start="20261128140100 +0100" stop="20261128154600 +0100" channel="starz-stz5">
-    <title lang="en">Wonderland</title>
-    <desc lang="en">On July 1, 1981, LAPD found a grisly quadruple murder on Wonderland Avenue. Two stories surfaced, both involving legendary porn actor John Holmes.</desc>
+  <programme start="20261129150300 +0100" stop="20261129165000 +0100" channel="starz-stz3">
+    <title lang="en">Mindhunters</title>
+    <desc lang="en">Young FBI profilers train on a remote island, but when deaths occur, they realize one of them has become a killer - and escape may be impossible.</desc>
   </programme>
-  <programme start="20261128154600 +0100" stop="20261128173600 +0100" channel="starz-stz5">
-    <title lang="en">All I See Is You</title>
-    <desc lang="en">Blind since childhood, Gina depends on her husband James. After regaining her sight, she begins to uncover disturbing truths about their marriage.</desc>
+  <programme start="20261129165000 +0100" stop="20261129182600 +0100" channel="starz-stz3">
+    <title lang="en">The Call</title>
+    <desc lang="en">Worlds collide when a 911 operator takes a call from an abducted teenage girl. The operator must confront a killer from her own past to save the girl.</desc>
   </programme>
-  <programme start="20261128173600 +0100" stop="20261128192100 +0100" channel="starz-stz5">
-    <title lang="en">Coffee Wars</title>
-    <desc lang="en">A vegan barista competes on a global stage at the World Barista Championship.</desc>
+  <programme start="20261129182600 +0100" stop="20261129200200 +0100" channel="starz-stz3">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
   </programme>
-  <programme start="20261128192100 +0100" stop="20261128205500 +0100" channel="starz-stz5">
-    <title lang="en">The Benefactor</title>
-    <desc lang="en">Consumed by guilt over the accidental death of a couple, an eccentric Philadelphia philanthropist provides financial assistance to their daughter.</desc>
+  <programme start="20261129200200 +0100" stop="20261129220400 +0100" channel="starz-stz3">
+    <title lang="en">Idlewild</title>
+    <desc lang="en">A musical set in the Prohibition-era American South, where a performer and his piano player contend with gangsters who have their eyes on the club.</desc>
   </programme>
-  <programme start="20261128205500 +0100" stop="20261128225100 +0100" channel="starz-stz5">
-    <title lang="en">American Heart</title>
-    <desc lang="en">A tough ex-convict is reunited with his homeless, street-wise teenage son, and they must struggle to rebuild their lives together.</desc>
+  <programme start="20261129220400 +0100" stop="20261129233700 +0100" channel="starz-stz3">
+    <title lang="en">John Henry</title>
+    <desc lang="en">An ex-gang member seeks peace, but when two immigrant kids flee his old crew, he must face his past or stay in the shadows.</desc>
   </programme>
-  <programme start="20261128225100 +0100" stop="20261129002400 +0100" channel="starz-stz5">
-    <title lang="en">Singing In My Sleep</title>
-    <desc lang="en">A talented teen songwriter grapples with her late father's musical legacy, confronting his absence as the 20th anniversary of his debut album looms.</desc>
+  <programme start="20261129233700 +0100" stop="20261130012400 +0100" channel="starz-stz3">
+    <title lang="en">Mindhunters</title>
+    <desc lang="en">Young FBI profilers train on a remote island, but when deaths occur, they realize one of them has become a killer - and escape may be impossible.</desc>
   </programme>
-  <programme start="20261129002400 +0100" stop="20261129021600 +0100" channel="starz-stz5">
-    <title lang="en">A Brilliant Young Mind</title>
-    <desc lang="en">A socially awkward math prodigy builds confidence and friendships after he is recruited onto the British team at the International Math Olympiad.</desc>
+  <programme start="20261130012400 +0100" stop="20261130030000 +0100" channel="starz-stz3">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
   </programme>
-  <programme start="20261129021600 +0100" stop="20261129040100 +0100" channel="starz-stz5">
-    <title lang="en">Wonderland</title>
-    <desc lang="en">On July 1, 1981, LAPD found a grisly quadruple murder on Wonderland Avenue. Two stories surfaced, both involving legendary porn actor John Holmes.</desc>
+  <programme start="20261130030000 +0100" stop="20261130043500 +0100" channel="starz-stz3">
+    <title lang="en">The Call</title>
+    <desc lang="en">Worlds collide when a 911 operator takes a call from an abducted teenage girl. The operator must confront a killer from her own past to save the girl.</desc>
   </programme>
-  <programme start="20261129040100 +0100" stop="20261129055700 +0100" channel="starz-stz5">
-    <title lang="en">American Heart</title>
-    <desc lang="en">A tough ex-convict is reunited with his homeless, street-wise teenage son, and they must struggle to rebuild their lives together.</desc>
+  <programme start="20261130043500 +0100" stop="20261130060800 +0100" channel="starz-stz3">
+    <title lang="en">John Henry</title>
+    <desc lang="en">An ex-gang member seeks peace, but when two immigrant kids flee his old crew, he must face his past or stay in the shadows.</desc>
   </programme>
   <programme start="20261129055700 +0100" stop="20261129073500 +0100" channel="starz-stz5">
     <title lang="en">One More Time</title>
     <desc lang="en">A struggling singer moves back home, only to find her father plotting a comeback. Their clashing ambitions set them on a collision course.</desc>
   </programme>
-  <programme start="20261128045200 +0100" stop="20261128060800 +0100" channel="starz-stz6">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
+  <programme start="20261129073500 +0100" stop="20261129091600 +0100" channel="starz-stz5">
+    <title lang="en">The Disappearance Of Alice Creed</title>
+    <desc lang="en">Two kidnappers have the tables turned on them when their victim plants seeds of mistrust in their minds.</desc>
   </programme>
-  <programme start="20261128060800 +0100" stop="20261128072100 +0100" channel="starz-stz6">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
+  <programme start="20261129091600 +0100" stop="20261129105700 +0100" channel="starz-stz5">
+    <title lang="en">There's Something In The Barn</title>
+    <desc lang="en">A family inherits a remote Norwegian estate, unaware a deadly barn elf lurks there, ready to defend its land from outsiders.</desc>
   </programme>
-  <programme start="20261128072100 +0100" stop="20261128081000 +0100" channel="starz-stz6">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
+  <programme start="20261129105700 +0100" stop="20261129123200 +0100" channel="starz-stz5">
+    <title lang="en">The Parts You Lose</title>
+    <desc lang="en">A fugitive forms an unlikely bond with a deaf child when he takes refuge in an abandoned barn on the boy's family's farm.</desc>
   </programme>
-  <programme start="20261128081000 +0100" stop="20261128092400 +0100" channel="starz-stz6">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
+  <programme start="20261129123200 +0100" stop="20261129140300 +0100" channel="starz-stz5">
+    <title lang="en">Peacock</title>
+    <desc lang="en">After a train accident exposes his secluded life, a quiet Nebraska bank clerk struggles to keep a deeply hidden secret from his small town.</desc>
   </programme>
-  <programme start="20261128092400 +0100" stop="20261128105800 +0100" channel="starz-stz6">
-    <title lang="en">Serendipity</title>
-    <desc lang="en">A chance meeting leads Jonathan and Sara to trust fate. Years later, they remain unable to forget each other despite new lives and commitments.</desc>
+  <programme start="20261129140300 +0100" stop="20261129154100 +0100" channel="starz-stz5">
+    <title lang="en">Empire Waist</title>
+    <desc lang="en">Lenore hides her love for fashion to avoid bullying. With support from her dad, best friend, and teacher, she finds the courage to be herself.</desc>
   </programme>
-  <programme start="20261128105800 +0100" stop="20261128121500 +0100" channel="starz-stz6">
-    <title lang="en">Adam Sandler's Eight Crazy Nights</title>
-    <desc lang="en">A local troublemaker spends Hanukkah dodging consequences, clashing with townspeople, and stumbling toward redemption.</desc>
+  <programme start="20261129154100 +0100" stop="20261129175500 +0100" channel="starz-stz5">
+    <title lang="en">The Promise</title>
+    <desc lang="en">In 1914, two men compete for Ana’s love as the Ottoman Empire falls. Their shared Armenian roots force them to unite to survive the chaos.</desc>
   </programme>
-  <programme start="20261128121500 +0100" stop="20261128135000 +0100" channel="starz-stz6">
-    <title lang="en">Black Nativity</title>
-    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
+  <programme start="20261129175500 +0100" stop="20261129193600 +0100" channel="starz-stz5">
+    <title lang="en">The Disappearance Of Alice Creed</title>
+    <desc lang="en">Two kidnappers have the tables turned on them when their victim plants seeds of mistrust in their minds.</desc>
   </programme>
-  <programme start="20261128135000 +0100" stop="20261128152000 +0100" channel="starz-stz6">
-    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
-    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
+  <programme start="20261129193600 +0100" stop="20261129212600 +0100" channel="starz-stz5">
+    <title lang="en">Cosmopolis</title>
+    <desc lang="en">A billionaire’s cross‑town limo trip becomes a surreal odyssey of riots, strange encounters, and financial ruin as his ordered life begins to implode.</desc>
   </programme>
-  <programme start="20261128152000 +0100" stop="20261128173100 +0100" channel="starz-stz6">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  <programme start="20261129212600 +0100" stop="20261129230700 +0100" channel="starz-stz5">
+    <title lang="en">There's Something In The Barn</title>
+    <desc lang="en">A family inherits a remote Norwegian estate, unaware a deadly barn elf lurks there, ready to defend its land from outsiders.</desc>
   </programme>
-  <programme start="20261128173100 +0100" stop="20261128182000 +0100" channel="starz-stz6">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
+  <programme start="20261129230700 +0100" stop="20261130010100 +0100" channel="starz-stz5">
+    <title lang="en">Damsel</title>
+    <desc lang="en">It's the Wild West, circa 1870. Samuel Alabaster, an affluent pioneer, ventures across the American frontier to marry the love of his life, Penelope.</desc>
   </programme>
-  <programme start="20261128182000 +0100" stop="20261128193500 +0100" channel="starz-stz6">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
+  <programme start="20261130010100 +0100" stop="20261130023200 +0100" channel="starz-stz5">
+    <title lang="en">Peacock</title>
+    <desc lang="en">After a train accident exposes his secluded life, a quiet Nebraska bank clerk struggles to keep a deeply hidden secret from his small town.</desc>
   </programme>
-  <programme start="20261128193500 +0100" stop="20261128202400 +0100" channel="starz-stz6">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
+  <programme start="20261130023200 +0100" stop="20261130040100 +0100" channel="starz-stz5">
+    <title lang="en">Permanent Midnight</title>
+    <desc lang="en">The true story of a successful television writer who keeps making hits during a haunting, darkly comic descent into a $6000 per week heroin addiction.</desc>
   </programme>
-  <programme start="20261128202400 +0100" stop="20261128220000 +0100" channel="starz-stz6">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
+  <programme start="20261130040100 +0100" stop="20261130055100 +0100" channel="starz-stz5">
+    <title lang="en">Cosmopolis</title>
+    <desc lang="en">A billionaire’s cross‑town limo trip becomes a surreal odyssey of riots, strange encounters, and financial ruin as his ordered life begins to implode.</desc>
   </programme>
-  <programme start="20261128220000 +0100" stop="20261128231600 +0100" channel="starz-stz6">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261128231600 +0100" stop="20261129000500 +0100" channel="starz-stz6">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20261129000500 +0100" stop="20261129021500 +0100" channel="starz-stz6">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261129021500 +0100" stop="20261129033100 +0100" channel="starz-stz6">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261129033100 +0100" stop="20261129052000 +0100" channel="starz-stz6">
-    <title lang="en">A Bad Moms Christmas</title>
-    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
+  <programme start="20261130055100 +0100" stop="20261130074500 +0100" channel="starz-stz5">
+    <title lang="en">Damsel</title>
+    <desc lang="en">It's the Wild West, circa 1870. Samuel Alabaster, an affluent pioneer, ventures across the American frontier to marry the love of his life, Penelope.</desc>
   </programme>
   <programme start="20261129052000 +0100" stop="20261129063600 +0100" channel="starz-stz6">
     <title lang="en">S2 E10 - Twelfth Night</title>
     <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
   </programme>
-  <programme start="20261128052200 +0100" stop="20261128071500 +0100" channel="starz-stz7">
-    <title lang="en">The Change-Up</title>
-    <desc lang="en">Dave is married with three kids, and Mitch is single and at the prime of his sexual life. One night, lightning strikes and they switch bodies!</desc>
+  <programme start="20261129063600 +0100" stop="20261129072500 +0100" channel="starz-stz6">
+    <title lang="en">S1 E10 - Hard Exit</title>
+    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
   </programme>
-  <programme start="20261128071500 +0100" stop="20261128092100 +0100" channel="starz-stz7">
-    <title lang="en">Trainwreck</title>
-    <desc lang="en">A hard-partying writer who doesn't believe in monogamy finds herself falling for a successful doctor and facing the possibility of real love.</desc>
+  <programme start="20261129072500 +0100" stop="20261129084100 +0100" channel="starz-stz6">
+    <title lang="en">S2 E10 - Twelfth Night</title>
+    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
   </programme>
-  <programme start="20261128092100 +0100" stop="20261128105500 +0100" channel="starz-stz7">
-    <title lang="en">Table For Three</title>
-    <desc lang="en">After his girlfriend dumps him, Scott invites a seemingly ideal couple to share his apartment... only for them get involved in every part of his life.</desc>
+  <programme start="20261129084100 +0100" stop="20261129100800 +0100" channel="starz-stz6">
+    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
+    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
   </programme>
-  <programme start="20261128105500 +0100" stop="20261128124900 +0100" channel="starz-stz7">
-    <title lang="en">The Longest Yard</title>
-    <desc lang="en">After landing in prison, Paul &quot;Wrecking&quot; Crewe must form an inmate football team to face the guards - only the &quot;Mean Machine&quot; decides to fight back.</desc>
+  <programme start="20261129100800 +0100" stop="20261129114000 +0100" channel="starz-stz6">
+    <title lang="en">Mo' Money</title>
+    <desc lang="en">A con man falls for sexy credit card company executive and gets a job at her company - but soon he and his brother are mixed up in an elaborate scam.</desc>
   </programme>
-  <programme start="20261128124900 +0100" stop="20261128143400 +0100" channel="starz-stz7">
-    <title lang="en">Paul</title>
-    <desc lang="en">A pair of sci‑fi fans meet a fast‑talking alien named Paul and find themselves on an outrageous road trip to help him return home.</desc>
+  <programme start="20261129114000 +0100" stop="20261129135000 +0100" channel="starz-stz6">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
   </programme>
-  <programme start="20261128143400 +0100" stop="20261128163600 +0100" channel="starz-stz7">
-    <title lang="en">Hot Fuzz</title>
-    <desc lang="en">When elite cop Nicholas Angel is sent to a sleepy village, suspicious deaths force him and his bumbling partner into action.</desc>
+  <programme start="20261129135000 +0100" stop="20261129162600 +0100" channel="starz-stz6">
+    <title lang="en">Ray</title>
+    <desc lang="en">Blind since childhood, Ray Charles overcomes poverty, hardship and addiction, becoming an American music legend in the process.</desc>
   </programme>
-  <programme start="20261128163600 +0100" stop="20261128184200 +0100" channel="starz-stz7">
-    <title lang="en">Trainwreck</title>
-    <desc lang="en">A hard-partying writer who doesn't believe in monogamy finds herself falling for a successful doctor and facing the possibility of real love.</desc>
+  <programme start="20261129162600 +0100" stop="20261129171500 +0100" channel="starz-stz6">
+    <title lang="en">S1 E10 - Hard Exit</title>
+    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
   </programme>
-  <programme start="20261128184200 +0100" stop="20261128203600 +0100" channel="starz-stz7">
-    <title lang="en">The Longest Yard</title>
-    <desc lang="en">After landing in prison, Paul &quot;Wrecking&quot; Crewe must form an inmate football team to face the guards - only the &quot;Mean Machine&quot; decides to fight back.</desc>
+  <programme start="20261129171500 +0100" stop="20261129183000 +0100" channel="starz-stz6">
+    <title lang="en">S2 E10 - Twelfth Night</title>
+    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
   </programme>
-  <programme start="20261128203600 +0100" stop="20261128221000 +0100" channel="starz-stz7">
-    <title lang="en">Table For Three</title>
-    <desc lang="en">After his girlfriend dumps him, Scott invites a seemingly ideal couple to share his apartment... only for them get involved in every part of his life.</desc>
+  <programme start="20261129183000 +0100" stop="20261129203000 +0100" channel="starz-stz6">
+    <title lang="en">This Christmas</title>
+    <desc lang="en">When the Whitfields reunite for Christmas, secrets emerge and relationships are tested as they rediscover the meaning of family.</desc>
   </programme>
-  <programme start="20261128221000 +0100" stop="20261129001200 +0100" channel="starz-stz7">
-    <title lang="en">Hot Fuzz</title>
-    <desc lang="en">When elite cop Nicholas Angel is sent to a sleepy village, suspicious deaths force him and his bumbling partner into action.</desc>
+  <programme start="20261129203000 +0100" stop="20261129212100 +0100" channel="starz-stz6">
+    <title lang="en">S1 E1 - Clean Entry</title>
+    <desc lang="en">After a fatal decision costs him his career, Hondo Harrelson gets one shot at redemption: build a brand-new S.W.A.T. unit from LA's overlooked talent.</desc>
   </programme>
-  <programme start="20261129001200 +0100" stop="20261129015700 +0100" channel="starz-stz7">
-    <title lang="en">Paul</title>
-    <desc lang="en">A pair of sci‑fi fans meet a fast‑talking alien named Paul and find themselves on an outrageous road trip to help him return home.</desc>
+  <programme start="20261129212100 +0100" stop="20261129221100 +0100" channel="starz-stz6">
+    <title lang="en">S1 E2 - Take the Shot</title>
+    <desc lang="en">Taking point as Scout for the first time, Malik faces an impossible call; one that will haunt him, and the squad, long after the smoke clears.</desc>
   </programme>
-  <programme start="20261129015700 +0100" stop="20261129035100 +0100" channel="starz-stz7">
-    <title lang="en">The Longest Yard</title>
-    <desc lang="en">After landing in prison, Paul &quot;Wrecking&quot; Crewe must form an inmate football team to face the guards - only the &quot;Mean Machine&quot; decides to fight back.</desc>
+  <programme start="20261129221100 +0100" stop="20261129230100 +0100" channel="starz-stz6">
+    <title lang="en">S1 E3 - Burn Zone</title>
+    <desc lang="en">When a decision Hondo made comes back to bite him, he realizes someone close to him may already know more than they're letting on.</desc>
   </programme>
-  <programme start="20261129035100 +0100" stop="20261129055700 +0100" channel="starz-stz7">
-    <title lang="en">Trainwreck</title>
-    <desc lang="en">A hard-partying writer who doesn't believe in monogamy finds herself falling for a successful doctor and facing the possibility of real love.</desc>
+  <programme start="20261129230100 +0100" stop="20261129235100 +0100" channel="starz-stz6">
+    <title lang="en">S1 E4 - Get Clear</title>
+    <desc lang="en">Called before a Force Review Board after a chaotic ICE raid, Hondo uncovers footage that changes everything he thought he knew about his squad.</desc>
+  </programme>
+  <programme start="20261129235100 +0100" stop="20261130004000 +0100" channel="starz-stz6">
+    <title lang="en">S1 E5 - Molotov Cocktail Attire</title>
+    <desc lang="en">The Exiles race to protect a targeted dignitary at a gala. Malik's growing web of secrets puts him on a collision course with the rest of the team.</desc>
+  </programme>
+  <programme start="20261130004000 +0100" stop="20261130013000 +0100" channel="starz-stz6">
+    <title lang="en">S1 E6 - Hate Crime</title>
+    <desc lang="en">Pulled back undercover by the FBI, Jude infiltrates a white supremacist crew, forcing the Exiles to question if they can still trust him.</desc>
+  </programme>
+  <programme start="20261130013000 +0100" stop="20261130022000 +0100" channel="starz-stz6">
+    <title lang="en">S1 E7 - The Project</title>
+    <desc lang="en">Malik's abrupt transfer sends shockwaves through the squad, but only Hondo and Ethan know just how deep undercover he's about to go.</desc>
+  </programme>
+  <programme start="20261130022000 +0100" stop="20261130031000 +0100" channel="starz-stz6">
+    <title lang="en">S1 E8 - Edgemont</title>
+    <desc lang="en">A school lockdown turns personal when an AI-radicalized student targets his old campus. The Exiles realize the real threat may be wearing a badge.</desc>
+  </programme>
+  <programme start="20261130031000 +0100" stop="20261130040000 +0100" channel="starz-stz6">
+    <title lang="en">S1 E9 - The Vault</title>
+    <desc lang="en">Hondo is pulled into an off-the-books mission after a conspiracy surfaces. As the Exiles close in on the truth, the line between ally and enemy blurs.</desc>
+  </programme>
+  <programme start="20261130040000 +0100" stop="20261130045000 +0100" channel="starz-stz6">
+    <title lang="en">S1 E10 - Hard Exit</title>
+    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
+  </programme>
+  <programme start="20261130045000 +0100" stop="20261130060600 +0100" channel="starz-stz6">
+    <title lang="en">S2 E10 - Twelfth Night</title>
+    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
   </programme>
   <programme start="20261129055700 +0100" stop="20261129073100 +0100" channel="starz-stz7">
     <title lang="en">Table For Three</title>
     <desc lang="en">After his girlfriend dumps him, Scott invites a seemingly ideal couple to share his apartment... only for them get involved in every part of his life.</desc>
   </programme>
-  <programme start="20261128053800 +0100" stop="20261128070800 +0100" channel="starz-stz8">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
+  <programme start="20261129073100 +0100" stop="20261129093300 +0100" channel="starz-stz7">
+    <title lang="en">Hot Fuzz</title>
+    <desc lang="en">When elite cop Nicholas Angel is sent to a sleepy village, suspicious deaths force him and his bumbling partner into action.</desc>
   </programme>
-  <programme start="20261128070800 +0100" stop="20261128090700 +0100" channel="starz-stz8">
-    <title lang="en">Closing The Ring</title>
-    <desc lang="en">During the 1940s, a young man searches for the proper owner of a ring that belonged to a U.S. World War II bomber who crashed in Northern Ireland.</desc>
+  <programme start="20261129093300 +0100" stop="20261129110600 +0100" channel="starz-stz7">
+    <title lang="en">Trouble Man</title>
+    <desc lang="en">A PI gets hired to find a missing R&amp;B star and accidentally uncovers a larger conspiracy, forcing him to question those around him and his own past.</desc>
   </programme>
-  <programme start="20261128090700 +0100" stop="20261128104800 +0100" channel="starz-stz8">
-    <title lang="en">Tracks</title>
-    <desc lang="en">The remarkable true story of Robyn Davidson, a young woman who leaves her urban life to trek through the sprawling Australian desert.</desc>
+  <programme start="20261129110600 +0100" stop="20261129130300 +0100" channel="starz-stz7">
+    <title lang="en">The 40-Year-Old Virgin</title>
+    <desc lang="en">Andy’s 40 and has never had sex. Add in a hot single mom with a &quot;no-touch&quot; policy and you’ve got one frustrated late bloomer.</desc>
   </programme>
-  <programme start="20261128104800 +0100" stop="20261128123500 +0100" channel="starz-stz8">
-    <title lang="en">Pixels</title>
-    <desc lang="en">When aliens invade using classic arcade games as their battle plans, a former video game champion must lead a team of gamers to stop them.</desc>
+  <programme start="20261129130300 +0100" stop="20261129144200 +0100" channel="starz-stz7">
+    <title lang="en">Ask Me Anything</title>
+    <desc lang="en">Taking a gap year to find herself, wild Katie shares her secrets in an anonymous blog until dark pieces of her past crack her fearless facade.</desc>
   </programme>
-  <programme start="20261128123500 +0100" stop="20261128143000 +0100" channel="starz-stz8">
-    <title lang="en">E.T. The Extra-Terrestrial</title>
-    <desc lang="en">A boy's close encounter with an alien stranded on Earth leads to a unique friendship.</desc>
+  <programme start="20261129144200 +0100" stop="20261129161300 +0100" channel="starz-stz7">
+    <title lang="en">The Art of the Steal</title>
+    <desc lang="en">Crunch Calhoun, a third rate motorcycle daredevil and semi-reformed art thief, agrees to pull off one last heist with his conniving brother, Nicky.</desc>
   </programme>
-  <programme start="20261128143000 +0100" stop="20261128163500 +0100" channel="starz-stz8">
-    <title lang="en">Oblivion</title>
-    <desc lang="en">Two weeks before leaving a devastated Earth forever, a drone repairman rescues a woman from a crash, unleashing a final battle to save humanity.</desc>
+  <programme start="20261129161300 +0100" stop="20261129174600 +0100" channel="starz-stz7">
+    <title lang="en">Trouble Man</title>
+    <desc lang="en">A PI gets hired to find a missing R&amp;B star and accidentally uncovers a larger conspiracy, forcing him to question those around him and his own past.</desc>
   </programme>
-  <programme start="20261128163500 +0100" stop="20261128183400 +0100" channel="starz-stz8">
-    <title lang="en">Closing The Ring</title>
-    <desc lang="en">During the 1940s, a young man searches for the proper owner of a ring that belonged to a U.S. World War II bomber who crashed in Northern Ireland.</desc>
+  <programme start="20261129174600 +0100" stop="20261129192800 +0100" channel="starz-stz7">
+    <title lang="en">The Night Before</title>
+    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
   </programme>
-  <programme start="20261128183400 +0100" stop="20261128202100 +0100" channel="starz-stz8">
-    <title lang="en">The Break-Up</title>
-    <desc lang="en">After breaking up, Gary and Brooke refuse to give up their condo. Living together as feuding roommates turns their breakup into an all-out battle.</desc>
+  <programme start="20261129192800 +0100" stop="20261129212500 +0100" channel="starz-stz7">
+    <title lang="en">The 40-Year-Old Virgin</title>
+    <desc lang="en">Andy’s 40 and has never had sex. Add in a hot single mom with a &quot;no-touch&quot; policy and you’ve got one frustrated late bloomer.</desc>
   </programme>
-  <programme start="20261128202100 +0100" stop="20261128220800 +0100" channel="starz-stz8">
-    <title lang="en">Pixels</title>
-    <desc lang="en">When aliens invade using classic arcade games as their battle plans, a former video game champion must lead a team of gamers to stop them.</desc>
+  <programme start="20261129212500 +0100" stop="20261129225600 +0100" channel="starz-stz7">
+    <title lang="en">The Art of the Steal</title>
+    <desc lang="en">Crunch Calhoun, a third rate motorcycle daredevil and semi-reformed art thief, agrees to pull off one last heist with his conniving brother, Nicky.</desc>
   </programme>
-  <programme start="20261128220800 +0100" stop="20261128233800 +0100" channel="starz-stz8">
-    <title lang="en">Don't Be A Menace To South Central While Drinking Your Juice In The Hood</title>
-    <desc lang="en">A Los Angeles teen with an irresponsible father seeks guidance from a cousin whose weapons color-coordinate with his sneakers.</desc>
+  <programme start="20261129225600 +0100" stop="20261130003500 +0100" channel="starz-stz7">
+    <title lang="en">Ask Me Anything</title>
+    <desc lang="en">Taking a gap year to find herself, wild Katie shares her secrets in an anonymous blog until dark pieces of her past crack her fearless facade.</desc>
   </programme>
-  <programme start="20261128233800 +0100" stop="20261129011400 +0100" channel="starz-stz8">
-    <title lang="en">Baby On Board</title>
-    <desc lang="en">Angela and Curtis face chaos when a surprise pregnancy leads to jealousy, stress, and drama. Their perfect life becomes a battle of the sexes.</desc>
+  <programme start="20261130003500 +0100" stop="20261130020800 +0100" channel="starz-stz7">
+    <title lang="en">Trouble Man</title>
+    <desc lang="en">A PI gets hired to find a missing R&amp;B star and accidentally uncovers a larger conspiracy, forcing him to question those around him and his own past.</desc>
   </programme>
-  <programme start="20261129011400 +0100" stop="20261129030100 +0100" channel="starz-stz8">
-    <title lang="en">The Break-Up</title>
-    <desc lang="en">After breaking up, Gary and Brooke refuse to give up their condo. Living together as feuding roommates turns their breakup into an all-out battle.</desc>
+  <programme start="20261130020800 +0100" stop="20261130040500 +0100" channel="starz-stz7">
+    <title lang="en">The 40-Year-Old Virgin</title>
+    <desc lang="en">Andy’s 40 and has never had sex. Add in a hot single mom with a &quot;no-touch&quot; policy and you’ve got one frustrated late bloomer.</desc>
   </programme>
-  <programme start="20261129030100 +0100" stop="20261129050600 +0100" channel="starz-stz8">
-    <title lang="en">Oblivion</title>
-    <desc lang="en">Two weeks before leaving a devastated Earth forever, a drone repairman rescues a woman from a crash, unleashing a final battle to save humanity.</desc>
+  <programme start="20261130040500 +0100" stop="20261130054700 +0100" channel="starz-stz7">
+    <title lang="en">The Night Before</title>
+    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
+  </programme>
+  <programme start="20261130054700 +0100" stop="20261130072700 +0100" channel="starz-stz7">
+    <title lang="en">Ask Me Anything</title>
+    <desc lang="en">Taking a gap year to find herself, wild Katie shares her secrets in an anonymous blog until dark pieces of her past crack her fearless facade.</desc>
   </programme>
   <programme start="20261129050600 +0100" stop="20261129064200 +0100" channel="starz-stz8">
     <title lang="en">Alarum</title>
     <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
   </programme>
-  <programme start="20261128045200 +0100" stop="20261128060800 +0100" channel="starz-stz9">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
+  <programme start="20261129064200 +0100" stop="20261129081000 +0100" channel="starz-stz8">
+    <title lang="en">Haunted Heist</title>
+    <desc lang="en">A robbery at a haunted house forces four estranged friends to battle ghosts, and each other, through one wild night.</desc>
   </programme>
-  <programme start="20261128060800 +0100" stop="20261128072100 +0100" channel="starz-stz9">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
+  <programme start="20261129081000 +0100" stop="20261129094400 +0100" channel="starz-stz8">
+    <title lang="en">Brick Mansions</title>
+    <desc lang="en">With an ex-con as his only possible partner, an undercover cop infiltrates the deadliest city in America to take down a ruthless crime lord.</desc>
   </programme>
-  <programme start="20261128072100 +0100" stop="20261128081000 +0100" channel="starz-stz9">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20261128081000 +0100" stop="20261128092400 +0100" channel="starz-stz9">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261128092400 +0100" stop="20261128105800 +0100" channel="starz-stz9">
-    <title lang="en">Serendipity</title>
-    <desc lang="en">A chance meeting leads Jonathan and Sara to trust fate. Years later, they remain unable to forget each other despite new lives and commitments.</desc>
-  </programme>
-  <programme start="20261128105800 +0100" stop="20261128121500 +0100" channel="starz-stz9">
-    <title lang="en">Adam Sandler's Eight Crazy Nights</title>
-    <desc lang="en">A local troublemaker spends Hanukkah dodging consequences, clashing with townspeople, and stumbling toward redemption.</desc>
-  </programme>
-  <programme start="20261128121500 +0100" stop="20261128135000 +0100" channel="starz-stz9">
-    <title lang="en">Black Nativity</title>
-    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
-  </programme>
-  <programme start="20261128135000 +0100" stop="20261128152000 +0100" channel="starz-stz9">
-    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
-    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
-  </programme>
-  <programme start="20261128152000 +0100" stop="20261128173100 +0100" channel="starz-stz9">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261128173100 +0100" stop="20261128182000 +0100" channel="starz-stz9">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20261128182000 +0100" stop="20261128193500 +0100" channel="starz-stz9">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261128193500 +0100" stop="20261128202400 +0100" channel="starz-stz9">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20261128202400 +0100" stop="20261128220000 +0100" channel="starz-stz9">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
-  </programme>
-  <programme start="20261128220000 +0100" stop="20261128231600 +0100" channel="starz-stz9">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261128231600 +0100" stop="20261129000500 +0100" channel="starz-stz9">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20261129000500 +0100" stop="20261129021500 +0100" channel="starz-stz9">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261129021500 +0100" stop="20261129033100 +0100" channel="starz-stz9">
-    <title lang="en">S2 E10 - Twelfth Night</title>
-    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
-  </programme>
-  <programme start="20261129033100 +0100" stop="20261129052000 +0100" channel="starz-stz9">
+  <programme start="20261129094400 +0100" stop="20261129112900 +0100" channel="starz-stz8">
     <title lang="en">A Bad Moms Christmas</title>
     <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
   </programme>
+  <programme start="20261129112900 +0100" stop="20261129130300 +0100" channel="starz-stz8">
+    <title lang="en">Black Nativity</title>
+    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
+  </programme>
+  <programme start="20261129130300 +0100" stop="20261129150800 +0100" channel="starz-stz8">
+    <title lang="en">Oblivion</title>
+    <desc lang="en">Two weeks before leaving a devastated Earth forever, a drone repairman rescues a woman from a crash, unleashing a final battle to save humanity.</desc>
+  </programme>
+  <programme start="20261129150800 +0100" stop="20261129163900 +0100" channel="starz-stz8">
+    <title lang="en">Brick Mansions</title>
+    <desc lang="en">With an ex-con as his only possible partner, an undercover cop infiltrates the deadliest city in America to take down a ruthless crime lord.</desc>
+  </programme>
+  <programme start="20261129163900 +0100" stop="20261129181500 +0100" channel="starz-stz8">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
+  </programme>
+  <programme start="20261129181500 +0100" stop="20261129200000 +0100" channel="starz-stz8">
+    <title lang="en">A Bad Moms Christmas</title>
+    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
+  </programme>
+  <programme start="20261129200000 +0100" stop="20261129210400 +0100" channel="starz-stz8">
+    <title lang="en">S2 E1 - Remembrance Day</title>
+    <desc lang="en">The fiery crosses have been lit across the Highlands. The call to arms brings friends and enemies home and the Jacobite Rebellion begins in earnest.</desc>
+  </programme>
+  <programme start="20261129210400 +0100" stop="20261129220200 +0100" channel="starz-stz8">
+    <title lang="en">S2 E2 - The Veil of Time</title>
+    <desc lang="en">Brian and Ellen help their clans prepare for the rebellion. Julia and Henry learn more about the stones at Craigh na Dun from unexpected sources.</desc>
+  </programme>
+  <programme start="20261129220200 +0100" stop="20261129225700 +0100" channel="starz-stz8">
+    <title lang="en">S2 E3 - Rabbits Don't Swim</title>
+    <desc lang="en">Julia welcomes a new member of staff to Leathers. Brian and Dougal train their men for battle. Ellen uses her wit to defend her family and her clan.</desc>
+  </programme>
+  <programme start="20261129225700 +0100" stop="20261130000000 +0100" channel="starz-stz8">
+    <title lang="en">S2 E4 - A Portion of my Soul</title>
+    <desc lang="en">Ellen and Grace ride across the Highlands in search of Brian and Dougal's forces.</desc>
+  </programme>
+  <programme start="20261130000000 +0100" stop="20261130005500 +0100" channel="starz-stz8">
+    <title lang="en">S2 E5 - Forgive Me, Father</title>
+    <desc lang="en">The Jacobite Army fights at the Battle of Sheriffmuir, while Ellen and Julia face their own dangers. Colum holds fast at Leoch but doubts his resolve.</desc>
+  </programme>
+  <programme start="20261130005500 +0100" stop="20261130015300 +0100" channel="starz-stz8">
+    <title lang="en">S2 E6 - Small Mercies</title>
+    <desc lang="en">Ellen finds herself a guest among unexpected company. Brian and Murtagh attempt a daring rescue. Henry makes an ally of a former enemy.</desc>
+  </programme>
+  <programme start="20261130015300 +0100" stop="20261130025300 +0100" channel="starz-stz8">
+    <title lang="en">S2 E7 - Heart of the Highlands</title>
+    <desc lang="en">Henry ventures off to procure gemstones. Julia finds a way to get back in Lovat's good graces. Brian returns to Leathers to settle a score.</desc>
+  </programme>
+  <programme start="20261130025300 +0100" stop="20261130034900 +0100" channel="starz-stz8">
+    <title lang="en">S2 E8 - The Dance</title>
+    <desc lang="en">Julia and Lovat attend an event honoring Loyalist Lairds who fought against the Jacobites. Ellen's plan to protect Leoch is put to the test.</desc>
+  </programme>
+  <programme start="20261130034900 +0100" stop="20261130045000 +0100" channel="starz-stz8">
+    <title lang="en">S2 E9 - Another Man's Shadow</title>
+    <desc lang="en">Colum suffers a tragedy, and Maura urges Dougal to lead. Murtagh defends Grace, with terrible ramifications. Henry watches a dangerous romance unfold.</desc>
+  </programme>
+  <programme start="20261130045000 +0100" stop="20261130060300 +0100" channel="starz-stz8">
+    <title lang="en">S2 E10 - Twelfth Night</title>
+    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
+  </programme>
   <programme start="20261129052000 +0100" stop="20261129063600 +0100" channel="starz-stz9">
+    <title lang="en">S2 E10 - Twelfth Night</title>
+    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
+  </programme>
+  <programme start="20261129063600 +0100" stop="20261129072500 +0100" channel="starz-stz9">
+    <title lang="en">S1 E10 - Hard Exit</title>
+    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
+  </programme>
+  <programme start="20261129072500 +0100" stop="20261129084100 +0100" channel="starz-stz9">
+    <title lang="en">S2 E10 - Twelfth Night</title>
+    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
+  </programme>
+  <programme start="20261129084100 +0100" stop="20261129100800 +0100" channel="starz-stz9">
+    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
+    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
+  </programme>
+  <programme start="20261129100800 +0100" stop="20261129114000 +0100" channel="starz-stz9">
+    <title lang="en">Mo' Money</title>
+    <desc lang="en">A con man falls for sexy credit card company executive and gets a job at her company - but soon he and his brother are mixed up in an elaborate scam.</desc>
+  </programme>
+  <programme start="20261129114000 +0100" stop="20261129135000 +0100" channel="starz-stz9">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261129135000 +0100" stop="20261129162600 +0100" channel="starz-stz9">
+    <title lang="en">Ray</title>
+    <desc lang="en">Blind since childhood, Ray Charles overcomes poverty, hardship and addiction, becoming an American music legend in the process.</desc>
+  </programme>
+  <programme start="20261129162600 +0100" stop="20261129171500 +0100" channel="starz-stz9">
+    <title lang="en">S1 E10 - Hard Exit</title>
+    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
+  </programme>
+  <programme start="20261129171500 +0100" stop="20261129183000 +0100" channel="starz-stz9">
+    <title lang="en">S2 E10 - Twelfth Night</title>
+    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
+  </programme>
+  <programme start="20261129183000 +0100" stop="20261129203000 +0100" channel="starz-stz9">
+    <title lang="en">This Christmas</title>
+    <desc lang="en">When the Whitfields reunite for Christmas, secrets emerge and relationships are tested as they rediscover the meaning of family.</desc>
+  </programme>
+  <programme start="20261129203000 +0100" stop="20261129212100 +0100" channel="starz-stz9">
+    <title lang="en">S1 E1 - Clean Entry</title>
+    <desc lang="en">After a fatal decision costs him his career, Hondo Harrelson gets one shot at redemption: build a brand-new S.W.A.T. unit from LA's overlooked talent.</desc>
+  </programme>
+  <programme start="20261129212100 +0100" stop="20261129221100 +0100" channel="starz-stz9">
+    <title lang="en">S1 E2 - Take the Shot</title>
+    <desc lang="en">Taking point as Scout for the first time, Malik faces an impossible call; one that will haunt him, and the squad, long after the smoke clears.</desc>
+  </programme>
+  <programme start="20261129221100 +0100" stop="20261129230100 +0100" channel="starz-stz9">
+    <title lang="en">S1 E3 - Burn Zone</title>
+    <desc lang="en">When a decision Hondo made comes back to bite him, he realizes someone close to him may already know more than they're letting on.</desc>
+  </programme>
+  <programme start="20261129230100 +0100" stop="20261129235100 +0100" channel="starz-stz9">
+    <title lang="en">S1 E4 - Get Clear</title>
+    <desc lang="en">Called before a Force Review Board after a chaotic ICE raid, Hondo uncovers footage that changes everything he thought he knew about his squad.</desc>
+  </programme>
+  <programme start="20261129235100 +0100" stop="20261130004000 +0100" channel="starz-stz9">
+    <title lang="en">S1 E5 - Molotov Cocktail Attire</title>
+    <desc lang="en">The Exiles race to protect a targeted dignitary at a gala. Malik's growing web of secrets puts him on a collision course with the rest of the team.</desc>
+  </programme>
+  <programme start="20261130004000 +0100" stop="20261130013000 +0100" channel="starz-stz9">
+    <title lang="en">S1 E6 - Hate Crime</title>
+    <desc lang="en">Pulled back undercover by the FBI, Jude infiltrates a white supremacist crew, forcing the Exiles to question if they can still trust him.</desc>
+  </programme>
+  <programme start="20261130013000 +0100" stop="20261130022000 +0100" channel="starz-stz9">
+    <title lang="en">S1 E7 - The Project</title>
+    <desc lang="en">Malik's abrupt transfer sends shockwaves through the squad, but only Hondo and Ethan know just how deep undercover he's about to go.</desc>
+  </programme>
+  <programme start="20261130022000 +0100" stop="20261130031000 +0100" channel="starz-stz9">
+    <title lang="en">S1 E8 - Edgemont</title>
+    <desc lang="en">A school lockdown turns personal when an AI-radicalized student targets his old campus. The Exiles realize the real threat may be wearing a badge.</desc>
+  </programme>
+  <programme start="20261130031000 +0100" stop="20261130040000 +0100" channel="starz-stz9">
+    <title lang="en">S1 E9 - The Vault</title>
+    <desc lang="en">Hondo is pulled into an off-the-books mission after a conspiracy surfaces. As the Exiles close in on the truth, the line between ally and enemy blurs.</desc>
+  </programme>
+  <programme start="20261130040000 +0100" stop="20261130045000 +0100" channel="starz-stz9">
+    <title lang="en">S1 E10 - Hard Exit</title>
+    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
+  </programme>
+  <programme start="20261130045000 +0100" stop="20261130060600 +0100" channel="starz-stz9">
     <title lang="en">S2 E10 - Twelfth Night</title>
     <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
   </programme>
