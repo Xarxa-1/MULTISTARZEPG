@@ -21,456 +21,445 @@
   <channel id="starz-stz9">
     <display-name>STARZ Encore (STZ9)</display-name>
   </channel>
-  <programme start="20261205054000 +0100" stop="20261205065300 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261205065300 +0100" stop="20261205080400 +0100" channel="starz-stz1">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261205080400 +0100" stop="20261205091500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261205091500 +0100" stop="20261205102600 +0100" channel="starz-stz1">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261205102600 +0100" stop="20261205114100 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261205114100 +0100" stop="20261205131000 +0100" channel="starz-stz1">
-    <title lang="en">Motives</title>
-    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
-  </programme>
-  <programme start="20261205131000 +0100" stop="20261205145600 +0100" channel="starz-stz1">
-    <title lang="en">The Bounce Back</title>
-    <desc lang="en">A relationship guru finds himself falling for an attractive licensed therapist who questions his methods and disagrees with his theories on love.</desc>
-  </programme>
-  <programme start="20261205145600 +0100" stop="20261205163500 +0100" channel="starz-stz1">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
-  <programme start="20261205163500 +0100" stop="20261205174700 +0100" channel="starz-stz1">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261205174700 +0100" stop="20261205190000 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261205190000 +0100" stop="20261205205000 +0100" channel="starz-stz1">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
-  </programme>
-  <programme start="20261205205000 +0100" stop="20261205230000 +0100" channel="starz-stz1">
-    <title lang="en">Inside Man</title>
-    <desc lang="en">A police detective, a bank robber, and a broker enter high-stakes negotiations after the criminal's brilliant heist spirals into a hostage situation.</desc>
-  </programme>
-  <programme start="20261205230000 +0100" stop="20261206001200 +0100" channel="starz-stz1">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261206001200 +0100" stop="20261206012500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261206012500 +0100" stop="20261206030000 +0100" channel="starz-stz1">
-    <title lang="en">Splash City</title>
-    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
-  </programme>
-  <programme start="20261206030000 +0100" stop="20261206041400 +0100" channel="starz-stz1">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261206041400 +0100" stop="20261206052700 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
   <programme start="20261206052700 +0100" stop="20261206064100 +0100" channel="starz-stz1">
     <title lang="en">S3 E1 - Stack City</title>
     <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
-  <programme start="20261205045700 +0100" stop="20261205065600 +0100" channel="starz-stz3">
-    <title lang="en">The Bone Collector</title>
-    <desc lang="en">A serial killer leaves cryptic puzzle pieces, forcing quadriplegic ex-detective Lincoln Rhyme and rookie Amelia Donaghy to team up and solve the case.</desc>
+  <programme start="20261206064100 +0100" stop="20261206075400 +0100" channel="starz-stz1">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
-  <programme start="20261205065600 +0100" stop="20261205083800 +0100" channel="starz-stz3">
-    <title lang="en">The Night Before</title>
-    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
+  <programme start="20261206075400 +0100" stop="20261206090800 +0100" channel="starz-stz1">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
-  <programme start="20261205083800 +0100" stop="20261205100500 +0100" channel="starz-stz3">
-    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
-    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
+  <programme start="20261206090800 +0100" stop="20261206102100 +0100" channel="starz-stz1">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
-  <programme start="20261205100500 +0100" stop="20261205122500 +0100" channel="starz-stz3">
-    <title lang="en">Get On Up</title>
-    <desc lang="en">A fearless look at the life of James Brown, tracking his rise from childhood poverty to becoming the iconic Godfather of Soul.</desc>
+  <programme start="20261206102100 +0100" stop="20261206120000 +0100" channel="starz-stz1">
+    <title lang="en">In Too Deep</title>
+    <desc lang="en">An undercover cop infiltrates a deadly crime lord's syndicate, only to lose himself as his real identity blurs with his criminal street persona.</desc>
   </programme>
-  <programme start="20261205122500 +0100" stop="20261205145100 +0100" channel="starz-stz3">
-    <title lang="en">The Hurricane</title>
-    <desc lang="en">Wrongfully imprisoned for murder, boxer Rubin &quot;Hurricane&quot; Carter battles his demons and despair while waging a twenty-year battle to clear his name.</desc>
+  <programme start="20261206120000 +0100" stop="20261206141000 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
   </programme>
-  <programme start="20261205145100 +0100" stop="20261205161400 +0100" channel="starz-stz3">
-    <title lang="en">Saturday Church</title>
-    <desc lang="en">A 14 year-old struggling with gender identity and religion begins to use fantasy to escape life in the inner city and find passion in the process.</desc>
+  <programme start="20261206141000 +0100" stop="20261206154100 +0100" channel="starz-stz1">
+    <title lang="en">Oscar Shaw</title>
+    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
   </programme>
-  <programme start="20261205161400 +0100" stop="20261205175600 +0100" channel="starz-stz3">
-    <title lang="en">The Night Before</title>
-    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
+  <programme start="20261206154100 +0100" stop="20261206175600 +0100" channel="starz-stz1">
+    <title lang="en">Miami Vice</title>
+    <desc lang="en">Detectives Crockett and Tubbs investigate the murders of two federal agents, pulling them deep into the lethal world of drug traffickers.</desc>
   </programme>
-  <programme start="20261205175600 +0100" stop="20261205192300 +0100" channel="starz-stz3">
-    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
-    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
+  <programme start="20261206175600 +0100" stop="20261206201700 +0100" channel="starz-stz1">
+    <title lang="en">Furious 7</title>
+    <desc lang="en">Dom and his crew reunite to stop a relentless assassin and secure a powerful device, embarking on a global mission to protect their family.</desc>
   </programme>
-  <programme start="20261205192300 +0100" stop="20261205215000 +0100" channel="starz-stz3">
-    <title lang="en">The Hurricane</title>
-    <desc lang="en">Wrongfully imprisoned for murder, boxer Rubin &quot;Hurricane&quot; Carter battles his demons and despair while waging a twenty-year battle to clear his name.</desc>
+  <programme start="20261206201700 +0100" stop="20261206213000 +0100" channel="starz-stz1">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
-  <programme start="20261205215000 +0100" stop="20261206001000 +0100" channel="starz-stz3">
-    <title lang="en">Get On Up</title>
-    <desc lang="en">A fearless look at the life of James Brown, tracking his rise from childhood poverty to becoming the iconic Godfather of Soul.</desc>
+  <programme start="20261206213000 +0100" stop="20261206224100 +0100" channel="starz-stz1">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
-  <programme start="20261206001000 +0100" stop="20261206013300 +0100" channel="starz-stz3">
-    <title lang="en">Saturday Church</title>
-    <desc lang="en">A 14 year-old struggling with gender identity and religion begins to use fantasy to escape life in the inner city and find passion in the process.</desc>
+  <programme start="20261206224100 +0100" stop="20261207003000 +0100" channel="starz-stz1">
+    <title lang="en">2 Fast 2 Furious</title>
+    <desc lang="en">Fugitive ex‑cop Brian O'Conner returns to street racing when he's recruited for a risky mission to take down a powerful drug lord.</desc>
   </programme>
-  <programme start="20261206013300 +0100" stop="20261206030000 +0100" channel="starz-stz3">
-    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
-    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
+  <programme start="20261207003000 +0100" stop="20261207020100 +0100" channel="starz-stz1">
+    <title lang="en">Oscar Shaw</title>
+    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
   </programme>
-  <programme start="20261206030000 +0100" stop="20261206044200 +0100" channel="starz-stz3">
-    <title lang="en">The Night Before</title>
-    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
+  <programme start="20261207020100 +0100" stop="20261207031500 +0100" channel="starz-stz1">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261207031500 +0100" stop="20261207042800 +0100" channel="starz-stz1">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261207042800 +0100" stop="20261207054000 +0100" channel="starz-stz1">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261207054000 +0100" stop="20261207065300 +0100" channel="starz-stz1">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
   <programme start="20261206044200 +0100" stop="20261206070200 +0100" channel="starz-stz3">
     <title lang="en">Get On Up</title>
     <desc lang="en">A fearless look at the life of James Brown, tracking his rise from childhood poverty to becoming the iconic Godfather of Soul.</desc>
   </programme>
-  <programme start="20261205053200 +0100" stop="20261205072000 +0100" channel="starz-stz5">
-    <title lang="en">Purple Violets</title>
-    <desc lang="en">Patti's career stalls and her marriage falters until she reunites with her ex, now a bestselling author, while her friend Kate rekindles an old flame.</desc>
+  <programme start="20261206070200 +0100" stop="20261206083200 +0100" channel="starz-stz3">
+    <title lang="en">As Good As Dead</title>
+    <desc lang="en">Bryant teaches martial arts to a troubled teen, but when his past catches up with him, he must fight to protect the boy and clear his name.</desc>
   </programme>
-  <programme start="20261205072000 +0100" stop="20261205085700 +0100" channel="starz-stz5">
-    <title lang="en">Hemingway's Garden Of Eden</title>
-    <desc lang="en">A young writer, fresh from WWI, embarks on a European journey with his wife and her alluring Italian girlfriend, navigating love, tension, and desire.</desc>
+  <programme start="20261206083200 +0100" stop="20261206102300 +0100" channel="starz-stz3">
+    <title lang="en">What's Cooking?</title>
+    <desc lang="en">Tensions between family members arise and hilarity ensues when four ethnically diverse Los Angeles families set about preparing a Thanksgiving meal.</desc>
   </programme>
-  <programme start="20261205085700 +0100" stop="20261205103900 +0100" channel="starz-stz5">
-    <title lang="en">Catching Dust</title>
-    <desc lang="en">Geena finally decides to leave her criminal husband Clyde and their isolated Texas hideout.</desc>
+  <programme start="20261206102300 +0100" stop="20261206120400 +0100" channel="starz-stz3">
+    <title lang="en">Both Eyes Open</title>
+    <desc lang="en">Ally, a survivor, rebuilds her life while battling hallucinations and cryptic messages, blurring the lines between trust, betrayal, and reality.</desc>
   </programme>
-  <programme start="20261205103900 +0100" stop="20261205123000 +0100" channel="starz-stz5">
-    <title lang="en">Starting Out In The Evening</title>
-    <desc lang="en">An aging novelist and a grad student form a bond that forces him to confront his past and strained relationships.</desc>
+  <programme start="20261206120400 +0100" stop="20261206134700 +0100" channel="starz-stz3">
+    <title lang="en">Miss Virginia</title>
+    <desc lang="en">A struggling inner-city mother sacrifices everything to give her son a good education and launches a movement that could save his future.</desc>
   </programme>
-  <programme start="20261205123000 +0100" stop="20261205144500 +0100" channel="starz-stz5">
-    <title lang="en">Hostiles</title>
-    <desc lang="en">In 1892, a legendary Army captain reluctantly agrees to escort a Cheyenne chief and his family through dangerous territory.</desc>
+  <programme start="20261206134700 +0100" stop="20261206152100 +0100" channel="starz-stz3">
+    <title lang="en">Black Nativity</title>
+    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
   </programme>
-  <programme start="20261205144500 +0100" stop="20261205170100 +0100" channel="starz-stz5">
-    <title lang="en">I'm Not There</title>
-    <desc lang="en">The life of Bob Dylan is examined through multiple variations of his own personality and career, as played by a series of different actors.</desc>
+  <programme start="20261206152100 +0100" stop="20261206171200 +0100" channel="starz-stz3">
+    <title lang="en">What's Cooking?</title>
+    <desc lang="en">Tensions between family members arise and hilarity ensues when four ethnically diverse Los Angeles families set about preparing a Thanksgiving meal.</desc>
   </programme>
-  <programme start="20261205170100 +0100" stop="20261205183800 +0100" channel="starz-stz5">
-    <title lang="en">Pretty Thing</title>
-    <desc lang="en">A successful executive struggles with a scorned young lover who takes his obsession too far.</desc>
+  <programme start="20261206171200 +0100" stop="20261206184200 +0100" channel="starz-stz3">
+    <title lang="en">As Good As Dead</title>
+    <desc lang="en">Bryant teaches martial arts to a troubled teen, but when his past catches up with him, he must fight to protect the boy and clear his name.</desc>
   </programme>
-  <programme start="20261205183800 +0100" stop="20261205202600 +0100" channel="starz-stz5">
-    <title lang="en">Beast</title>
-    <desc lang="en">A woman in an isolated community is torn between her controlling family and a mysterious outsider suspected of multiple murders.</desc>
+  <programme start="20261206184200 +0100" stop="20261206204700 +0100" channel="starz-stz3">
+    <title lang="en">The Preacher's Wife</title>
+    <desc lang="en">When God overhears a church preacher despairing the potential loss of a youth center, he dispatches an angel to help him out.</desc>
   </programme>
-  <programme start="20261205202600 +0100" stop="20261205220300 +0100" channel="starz-stz5">
-    <title lang="en">Hemingway's Garden Of Eden</title>
-    <desc lang="en">A young writer, fresh from WWI, embarks on a European journey with his wife and her alluring Italian girlfriend, navigating love, tension, and desire.</desc>
+  <programme start="20261206204700 +0100" stop="20261206223000 +0100" channel="starz-stz3">
+    <title lang="en">Miss Virginia</title>
+    <desc lang="en">A struggling inner-city mother sacrifices everything to give her son a good education and launches a movement that could save his future.</desc>
   </programme>
-  <programme start="20261205220300 +0100" stop="20261206001400 +0100" channel="starz-stz5">
-    <title lang="en">The Red Violin</title>
-    <desc lang="en">An antique violin, made in 1681 and painted with a maker's wife's blood, travels through four countries before reaching a Montreal auction.</desc>
+  <programme start="20261206223000 +0100" stop="20261207002100 +0100" channel="starz-stz3">
+    <title lang="en">What's Cooking?</title>
+    <desc lang="en">Tensions between family members arise and hilarity ensues when four ethnically diverse Los Angeles families set about preparing a Thanksgiving meal.</desc>
   </programme>
-  <programme start="20261206001400 +0100" stop="20261206014800 +0100" channel="starz-stz5">
-    <title lang="en">You, Me, &amp; Her</title>
-    <desc lang="en">Mags and Ash meet a flirty nomad on a tense trip. A wild idea, a threesome, might be the spark they need to reignite their rocky marriage.</desc>
+  <programme start="20261207002100 +0100" stop="20261207015500 +0100" channel="starz-stz3">
+    <title lang="en">Black Nativity</title>
+    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
   </programme>
-  <programme start="20261206014800 +0100" stop="20261206040400 +0100" channel="starz-stz5">
-    <title lang="en">I'm Not There</title>
-    <desc lang="en">The life of Bob Dylan is examined through multiple variations of his own personality and career, as played by a series of different actors.</desc>
+  <programme start="20261207015500 +0100" stop="20261207040000 +0100" channel="starz-stz3">
+    <title lang="en">The Preacher's Wife</title>
+    <desc lang="en">When God overhears a church preacher despairing the potential loss of a youth center, he dispatches an angel to help him out.</desc>
   </programme>
-  <programme start="20261206040400 +0100" stop="20261206055200 +0100" channel="starz-stz5">
-    <title lang="en">Beast</title>
-    <desc lang="en">A woman in an isolated community is torn between her controlling family and a mysterious outsider suspected of multiple murders.</desc>
+  <programme start="20261207040000 +0100" stop="20261207051100 +0100" channel="starz-stz3">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261207051100 +0100" stop="20261207062200 +0100" channel="starz-stz3">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
   <programme start="20261206055200 +0100" stop="20261206080300 +0100" channel="starz-stz5">
     <title lang="en">The Red Violin</title>
     <desc lang="en">An antique violin, made in 1681 and painted with a maker's wife's blood, travels through four countries before reaching a Montreal auction.</desc>
   </programme>
-  <programme start="20261205054000 +0100" stop="20261205065300 +0100" channel="starz-stz6">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261206080300 +0100" stop="20261206094900 +0100" channel="starz-stz5">
+    <title lang="en">Everybody Wants To Be Italian</title>
+    <desc lang="en">Jake fakes being Italian to impress a stunning woman - leading to a romantic case of mistaken identity that might help him love again.</desc>
   </programme>
-  <programme start="20261205065300 +0100" stop="20261205080400 +0100" channel="starz-stz6">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  <programme start="20261206094900 +0100" stop="20261206113400 +0100" channel="starz-stz5">
+    <title lang="en">Coffee Wars</title>
+    <desc lang="en">A vegan barista competes on a global stage at the World Barista Championship.</desc>
   </programme>
-  <programme start="20261205080400 +0100" stop="20261205091500 +0100" channel="starz-stz6">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261206113400 +0100" stop="20261206132200 +0100" channel="starz-stz5">
+    <title lang="en">Beast</title>
+    <desc lang="en">A woman in an isolated community is torn between her controlling family and a mysterious outsider suspected of multiple murders.</desc>
   </programme>
-  <programme start="20261205091500 +0100" stop="20261205102600 +0100" channel="starz-stz6">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  <programme start="20261206132200 +0100" stop="20261206150200 +0100" channel="starz-stz5">
+    <title lang="en">'71</title>
+    <desc lang="en">Abandoned during a 1971 Belfast riot, a young British soldier must survive the night alone and find a safe way out of hostile territory.</desc>
   </programme>
-  <programme start="20261205102600 +0100" stop="20261205114100 +0100" channel="starz-stz6">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261206150200 +0100" stop="20261206164800 +0100" channel="starz-stz5">
+    <title lang="en">Everybody Wants To Be Italian</title>
+    <desc lang="en">Jake fakes being Italian to impress a stunning woman - leading to a romantic case of mistaken identity that might help him love again.</desc>
   </programme>
-  <programme start="20261205114100 +0100" stop="20261205131000 +0100" channel="starz-stz6">
-    <title lang="en">Motives</title>
-    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
+  <programme start="20261206164800 +0100" stop="20261206182100 +0100" channel="starz-stz5">
+    <title lang="en">Nemesis Game</title>
+    <desc lang="en">A college student's fascination with riddles turns frightening when the answers begin leading to deaths, drawing her into a dangerous mystery.</desc>
   </programme>
-  <programme start="20261205131000 +0100" stop="20261205145600 +0100" channel="starz-stz6">
-    <title lang="en">The Bounce Back</title>
-    <desc lang="en">A relationship guru finds himself falling for an attractive licensed therapist who questions his methods and disagrees with his theories on love.</desc>
+  <programme start="20261206182100 +0100" stop="20261206204100 +0100" channel="starz-stz5">
+    <title lang="en">The Talented Mr. Ripley</title>
+    <desc lang="en">Tom Ripley travels to Italy to bring home a wealthy heir, but his fascination with Dickie Greenleaf's life soon grows into a dangerous obsession.</desc>
   </programme>
-  <programme start="20261205145600 +0100" stop="20261205163500 +0100" channel="starz-stz6">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  <programme start="20261206204100 +0100" stop="20261206222700 +0100" channel="starz-stz5">
+    <title lang="en">Everybody Wants To Be Italian</title>
+    <desc lang="en">Jake fakes being Italian to impress a stunning woman - leading to a romantic case of mistaken identity that might help him love again.</desc>
   </programme>
-  <programme start="20261205163500 +0100" stop="20261205174700 +0100" channel="starz-stz6">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  <programme start="20261206222700 +0100" stop="20261206235600 +0100" channel="starz-stz5">
+    <title lang="en">Wristcutters: A Love Story</title>
+    <desc lang="en">Zia ends it all after a breakup, only to find a grim afterlife. When he learns his ex did the same, he sets out to find her in a strange purgatory.</desc>
   </programme>
-  <programme start="20261205174700 +0100" stop="20261205190000 +0100" channel="starz-stz6">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261206235600 +0100" stop="20261207014100 +0100" channel="starz-stz5">
+    <title lang="en">Coffee Wars</title>
+    <desc lang="en">A vegan barista competes on a global stage at the World Barista Championship.</desc>
   </programme>
-  <programme start="20261205190000 +0100" stop="20261205205000 +0100" channel="starz-stz6">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
+  <programme start="20261207014100 +0100" stop="20261207040100 +0100" channel="starz-stz5">
+    <title lang="en">The Talented Mr. Ripley</title>
+    <desc lang="en">Tom Ripley travels to Italy to bring home a wealthy heir, but his fascination with Dickie Greenleaf's life soon grows into a dangerous obsession.</desc>
   </programme>
-  <programme start="20261205205000 +0100" stop="20261205230000 +0100" channel="starz-stz6">
-    <title lang="en">Inside Man</title>
-    <desc lang="en">A police detective, a bank robber, and a broker enter high-stakes negotiations after the criminal's brilliant heist spirals into a hostage situation.</desc>
+  <programme start="20261207040100 +0100" stop="20261207054100 +0100" channel="starz-stz5">
+    <title lang="en">'71</title>
+    <desc lang="en">Abandoned during a 1971 Belfast riot, a young British soldier must survive the night alone and find a safe way out of hostile territory.</desc>
   </programme>
-  <programme start="20261205230000 +0100" stop="20261206001200 +0100" channel="starz-stz6">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261206001200 +0100" stop="20261206012500 +0100" channel="starz-stz6">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261206012500 +0100" stop="20261206030000 +0100" channel="starz-stz6">
-    <title lang="en">Splash City</title>
-    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
-  </programme>
-  <programme start="20261206030000 +0100" stop="20261206041400 +0100" channel="starz-stz6">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261206041400 +0100" stop="20261206052700 +0100" channel="starz-stz6">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261207054100 +0100" stop="20261207071000 +0100" channel="starz-stz5">
+    <title lang="en">Wristcutters: A Love Story</title>
+    <desc lang="en">Zia ends it all after a breakup, only to find a grim afterlife. When he learns his ex did the same, he sets out to find her in a strange purgatory.</desc>
   </programme>
   <programme start="20261206052700 +0100" stop="20261206064100 +0100" channel="starz-stz6">
     <title lang="en">S3 E1 - Stack City</title>
     <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
-  <programme start="20261205045400 +0100" stop="20261205062500 +0100" channel="starz-stz7">
-    <title lang="en">The Art of the Steal</title>
-    <desc lang="en">Crunch Calhoun, a third rate motorcycle daredevil and semi-reformed art thief, agrees to pull off one last heist with his conniving brother, Nicky.</desc>
+  <programme start="20261206064100 +0100" stop="20261206075400 +0100" channel="starz-stz6">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
-  <programme start="20261205062500 +0100" stop="20261205080400 +0100" channel="starz-stz7">
-    <title lang="en">Power Ballad</title>
-    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  <programme start="20261206075400 +0100" stop="20261206090800 +0100" channel="starz-stz6">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
-  <programme start="20261205080400 +0100" stop="20261205092700 +0100" channel="starz-stz7">
-    <title lang="en">Momma Said Come Home For Christmas</title>
-    <desc lang="en">A family matriarch calls all of her children home for Christmas but this will be one bumpy holiday when lovers unite and family members clash.</desc>
+  <programme start="20261206090800 +0100" stop="20261206102100 +0100" channel="starz-stz6">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
-  <programme start="20261205092700 +0100" stop="20261205110700 +0100" channel="starz-stz7">
-    <title lang="en">Role Models</title>
-    <desc lang="en">As the world's least-likely mentors, Danny and Wheeler must put aside their party boy ways in order to give two foul-mouthed kids invaluable wisdom.</desc>
+  <programme start="20261206102100 +0100" stop="20261206120000 +0100" channel="starz-stz6">
+    <title lang="en">In Too Deep</title>
+    <desc lang="en">An undercover cop infiltrates a deadly crime lord's syndicate, only to lose himself as his real identity blurs with his criminal street persona.</desc>
   </programme>
-  <programme start="20261205110700 +0100" stop="20261205124200 +0100" channel="starz-stz7">
-    <title lang="en">Dìdi</title>
-    <desc lang="en">In 2008, during the last summer before high school begins, a 13-year-old Taiwanese American boy learns to skate, flirt, and love his mom.</desc>
+  <programme start="20261206120000 +0100" stop="20261206141000 +0100" channel="starz-stz6">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
   </programme>
-  <programme start="20261205124200 +0100" stop="20261205142900 +0100" channel="starz-stz7">
-    <title lang="en">The Family Fang</title>
-    <desc lang="en">After a lifetime of pranks by their parents, two siblings have reservations when told their parents are missing and presumed dead by foul play.
-</desc>
+  <programme start="20261206141000 +0100" stop="20261206154100 +0100" channel="starz-stz6">
+    <title lang="en">Oscar Shaw</title>
+    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
   </programme>
-  <programme start="20261205142900 +0100" stop="20261205160400 +0100" channel="starz-stz7">
-    <title lang="en">Lay The Favorite</title>
-    <desc lang="en">Beth goes from stripper to sports gambling assistant for Dink in Vegas - only to face the wrath of his jealous wife.</desc>
+  <programme start="20261206154100 +0100" stop="20261206175600 +0100" channel="starz-stz6">
+    <title lang="en">Miami Vice</title>
+    <desc lang="en">Detectives Crockett and Tubbs investigate the murders of two federal agents, pulling them deep into the lethal world of drug traffickers.</desc>
   </programme>
-  <programme start="20261205160400 +0100" stop="20261205174400 +0100" channel="starz-stz7">
-    <title lang="en">Role Models</title>
-    <desc lang="en">As the world's least-likely mentors, Danny and Wheeler must put aside their party boy ways in order to give two foul-mouthed kids invaluable wisdom.</desc>
+  <programme start="20261206175600 +0100" stop="20261206201700 +0100" channel="starz-stz6">
+    <title lang="en">Furious 7</title>
+    <desc lang="en">Dom and his crew reunite to stop a relentless assassin and secure a powerful device, embarking on a global mission to protect their family.</desc>
   </programme>
-  <programme start="20261205174400 +0100" stop="20261205192300 +0100" channel="starz-stz7">
-    <title lang="en">Power Ballad</title>
-    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  <programme start="20261206201700 +0100" stop="20261206213000 +0100" channel="starz-stz6">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
-  <programme start="20261205192300 +0100" stop="20261205205800 +0100" channel="starz-stz7">
-    <title lang="en">Dìdi</title>
-    <desc lang="en">In 2008, during the last summer before high school begins, a 13-year-old Taiwanese American boy learns to skate, flirt, and love his mom.</desc>
+  <programme start="20261206213000 +0100" stop="20261206224100 +0100" channel="starz-stz6">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
-  <programme start="20261205205800 +0100" stop="20261205223300 +0100" channel="starz-stz7">
-    <title lang="en">Lay The Favorite</title>
-    <desc lang="en">Beth goes from stripper to sports gambling assistant for Dink in Vegas - only to face the wrath of his jealous wife.</desc>
+  <programme start="20261206224100 +0100" stop="20261207003000 +0100" channel="starz-stz6">
+    <title lang="en">2 Fast 2 Furious</title>
+    <desc lang="en">Fugitive ex‑cop Brian O'Conner returns to street racing when he's recruited for a risky mission to take down a powerful drug lord.</desc>
   </programme>
-  <programme start="20261205223300 +0100" stop="20261206002000 +0100" channel="starz-stz7">
-    <title lang="en">The Family Fang</title>
-    <desc lang="en">After a lifetime of pranks by their parents, two siblings have reservations when told their parents are missing and presumed dead by foul play.
-</desc>
+  <programme start="20261207003000 +0100" stop="20261207020100 +0100" channel="starz-stz6">
+    <title lang="en">Oscar Shaw</title>
+    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
   </programme>
-  <programme start="20261206002000 +0100" stop="20261206020000 +0100" channel="starz-stz7">
-    <title lang="en">Role Models</title>
-    <desc lang="en">As the world's least-likely mentors, Danny and Wheeler must put aside their party boy ways in order to give two foul-mouthed kids invaluable wisdom.</desc>
+  <programme start="20261207020100 +0100" stop="20261207031500 +0100" channel="starz-stz6">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
-  <programme start="20261206020000 +0100" stop="20261206033900 +0100" channel="starz-stz7">
-    <title lang="en">Power Ballad</title>
-    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  <programme start="20261207031500 +0100" stop="20261207042800 +0100" channel="starz-stz6">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
-  <programme start="20261206033900 +0100" stop="20261206051400 +0100" channel="starz-stz7">
-    <title lang="en">Dìdi</title>
-    <desc lang="en">In 2008, during the last summer before high school begins, a 13-year-old Taiwanese American boy learns to skate, flirt, and love his mom.</desc>
+  <programme start="20261207042800 +0100" stop="20261207054000 +0100" channel="starz-stz6">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261207054000 +0100" stop="20261207065300 +0100" channel="starz-stz6">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
   <programme start="20261206051400 +0100" stop="20261206070100 +0100" channel="starz-stz7">
     <title lang="en">The Family Fang</title>
     <desc lang="en">After a lifetime of pranks by their parents, two siblings have reservations when told their parents are missing and presumed dead by foul play.
 </desc>
   </programme>
-  <programme start="20261205051500 +0100" stop="20261205065300 +0100" channel="starz-stz8">
-    <title lang="en">In Too Deep</title>
-    <desc lang="en">An undercover cop infiltrates a deadly crime lord's syndicate, only to lose himself as his real identity blurs with his criminal street persona.</desc>
+  <programme start="20261206070100 +0100" stop="20261206083300 +0100" channel="starz-stz7">
+    <title lang="en">Serendipity</title>
+    <desc lang="en">A chance meeting leads Jonathan and Sara to trust fate. Years later, they remain unable to forget each other despite new lives and commitments.</desc>
   </programme>
-  <programme start="20261205065300 +0100" stop="20261205084700 +0100" channel="starz-stz8">
-    <title lang="en">The Furious</title>
-    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
-</desc>
+  <programme start="20261206083300 +0100" stop="20261206094300 +0100" channel="starz-stz7">
+    <title lang="en">A Christmas Scam</title>
+    <desc lang="en">An R&amp;B singer’s Christmas concert is threatened by missing money, a trusted friend’s betrayal and a family secret that could change everything.</desc>
   </programme>
-  <programme start="20261205084700 +0100" stop="20261205101900 +0100" channel="starz-stz8">
-    <title lang="en">The Strangers: Chapter 3</title>
-    <desc lang="en">As the killers’ mythology grows darker, Maya is dragged deeper into their cycle of terror and forced toward a final confrontation she can’t outrun.</desc>
+  <programme start="20261206094300 +0100" stop="20261206111300 +0100" channel="starz-stz7">
+    <title lang="en">Barefoot</title>
+    <desc lang="en">The &quot;black sheep&quot; from a prominent family brings a naive yet charming psychiatric patient home to meet his uptight clan.</desc>
   </programme>
-  <programme start="20261205101900 +0100" stop="20261205121300 +0100" channel="starz-stz8">
-    <title lang="en">The Lucky Ones</title>
-    <desc lang="en">Three off-duty soldiers who return from Iraq suffering different injuries go on a road trip, only to learn that life has moved on without them.</desc>
+  <programme start="20261206111300 +0100" stop="20261206130000 +0100" channel="starz-stz7">
+    <title lang="en">The Break-Up</title>
+    <desc lang="en">After breaking up, Gary and Brooke refuse to give up their condo. Living together as feuding roommates turns their breakup into an all-out battle.</desc>
   </programme>
-  <programme start="20261205121300 +0100" stop="20261205134300 +0100" channel="starz-stz8">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
+  <programme start="20261206130000 +0100" stop="20261206143700 +0100" channel="starz-stz7">
+    <title lang="en">She's All That</title>
+    <desc lang="en">After his popular girlfriend leaves him, Zack bets his friends that he can transform the socially awkward Laney into the next prom queen.</desc>
   </programme>
-  <programme start="20261205134300 +0100" stop="20261205153000 +0100" channel="starz-stz8">
-    <title lang="en">Pixels</title>
-    <desc lang="en">When aliens invade using classic arcade games as their battle plans, a former video game champion must lead a team of gamers to stop them.</desc>
+  <programme start="20261206143700 +0100" stop="20261206161200 +0100" channel="starz-stz7">
+    <title lang="en">Walk Of Shame</title>
+    <desc lang="en">Stranded in L.A. after a one-night stand, a reporter races to make the biggest job interview of her life - without her phone, ID, car, or money.</desc>
   </programme>
-  <programme start="20261205153000 +0100" stop="20261205171800 +0100" channel="starz-stz8">
-    <title lang="en">The Fast and the Furious</title>
-    <desc lang="en">A young L.A. cop goes undercover to infiltrate a gang of street racers who operate a hijacking ring - but what will happen when his cover gets blown?</desc>
+  <programme start="20261206161200 +0100" stop="20261206174400 +0100" channel="starz-stz7">
+    <title lang="en">Serendipity</title>
+    <desc lang="en">A chance meeting leads Jonathan and Sara to trust fate. Years later, they remain unable to forget each other despite new lives and commitments.</desc>
   </programme>
-  <programme start="20261205171800 +0100" stop="20261205190600 +0100" channel="starz-stz8">
-    <title lang="en">2 Fast 2 Furious</title>
-    <desc lang="en">Fugitive ex‑cop Brian O'Conner returns to street racing when he's recruited for a risky mission to take down a powerful drug lord.</desc>
+  <programme start="20261206174400 +0100" stop="20261206193100 +0100" channel="starz-stz7">
+    <title lang="en">The Break-Up</title>
+    <desc lang="en">After breaking up, Gary and Brooke refuse to give up their condo. Living together as feuding roommates turns their breakup into an all-out battle.</desc>
   </programme>
-  <programme start="20261205190600 +0100" stop="20261205205100 +0100" channel="starz-stz8">
-    <title lang="en">The Fast and the Furious: Tokyo Drift</title>
-    <desc lang="en">In Tokyo, street racer Sean Boswell embraces drifting and finds himself caught between racing glory and the criminal underworld.</desc>
+  <programme start="20261206193100 +0100" stop="20261206210100 +0100" channel="starz-stz7">
+    <title lang="en">Barefoot</title>
+    <desc lang="en">The &quot;black sheep&quot; from a prominent family brings a naive yet charming psychiatric patient home to meet his uptight clan.</desc>
   </programme>
-  <programme start="20261205205100 +0100" stop="20261205223900 +0100" channel="starz-stz8">
-    <title lang="en">Fast &amp; Furious</title>
-    <desc lang="en">Seeking revenge, Dominic Toretto returns home and clashes once again with Brian O’Conner. A shared enemy forces the rivals into an uneasy alliance.</desc>
+  <programme start="20261206210100 +0100" stop="20261206223600 +0100" channel="starz-stz7">
+    <title lang="en">Walk Of Shame</title>
+    <desc lang="en">Stranded in L.A. after a one-night stand, a reporter races to make the biggest job interview of her life - without her phone, ID, car, or money.</desc>
   </programme>
-  <programme start="20261205223900 +0100" stop="20261206005000 +0100" channel="starz-stz8">
-    <title lang="en">Fast Five</title>
-    <desc lang="en">Hunted in Rio by a federal agent and a drug kingpin, Dominic Toretto and Brian O’Conner plan a massive heist to win their freedom.</desc>
+  <programme start="20261206223600 +0100" stop="20261207001300 +0100" channel="starz-stz7">
+    <title lang="en">She's All That</title>
+    <desc lang="en">After his popular girlfriend leaves him, Zack bets his friends that he can transform the socially awkward Laney into the next prom queen.</desc>
   </programme>
-  <programme start="20261206005000 +0100" stop="20261206030100 +0100" channel="starz-stz8">
-    <title lang="en">Fast &amp; Furious 6</title>
-    <desc lang="en">Dominic Toretto and his crew join Hobbs to stop a team of criminal drivers and earn full pardons that could restore their lives.</desc>
+  <programme start="20261207001300 +0100" stop="20261207020000 +0100" channel="starz-stz7">
+    <title lang="en">The Break-Up</title>
+    <desc lang="en">After breaking up, Gary and Brooke refuse to give up their condo. Living together as feuding roommates turns their breakup into an all-out battle.</desc>
   </programme>
-  <programme start="20261206030100 +0100" stop="20261206051900 +0100" channel="starz-stz8">
-    <title lang="en">Furious 7</title>
-    <desc lang="en">Dom and his crew reunite to stop a relentless assassin and secure a powerful device, embarking on a global mission to protect their family.</desc>
+  <programme start="20261207020000 +0100" stop="20261207033200 +0100" channel="starz-stz7">
+    <title lang="en">Serendipity</title>
+    <desc lang="en">A chance meeting leads Jonathan and Sara to trust fate. Years later, they remain unable to forget each other despite new lives and commitments.</desc>
+  </programme>
+  <programme start="20261207033200 +0100" stop="20261207050300 +0100" channel="starz-stz7">
+    <title lang="en">Barefoot</title>
+    <desc lang="en">The &quot;black sheep&quot; from a prominent family brings a naive yet charming psychiatric patient home to meet his uptight clan.</desc>
+  </programme>
+  <programme start="20261207050300 +0100" stop="20261207064000 +0100" channel="starz-stz7">
+    <title lang="en">She's All That</title>
+    <desc lang="en">After his popular girlfriend leaves him, Zack bets his friends that he can transform the socially awkward Laney into the next prom queen.</desc>
   </programme>
   <programme start="20261206051900 +0100" stop="20261206064900 +0100" channel="starz-stz8">
     <title lang="en">Oscar Shaw</title>
     <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
   </programme>
-  <programme start="20261205054000 +0100" stop="20261205065300 +0100" channel="starz-stz9">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261206064900 +0100" stop="20261206081700 +0100" channel="starz-stz8">
+    <title lang="en">House Of The Rising Sun</title>
+    <desc lang="en">An ex-cop is hunted by the mob and police after a robbery turns deadly. To survive, Ray must find the killer and clear his name before it's too late.</desc>
   </programme>
-  <programme start="20261205065300 +0100" stop="20261205080400 +0100" channel="starz-stz9">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  <programme start="20261206081700 +0100" stop="20261206103600 +0100" channel="starz-stz8">
+    <title lang="en">Star Wars: The Force Awakens</title>
+    <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
   </programme>
-  <programme start="20261205080400 +0100" stop="20261205091500 +0100" channel="starz-stz9">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261206103600 +0100" stop="20261206122900 +0100" channel="starz-stz8">
+    <title lang="en">Pawn Shop Chronicles</title>
+    <desc lang="en">A missing wedding ring sets off a wild chase with meth heads, a vengeful husband, and an Elvis impersonator, all converging at a small-town pawn shop.</desc>
   </programme>
-  <programme start="20261205091500 +0100" stop="20261205102600 +0100" channel="starz-stz9">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  <programme start="20261206122900 +0100" stop="20261206142100 +0100" channel="starz-stz8">
+    <title lang="en">Submergence</title>
+    <desc lang="en">Separated by fate, a captured British spy in Somalia and a bio-mathematician diving to the ocean floor fight for survival on dangerous missions.</desc>
   </programme>
-  <programme start="20261205102600 +0100" stop="20261205114100 +0100" channel="starz-stz9">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261205114100 +0100" stop="20261205131000 +0100" channel="starz-stz9">
-    <title lang="en">Motives</title>
-    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
-  </programme>
-  <programme start="20261205131000 +0100" stop="20261205145600 +0100" channel="starz-stz9">
+  <programme start="20261206142100 +0100" stop="20261206160600 +0100" channel="starz-stz8">
     <title lang="en">The Bounce Back</title>
     <desc lang="en">A relationship guru finds himself falling for an attractive licensed therapist who questions his methods and disagrees with his theories on love.</desc>
   </programme>
-  <programme start="20261205145600 +0100" stop="20261205163500 +0100" channel="starz-stz9">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  <programme start="20261206160600 +0100" stop="20261206174800 +0100" channel="starz-stz8">
+    <title lang="en">Alex Cross</title>
+    <desc lang="en">A detective faces his darkest case yet: a lethal assassin who tortures victims and tests every limit of his resolve, morality, and physical endurance.</desc>
   </programme>
-  <programme start="20261205163500 +0100" stop="20261205174700 +0100" channel="starz-stz9">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  <programme start="20261206174800 +0100" stop="20261206190100 +0100" channel="starz-stz8">
+    <title lang="en">S2 E10 - Twelfth Night</title>
+    <desc lang="en">Friends and enemies alike attend annual Twelfth Night Festivities - with murderous results. Julia attempts a desperate escape.</desc>
   </programme>
-  <programme start="20261205174700 +0100" stop="20261205190000 +0100" channel="starz-stz9">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261206190100 +0100" stop="20261206211200 +0100" channel="starz-stz8">
+    <title lang="en">Fast Five</title>
+    <desc lang="en">Hunted in Rio by a federal agent and a drug kingpin, Dominic Toretto and Brian O’Conner plan a massive heist to win their freedom.</desc>
   </programme>
-  <programme start="20261205190000 +0100" stop="20261205205000 +0100" channel="starz-stz9">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
+  <programme start="20261206211200 +0100" stop="20261206233100 +0100" channel="starz-stz8">
+    <title lang="en">Star Wars: The Force Awakens</title>
+    <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
   </programme>
-  <programme start="20261205205000 +0100" stop="20261205230000 +0100" channel="starz-stz9">
-    <title lang="en">Inside Man</title>
-    <desc lang="en">A police detective, a bank robber, and a broker enter high-stakes negotiations after the criminal's brilliant heist spirals into a hostage situation.</desc>
+  <programme start="20261206233100 +0100" stop="20261207012400 +0100" channel="starz-stz8">
+    <title lang="en">Submergence</title>
+    <desc lang="en">Separated by fate, a captured British spy in Somalia and a bio-mathematician diving to the ocean floor fight for survival on dangerous missions.</desc>
   </programme>
-  <programme start="20261205230000 +0100" stop="20261206001200 +0100" channel="starz-stz9">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  <programme start="20261207012400 +0100" stop="20261207030000 +0100" channel="starz-stz8">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
   </programme>
-  <programme start="20261206001200 +0100" stop="20261206012500 +0100" channel="starz-stz9">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261207030000 +0100" stop="20261207044200 +0100" channel="starz-stz8">
+    <title lang="en">Alex Cross</title>
+    <desc lang="en">A detective faces his darkest case yet: a lethal assassin who tortures victims and tests every limit of his resolve, morality, and physical endurance.</desc>
   </programme>
-  <programme start="20261206012500 +0100" stop="20261206030000 +0100" channel="starz-stz9">
-    <title lang="en">Splash City</title>
-    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
-  </programme>
-  <programme start="20261206030000 +0100" stop="20261206041400 +0100" channel="starz-stz9">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261206041400 +0100" stop="20261206052700 +0100" channel="starz-stz9">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261207044200 +0100" stop="20261207070100 +0100" channel="starz-stz8">
+    <title lang="en">Flight</title>
+    <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
   </programme>
   <programme start="20261206052700 +0100" stop="20261206064100 +0100" channel="starz-stz9">
     <title lang="en">S3 E1 - Stack City</title>
     <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261206064100 +0100" stop="20261206075400 +0100" channel="starz-stz9">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261206075400 +0100" stop="20261206090800 +0100" channel="starz-stz9">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261206090800 +0100" stop="20261206102100 +0100" channel="starz-stz9">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261206102100 +0100" stop="20261206120000 +0100" channel="starz-stz9">
+    <title lang="en">In Too Deep</title>
+    <desc lang="en">An undercover cop infiltrates a deadly crime lord's syndicate, only to lose himself as his real identity blurs with his criminal street persona.</desc>
+  </programme>
+  <programme start="20261206120000 +0100" stop="20261206141000 +0100" channel="starz-stz9">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261206141000 +0100" stop="20261206154100 +0100" channel="starz-stz9">
+    <title lang="en">Oscar Shaw</title>
+    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
+  </programme>
+  <programme start="20261206154100 +0100" stop="20261206175600 +0100" channel="starz-stz9">
+    <title lang="en">Miami Vice</title>
+    <desc lang="en">Detectives Crockett and Tubbs investigate the murders of two federal agents, pulling them deep into the lethal world of drug traffickers.</desc>
+  </programme>
+  <programme start="20261206175600 +0100" stop="20261206201700 +0100" channel="starz-stz9">
+    <title lang="en">Furious 7</title>
+    <desc lang="en">Dom and his crew reunite to stop a relentless assassin and secure a powerful device, embarking on a global mission to protect their family.</desc>
+  </programme>
+  <programme start="20261206201700 +0100" stop="20261206213000 +0100" channel="starz-stz9">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261206213000 +0100" stop="20261206224100 +0100" channel="starz-stz9">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261206224100 +0100" stop="20261207003000 +0100" channel="starz-stz9">
+    <title lang="en">2 Fast 2 Furious</title>
+    <desc lang="en">Fugitive ex‑cop Brian O'Conner returns to street racing when he's recruited for a risky mission to take down a powerful drug lord.</desc>
+  </programme>
+  <programme start="20261207003000 +0100" stop="20261207020100 +0100" channel="starz-stz9">
+    <title lang="en">Oscar Shaw</title>
+    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
+  </programme>
+  <programme start="20261207020100 +0100" stop="20261207031500 +0100" channel="starz-stz9">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261207031500 +0100" stop="20261207042800 +0100" channel="starz-stz9">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261207042800 +0100" stop="20261207054000 +0100" channel="starz-stz9">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261207054000 +0100" stop="20261207065300 +0100" channel="starz-stz9">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
 </tv>
