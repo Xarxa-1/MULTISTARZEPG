@@ -21,430 +21,448 @@
   <channel id="starz-stz9">
     <display-name>STARZ Encore (STZ9)</display-name>
   </channel>
-  <programme start="20261209045000 +0100" stop="20261209064900 +0100" channel="starz-stz1">
-    <title lang="en">Ted 2</title>
-    <desc lang="en">Declared legal property by the state, a foulmouthed teddy bear and his best friend team up with a pot-loving lawyer to fight for his personhood.</desc>
-  </programme>
-  <programme start="20261209064900 +0100" stop="20261209082200 +0100" channel="starz-stz1">
-    <title lang="en">The Mortician</title>
-    <desc lang="en">A solitary mortician's life is turned upside down when a boy shows up at his doorstep after witnessing his mother's murder.</desc>
-  </programme>
-  <programme start="20261209082200 +0100" stop="20261209100000 +0100" channel="starz-stz1">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
-  </programme>
-  <programme start="20261209105000 +0100" stop="20261209130700 +0100" channel="starz-stz1">
-    <title lang="en">Hostiles</title>
-    <desc lang="en">In 1892, a legendary Army captain reluctantly agrees to escort a Cheyenne chief and his family through dangerous territory.</desc>
-  </programme>
-  <programme start="20261209130700 +0100" stop="20261209144000 +0100" channel="starz-stz1">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
-  </programme>
-  <programme start="20261209144000 +0100" stop="20261209161100 +0100" channel="starz-stz1">
-    <title lang="en">Must Love Christmas</title>
-    <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
-  </programme>
-  <programme start="20261209161100 +0100" stop="20261209171000 +0100" channel="starz-stz1">
-    <title lang="en">S8 E5 - Send for the Devil</title>
-    <desc lang="en">With the Siege of Savannah raging nearby, Brianna and Roger find themselves on opposite sides of the conflict. Jamie confronts his demons at Lodge.</desc>
-  </programme>
-  <programme start="20261209171000 +0100" stop="20261209181300 +0100" channel="starz-stz1">
-    <title lang="en">S8 E6 - Blessed Are the Merciful</title>
-    <desc lang="en">The Frasers and the MacKenzies recover after battle. Ian and Rachel meet someone who they hope can help them find Emily.</desc>
-  </programme>
-  <programme start="20261209181300 +0100" stop="20261209195100 +0100" channel="starz-stz1">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
-  </programme>
-  <programme start="20261209195100 +0100" stop="20261209213100 +0100" channel="starz-stz1">
-    <title lang="en">Home Again</title>
-    <desc lang="en">A single mother in Los Angeles experiences an unexpected twist in her life when she invites three young men to live with her.</desc>
-  </programme>
-  <programme start="20261209213100 +0100" stop="20261209234000 +0100" channel="starz-stz1">
-    <title lang="en">Gridiron Gang</title>
-    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
-  </programme>
-  <programme start="20261209234000 +0100" stop="20261210011300 +0100" channel="starz-stz1">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
-  </programme>
-  <programme start="20261210011300 +0100" stop="20261210030000 +0100" channel="starz-stz1">
-    <title lang="en">Unexpected Christmas</title>
-    <desc lang="en">A family's perfect Christmas reunion is upended when old rivalries, secrets, and romantic mix-ups come to a head.</desc>
-  </programme>
-  <programme start="20261210030000 +0100" stop="20261210043600 +0100" channel="starz-stz1">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
-  </programme>
   <programme start="20261210043600 +0100" stop="20261210064200 +0100" channel="starz-stz1">
     <title lang="en">Gridiron Gang</title>
     <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
   </programme>
-  <programme start="20261209043200 +0100" stop="20261209060100 +0100" channel="starz-stz3">
-    <title lang="en">CB4</title>
-    <desc lang="en">A middle-class kid poses as a tough gangsta rapper to form the hit group CB4, but the real criminal he mimicked is out for revenge, not autographs.</desc>
+  <programme start="20261210064200 +0100" stop="20261210085400 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
   </programme>
-  <programme start="20261209060100 +0100" stop="20261209071300 +0100" channel="starz-stz3">
+  <programme start="20261210085400 +0100" stop="20261210101500 +0100" channel="starz-stz1">
+    <title lang="en">Welcome to Sudden Death</title>
+    <desc lang="en">When terrorists take a packed arena and kidnap his daughter, an ex-special forces security guard races against the clock to save everyone inside.</desc>
+  </programme>
+  <programme start="20261210101500 +0100" stop="20261210122100 +0100" channel="starz-stz1">
+    <title lang="en">Gridiron Gang</title>
+    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
+  </programme>
+  <programme start="20261210122100 +0100" stop="20261210143100 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261210143100 +0100" stop="20261210161000 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261210161000 +0100" stop="20261210171300 +0100" channel="starz-stz1">
+    <title lang="en">S8 E7 - Evidence of Things Not Seen</title>
+    <desc lang="en">Jamie and Claire search for answers regarding a past tragedy that once threatened to tear them apart.</desc>
+  </programme>
+  <programme start="20261210171300 +0100" stop="20261210181100 +0100" channel="starz-stz1">
+    <title lang="en">S8 E8 - In the Forest</title>
+    <desc lang="en">Claire and Jamie receive an unexpected visitor on the Ridge.</desc>
+  </programme>
+  <programme start="20261210181100 +0100" stop="20261210194100 +0100" channel="starz-stz1">
+    <title lang="en">Motives</title>
+    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
+  </programme>
+  <programme start="20261210194100 +0100" stop="20261210211600 +0100" channel="starz-stz1">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
+  </programme>
+  <programme start="20261210211600 +0100" stop="20261210232600 +0100" channel="starz-stz1">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261210232600 +0100" stop="20261211010000 +0100" channel="starz-stz1">
+    <title lang="en">Fist Fight</title>
+    <desc lang="en">When a teacher's actions cost a colleague his job, the dispute escalates into an after-school showdown.</desc>
+  </programme>
+  <programme start="20261211010000 +0100" stop="20261211023000 +0100" channel="starz-stz1">
+    <title lang="en">Motives</title>
+    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
+  </programme>
+  <programme start="20261211023000 +0100" stop="20261211040500 +0100" channel="starz-stz1">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
+  </programme>
+  <programme start="20261211040500 +0100" stop="20261211051900 +0100" channel="starz-stz1">
     <title lang="en">S3 E1 - Stack City</title>
     <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
-  <programme start="20261209071300 +0100" stop="20261209082400 +0100" channel="starz-stz3">
+  <programme start="20261211051900 +0100" stop="20261211063200 +0100" channel="starz-stz1">
     <title lang="en">S3 E2 - Monster</title>
     <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261209082400 +0100" stop="20261209100000 +0100" channel="starz-stz3">
-    <title lang="en">Plan C</title>
-    <desc lang="en">A secret grassroots organization fights to expand access to abortion pills across the United States.</desc>
-  </programme>
-  <programme start="20261209105000 +0100" stop="20261209123800 +0100" channel="starz-stz3">
-    <title lang="en">Come As You Are</title>
-    <desc lang="en">Three disabled young men flee their overbearing parents on a road trip to a Montreal brothel to lose their virginity and claim independence.</desc>
-  </programme>
-  <programme start="20261209123800 +0100" stop="20261209143500 +0100" channel="starz-stz3">
-    <title lang="en">Triple 9</title>
-    <desc lang="en">Two Atlanta cops suspect their own squad is tied to a bank robbery and race to uncover deep corruption before they become the next targets.</desc>
-  </programme>
-  <programme start="20261209143500 +0100" stop="20261209161900 +0100" channel="starz-stz3">
-    <title lang="en">House Arrest</title>
-    <desc lang="en">Chanel is living the high life until she is wrongfully arrested while out shopping. Now under house arrest, she must adjust to her new lifestyle.</desc>
-  </programme>
-  <programme start="20261209161900 +0100" stop="20261209173000 +0100" channel="starz-stz3">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261209173000 +0100" stop="20261209184100 +0100" channel="starz-stz3">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261209184100 +0100" stop="20261209202600 +0100" channel="starz-stz3">
-    <title lang="en">The Bounce Back</title>
-    <desc lang="en">A relationship guru finds himself falling for an attractive licensed therapist who questions his methods and disagrees with his theories on love.</desc>
-  </programme>
-  <programme start="20261209202600 +0100" stop="20261209213700 +0100" channel="starz-stz3">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261209213700 +0100" stop="20261209224800 +0100" channel="starz-stz3">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261209224800 +0100" stop="20261210001300 +0100" channel="starz-stz3">
-    <title lang="en">Next Day Air</title>
-    <desc lang="en">A courier misdelivers high-grade product to two bumbling wannabes, putting them in the crosshairs of their violent, mob-connected neighbors.</desc>
-  </programme>
-  <programme start="20261210001300 +0100" stop="20261210015700 +0100" channel="starz-stz3">
-    <title lang="en">House Arrest</title>
-    <desc lang="en">Chanel is living the high life until she is wrongfully arrested while out shopping. Now under house arrest, she must adjust to her new lifestyle.</desc>
-  </programme>
-  <programme start="20261210015700 +0100" stop="20261210035300 +0100" channel="starz-stz3">
-    <title lang="en">Triple 9</title>
-    <desc lang="en">Two Atlanta cops suspect their own squad is tied to a bank robbery and race to uncover deep corruption before they become the next targets.</desc>
-  </programme>
-  <programme start="20261210035300 +0100" stop="20261210050400 +0100" channel="starz-stz3">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
   <programme start="20261210050400 +0100" stop="20261210061500 +0100" channel="starz-stz3">
     <title lang="en">S3 E2 - Monster</title>
     <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
-  <programme start="20261209054500 +0100" stop="20261209074400 +0100" channel="starz-stz5">
-    <title lang="en">Closing The Ring</title>
-    <desc lang="en">During the 1940s, a young man searches for the proper owner of a ring that belonged to a U.S. World War II bomber who crashed in Northern Ireland.</desc>
+  <programme start="20261210061500 +0100" stop="20261210080500 +0100" channel="starz-stz3">
+    <title lang="en">The Marriage Chronicles</title>
+    <desc lang="en">Three married couples seek guidance from a marriage counselor. At a retreat, they are asked to express their deepest emotions and wildest desires.</desc>
   </programme>
-  <programme start="20261209074400 +0100" stop="20261209100000 +0100" channel="starz-stz5">
-    <title lang="en">The Promise</title>
-    <desc lang="en">In 1914, two men compete for Ana’s love as the Ottoman Empire falls. Their shared Armenian roots force them to unite to survive the chaos.</desc>
+  <programme start="20261210080500 +0100" stop="20261210094300 +0100" channel="starz-stz3">
+    <title lang="en">In Too Deep</title>
+    <desc lang="en">An undercover cop infiltrates a deadly crime lord's syndicate, only to lose himself as his real identity blurs with his criminal street persona.</desc>
   </programme>
-  <programme start="20261209105000 +0100" stop="20261209122500 +0100" channel="starz-stz5">
-    <title lang="en">Dìdi</title>
-    <desc lang="en">In 2008, during the last summer before high school begins, a 13-year-old Taiwanese American boy learns to skate, flirt, and love his mom.</desc>
+  <programme start="20261210094300 +0100" stop="20261210111600 +0100" channel="starz-stz3">
+    <title lang="en">Tales From The Crypt Presents: Demon Knight</title>
+    <desc lang="en">A drifter with a sacred key joins forces with hotel guests to stop a demonic Collector and his army of ghouls.</desc>
   </programme>
-  <programme start="20261209122500 +0100" stop="20261209140200 +0100" channel="starz-stz5">
-    <title lang="en">Hemingway's Garden Of Eden</title>
-    <desc lang="en">A young writer, fresh from WWI, embarks on a European journey with his wife and her alluring Italian girlfriend, navigating love, tension, and desire.</desc>
+  <programme start="20261210111600 +0100" stop="20261210130600 +0100" channel="starz-stz3">
+    <title lang="en">2 Guns</title>
+    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
   </programme>
-  <programme start="20261209140200 +0100" stop="20261209152900 +0100" channel="starz-stz5">
-    <title lang="en">Interrogation</title>
-    <desc lang="en">An FBI agent injures a gunman during a confrontation. The subsequent interrogation uncovers elements of a plot that poses a threat to the city.</desc>
+  <programme start="20261210130600 +0100" stop="20261210144200 +0100" channel="starz-stz3">
+    <title lang="en">Juice</title>
+    <desc lang="en">Four urban teens become entangled in their quest for power and happiness, which they call &quot;the juice.&quot;</desc>
   </programme>
-  <programme start="20261209152900 +0100" stop="20261209170600 +0100" channel="starz-stz5">
-    <title lang="en">Pretty Thing</title>
-    <desc lang="en">A successful executive struggles with a scorned young lover who takes his obsession too far.</desc>
+  <programme start="20261210144200 +0100" stop="20261210161400 +0100" channel="starz-stz3">
+    <title lang="en">The Defender</title>
+    <desc lang="en">During the war on terror, Lance Rockford leads a secret service team into a crisis that challenges their beliefs when a top official goes missing.</desc>
   </programme>
-  <programme start="20261209170600 +0100" stop="20261209185800 +0100" channel="starz-stz5">
-    <title lang="en">Submergence</title>
-    <desc lang="en">Separated by fate, a captured British spy in Somalia and a bio-mathematician diving to the ocean floor fight for survival on dangerous missions.</desc>
+  <programme start="20261210161400 +0100" stop="20261210175000 +0100" channel="starz-stz3">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
   </programme>
-  <programme start="20261209185800 +0100" stop="20261209204400 +0100" channel="starz-stz5">
-    <title lang="en">Mad To Be Normal</title>
-    <desc lang="en">Psychiatrist R.D. Laing's radical 1960s LSD experiments with mentally ill patients sparked fierce medical outrage and reshaped global mental health.</desc>
+  <programme start="20261210175000 +0100" stop="20261210194000 +0100" channel="starz-stz3">
+    <title lang="en">2 Guns</title>
+    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
   </programme>
-  <programme start="20261209204400 +0100" stop="20261209225800 +0100" channel="starz-stz5">
-    <title lang="en">The Promise</title>
-    <desc lang="en">In 1914, two men compete for Ana’s love as the Ottoman Empire falls. Their shared Armenian roots force them to unite to survive the chaos.</desc>
+  <programme start="20261210194000 +0100" stop="20261210211600 +0100" channel="starz-stz3">
+    <title lang="en">Crew 2 Crew</title>
+    <desc lang="en">After joining a break‑dancing troupe, Luca leaves his small town behind and faces a difficult choice between love, family, and his dreams.</desc>
   </programme>
-  <programme start="20261209225800 +0100" stop="20261210005100 +0100" channel="starz-stz5">
-    <title lang="en">Submergence</title>
-    <desc lang="en">Separated by fate, a captured British spy in Somalia and a bio-mathematician diving to the ocean floor fight for survival on dangerous missions.</desc>
+  <programme start="20261210211600 +0100" stop="20261210224800 +0100" channel="starz-stz3">
+    <title lang="en">The Defender</title>
+    <desc lang="en">During the war on terror, Lance Rockford leads a secret service team into a crisis that challenges their beliefs when a top official goes missing.</desc>
   </programme>
-  <programme start="20261210005100 +0100" stop="20261210022800 +0100" channel="starz-stz5">
-    <title lang="en">Hemingway's Garden Of Eden</title>
-    <desc lang="en">A young writer, fresh from WWI, embarks on a European journey with his wife and her alluring Italian girlfriend, navigating love, tension, and desire.</desc>
+  <programme start="20261210224800 +0100" stop="20261211002400 +0100" channel="starz-stz3">
+    <title lang="en">Juice</title>
+    <desc lang="en">Four urban teens become entangled in their quest for power and happiness, which they call &quot;the juice.&quot;</desc>
   </programme>
-  <programme start="20261210022800 +0100" stop="20261210040200 +0100" channel="starz-stz5">
-    <title lang="en">Naked Singularity</title>
-    <desc lang="en">An idealistic NYC public defender burned out by the system takes matters into his own hands when he joins an old client on a high-stakes drug heist.</desc>
+  <programme start="20261211002400 +0100" stop="20261211020000 +0100" channel="starz-stz3">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
   </programme>
-  <programme start="20261210040200 +0100" stop="20261210054800 +0100" channel="starz-stz5">
-    <title lang="en">Mad To Be Normal</title>
-    <desc lang="en">Psychiatrist R.D. Laing's radical 1960s LSD experiments with mentally ill patients sparked fierce medical outrage and reshaped global mental health.</desc>
+  <programme start="20261211020000 +0100" stop="20261211031100 +0100" channel="starz-stz3">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261211031100 +0100" stop="20261211042200 +0100" channel="starz-stz3">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  </programme>
+  <programme start="20261211042200 +0100" stop="20261211061200 +0100" channel="starz-stz3">
+    <title lang="en">2 Guns</title>
+    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
   </programme>
   <programme start="20261210054800 +0100" stop="20261210073700 +0100" channel="starz-stz5">
     <title lang="en">Come As You Are</title>
     <desc lang="en">Three disabled young men flee their overbearing parents on a road trip to a Montreal brothel to lose their virginity and claim independence.</desc>
   </programme>
-  <programme start="20261209045000 +0100" stop="20261209064900 +0100" channel="starz-stz6">
-    <title lang="en">Ted 2</title>
-    <desc lang="en">Declared legal property by the state, a foulmouthed teddy bear and his best friend team up with a pot-loving lawyer to fight for his personhood.</desc>
+  <programme start="20261210073700 +0100" stop="20261210091900 +0100" channel="starz-stz5">
+    <title lang="en">You and I</title>
+    <desc lang="en">Two teenage girls fall in love after meeting at a t.A.T.u concert and are swept into a dangerous world of obsession, drug abuse and murder.</desc>
   </programme>
-  <programme start="20261209064900 +0100" stop="20261209082200 +0100" channel="starz-stz6">
-    <title lang="en">The Mortician</title>
-    <desc lang="en">A solitary mortician's life is turned upside down when a boy shows up at his doorstep after witnessing his mother's murder.</desc>
+  <programme start="20261210091900 +0100" stop="20261210104600 +0100" channel="starz-stz5">
+    <title lang="en">Bending All The Rules</title>
+    <desc lang="en">A free-spirited photographer confronts her fear of commitment when two wildly different men wage a fierce and funny battle for her affections.</desc>
   </programme>
-  <programme start="20261209082200 +0100" stop="20261209100000 +0100" channel="starz-stz6">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
+  <programme start="20261210104600 +0100" stop="20261210120900 +0100" channel="starz-stz5">
+    <title lang="en">Freezer</title>
+    <desc lang="en">An everyday guy must fight for his life after Russian thugs trap him inside an industrial freezer, demanding he return millions of dollars.</desc>
   </programme>
-  <programme start="20261209105000 +0100" stop="20261209130700 +0100" channel="starz-stz6">
-    <title lang="en">Hostiles</title>
-    <desc lang="en">In 1892, a legendary Army captain reluctantly agrees to escort a Cheyenne chief and his family through dangerous territory.</desc>
+  <programme start="20261210120900 +0100" stop="20261210133500 +0100" channel="starz-stz5">
+    <title lang="en">Blood Of Redemption</title>
+    <desc lang="en">After betrayal costs him his freedom, family, and future, Quinn Forte teams with a trusted ally to take on the criminals who destroyed his life.</desc>
   </programme>
-  <programme start="20261209130700 +0100" stop="20261209144000 +0100" channel="starz-stz6">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
+  <programme start="20261210133500 +0100" stop="20261210151000 +0100" channel="starz-stz5">
+    <title lang="en">The Hatred</title>
+    <desc lang="en">Four young women travel to their college professor's new country home for a weekend getaway, only to discover that the house has a malevolent past.</desc>
   </programme>
-  <programme start="20261209144000 +0100" stop="20261209161100 +0100" channel="starz-stz6">
-    <title lang="en">Must Love Christmas</title>
-    <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
+  <programme start="20261210151000 +0100" stop="20261210164400 +0100" channel="starz-stz5">
+    <title lang="en">Naked Singularity</title>
+    <desc lang="en">An idealistic NYC public defender burned out by the system takes matters into his own hands when he joins an old client on a high-stakes drug heist.</desc>
   </programme>
-  <programme start="20261209161100 +0100" stop="20261209171000 +0100" channel="starz-stz6">
-    <title lang="en">S8 E5 - Send for the Devil</title>
-    <desc lang="en">With the Siege of Savannah raging nearby, Brianna and Roger find themselves on opposite sides of the conflict. Jamie confronts his demons at Lodge.</desc>
+  <programme start="20261210164400 +0100" stop="20261210181800 +0100" channel="starz-stz5">
+    <title lang="en">One Last Heist</title>
+    <desc lang="en">In this true story, an ex-con partners with four aging thieves to rob the vaults beneath London's diamond district over Easter weekend, 2015.</desc>
   </programme>
-  <programme start="20261209171000 +0100" stop="20261209181300 +0100" channel="starz-stz6">
-    <title lang="en">S8 E6 - Blessed Are the Merciful</title>
-    <desc lang="en">The Frasers and the MacKenzies recover after battle. Ian and Rachel meet someone who they hope can help them find Emily.</desc>
+  <programme start="20261210181800 +0100" stop="20261210194500 +0100" channel="starz-stz5">
+    <title lang="en">Bending All The Rules</title>
+    <desc lang="en">A free-spirited photographer confronts her fear of commitment when two wildly different men wage a fierce and funny battle for her affections.</desc>
   </programme>
-  <programme start="20261209181300 +0100" stop="20261209195100 +0100" channel="starz-stz6">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
+  <programme start="20261210194500 +0100" stop="20261210210800 +0100" channel="starz-stz5">
+    <title lang="en">Phobic</title>
+    <desc lang="en">A fragile homicide detective sees similarities between herself and the victims of a killer who is murdering phobics by exposing them to their fears.</desc>
   </programme>
-  <programme start="20261209195100 +0100" stop="20261209213100 +0100" channel="starz-stz6">
-    <title lang="en">Home Again</title>
-    <desc lang="en">A single mother in Los Angeles experiences an unexpected twist in her life when she invites three young men to live with her.</desc>
+  <programme start="20261210210800 +0100" stop="20261210231900 +0100" channel="starz-stz5">
+    <title lang="en">The Red Violin</title>
+    <desc lang="en">An antique violin, made in 1681 and painted with a maker's wife's blood, travels through four countries before reaching a Montreal auction.</desc>
   </programme>
-  <programme start="20261209213100 +0100" stop="20261209234000 +0100" channel="starz-stz6">
-    <title lang="en">Gridiron Gang</title>
-    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
+  <programme start="20261210231900 +0100" stop="20261211004500 +0100" channel="starz-stz5">
+    <title lang="en">Blood Of Redemption</title>
+    <desc lang="en">After betrayal costs him his freedom, family, and future, Quinn Forte teams with a trusted ally to take on the criminals who destroyed his life.</desc>
   </programme>
-  <programme start="20261209234000 +0100" stop="20261210011300 +0100" channel="starz-stz6">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
+  <programme start="20261211004500 +0100" stop="20261211022700 +0100" channel="starz-stz5">
+    <title lang="en">You and I</title>
+    <desc lang="en">Two teenage girls fall in love after meeting at a t.A.T.u concert and are swept into a dangerous world of obsession, drug abuse and murder.</desc>
   </programme>
-  <programme start="20261210011300 +0100" stop="20261210030000 +0100" channel="starz-stz6">
-    <title lang="en">Unexpected Christmas</title>
-    <desc lang="en">A family's perfect Christmas reunion is upended when old rivalries, secrets, and romantic mix-ups come to a head.</desc>
+  <programme start="20261211022700 +0100" stop="20261211040100 +0100" channel="starz-stz5">
+    <title lang="en">One Last Heist</title>
+    <desc lang="en">In this true story, an ex-con partners with four aging thieves to rob the vaults beneath London's diamond district over Easter weekend, 2015.</desc>
   </programme>
-  <programme start="20261210030000 +0100" stop="20261210043600 +0100" channel="starz-stz6">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
+  <programme start="20261211040100 +0100" stop="20261211061200 +0100" channel="starz-stz5">
+    <title lang="en">The Red Violin</title>
+    <desc lang="en">An antique violin, made in 1681 and painted with a maker's wife's blood, travels through four countries before reaching a Montreal auction.</desc>
   </programme>
   <programme start="20261210043600 +0100" stop="20261210064200 +0100" channel="starz-stz6">
     <title lang="en">Gridiron Gang</title>
     <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
   </programme>
-  <programme start="20261209050600 +0100" stop="20261209063900 +0100" channel="starz-stz7">
-    <title lang="en">These Girls</title>
-    <desc lang="en">Three friends share the older married man they all desire, leaving him desperate to keep up.</desc>
+  <programme start="20261210064200 +0100" stop="20261210085400 +0100" channel="starz-stz6">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
   </programme>
-  <programme start="20261209063900 +0100" stop="20261209075900 +0100" channel="starz-stz7">
-    <title lang="en">Bart Got A Room</title>
-    <desc lang="en">Danny spends $600 on prom but lacks a date. Bad advice and teasing friends cause panic - especially when Bart, the school's biggest nerd, gets a date.</desc>
+  <programme start="20261210085400 +0100" stop="20261210101500 +0100" channel="starz-stz6">
+    <title lang="en">Welcome to Sudden Death</title>
+    <desc lang="en">When terrorists take a packed arena and kidnap his daughter, an ex-special forces security guard races against the clock to save everyone inside.</desc>
   </programme>
-  <programme start="20261209075900 +0100" stop="20261209100000 +0100" channel="starz-stz7">
-    <title lang="en">It's Complicated</title>
-    <desc lang="en">A decade after their divorce, a bakery owner and her ex-husband start a secret affair, complicating their lives with new partners and old feelings.</desc>
+  <programme start="20261210101500 +0100" stop="20261210122100 +0100" channel="starz-stz6">
+    <title lang="en">Gridiron Gang</title>
+    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
   </programme>
-  <programme start="20261209105000 +0100" stop="20261209122300 +0100" channel="starz-stz7">
-    <title lang="en">Twice Upon A Yesterday</title>
-    <desc lang="en">An out-of-work actor, eager to rekindle his romance with his ex-girlfriend, unexpectedly discovers a way to reverse time.</desc>
+  <programme start="20261210122100 +0100" stop="20261210143100 +0100" channel="starz-stz6">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
   </programme>
-  <programme start="20261209122300 +0100" stop="20261209135700 +0100" channel="starz-stz7">
-    <title lang="en">Vamps</title>
-    <desc lang="en">A pair of sexy young vampires - who are trying to swear off human blood - hit the dating scene in NYC, where they meet a cute guy named Van Helsing!</desc>
+  <programme start="20261210143100 +0100" stop="20261210161000 +0100" channel="starz-stz6">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
   </programme>
-  <programme start="20261209135700 +0100" stop="20261209153900 +0100" channel="starz-stz7">
-    <title lang="en">There's Something In The Barn</title>
-    <desc lang="en">A family inherits a remote Norwegian estate, unaware a deadly barn elf lurks there, ready to defend its land from outsiders.</desc>
+  <programme start="20261210161000 +0100" stop="20261210171300 +0100" channel="starz-stz6">
+    <title lang="en">S8 E7 - Evidence of Things Not Seen</title>
+    <desc lang="en">Jamie and Claire search for answers regarding a past tragedy that once threatened to tear them apart.</desc>
   </programme>
-  <programme start="20261209153900 +0100" stop="20261209174100 +0100" channel="starz-stz7">
-    <title lang="en">It's Complicated</title>
-    <desc lang="en">A decade after their divorce, a bakery owner and her ex-husband start a secret affair, complicating their lives with new partners and old feelings.</desc>
+  <programme start="20261210171300 +0100" stop="20261210181100 +0100" channel="starz-stz6">
+    <title lang="en">S8 E8 - In the Forest</title>
+    <desc lang="en">Claire and Jamie receive an unexpected visitor on the Ridge.</desc>
   </programme>
-  <programme start="20261209174100 +0100" stop="20261209192700 +0100" channel="starz-stz7">
-    <title lang="en">The Dangerous Lives Of Altar Boys</title>
-    <desc lang="en">A group of Catholic school students rebel against the strict and repressive teaching of Sister Asumpta.</desc>
+  <programme start="20261210181100 +0100" stop="20261210194100 +0100" channel="starz-stz6">
+    <title lang="en">Motives</title>
+    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
   </programme>
-  <programme start="20261209192700 +0100" stop="20261209211300 +0100" channel="starz-stz7">
-    <title lang="en">Time Freak</title>
-    <desc lang="en">A physics prodigy uses a time machine to win back his ex, learning perfection isn't possible.</desc>
+  <programme start="20261210194100 +0100" stop="20261210211600 +0100" channel="starz-stz6">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
   </programme>
-  <programme start="20261209211300 +0100" stop="20261209224500 +0100" channel="starz-stz7">
-    <title lang="en">Breathless</title>
-    <desc lang="en">After killing her bank-robber husband, a Texas housewife must dispose of the body and find the loot while avoiding the local sheriff.</desc>
+  <programme start="20261210211600 +0100" stop="20261210232600 +0100" channel="starz-stz6">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
   </programme>
-  <programme start="20261209224500 +0100" stop="20261210002600 +0100" channel="starz-stz7">
-    <title lang="en">There's Something In The Barn</title>
-    <desc lang="en">A family inherits a remote Norwegian estate, unaware a deadly barn elf lurks there, ready to defend its land from outsiders.</desc>
+  <programme start="20261210232600 +0100" stop="20261211010000 +0100" channel="starz-stz6">
+    <title lang="en">Fist Fight</title>
+    <desc lang="en">When a teacher's actions cost a colleague his job, the dispute escalates into an after-school showdown.</desc>
   </programme>
-  <programme start="20261210002600 +0100" stop="20261210020000 +0100" channel="starz-stz7">
-    <title lang="en">Vamps</title>
-    <desc lang="en">A pair of sexy young vampires - who are trying to swear off human blood - hit the dating scene in NYC, where they meet a cute guy named Van Helsing!</desc>
+  <programme start="20261211010000 +0100" stop="20261211023000 +0100" channel="starz-stz6">
+    <title lang="en">Motives</title>
+    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
   </programme>
-  <programme start="20261210020000 +0100" stop="20261210034600 +0100" channel="starz-stz7">
-    <title lang="en">Time Freak</title>
-    <desc lang="en">A physics prodigy uses a time machine to win back his ex, learning perfection isn't possible.</desc>
+  <programme start="20261211023000 +0100" stop="20261211040500 +0100" channel="starz-stz6">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
   </programme>
-  <programme start="20261210034600 +0100" stop="20261210053200 +0100" channel="starz-stz7">
-    <title lang="en">The Dangerous Lives Of Altar Boys</title>
-    <desc lang="en">A group of Catholic school students rebel against the strict and repressive teaching of Sister Asumpta.</desc>
+  <programme start="20261211040500 +0100" stop="20261211051900 +0100" channel="starz-stz6">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261211051900 +0100" stop="20261211063200 +0100" channel="starz-stz6">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
   <programme start="20261210053200 +0100" stop="20261210070400 +0100" channel="starz-stz7">
     <title lang="en">Breathless</title>
     <desc lang="en">After killing her bank-robber husband, a Texas housewife must dispose of the body and find the loot while avoiding the local sheriff.</desc>
   </programme>
-  <programme start="20261209052300 +0100" stop="20261209071200 +0100" channel="starz-stz8">
-    <title lang="en">Life</title>
-    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
+  <programme start="20261210070400 +0100" stop="20261210083200 +0100" channel="starz-stz7">
+    <title lang="en">Disaster Movie</title>
+    <desc lang="en">In one chaotic night, three clueless bombshells fight to survive as every natural disaster and catastrophe strikes the city.</desc>
   </programme>
-  <programme start="20261209071200 +0100" stop="20261209081500 +0100" channel="starz-stz8">
-    <title lang="en">Another Merry Deranged Holy Unhinged Christmas Affair</title>
-    <desc lang="en">Two couples come together for the holidays, encountering humor, surprises, and plenty of holiday cheer.</desc>
+  <programme start="20261210083200 +0100" stop="20261210100500 +0100" channel="starz-stz7">
+    <title lang="en">Frat Pack</title>
+    <desc lang="en">Elliot joins his future brothers-in-law and their sensible neighbor Skylar on a chaotic road trip packed with outrageous detours and misadventures.</desc>
   </programme>
-  <programme start="20261209081500 +0100" stop="20261209100000 +0100" channel="starz-stz8">
-    <title lang="en">12 Baes of Christmas</title>
-    <desc lang="en">Following a painful split from her longtime partner, a woman plunges into the online dating world, determined to find a partner for the holidays.</desc>
+  <programme start="20261210100500 +0100" stop="20261210114400 +0100" channel="starz-stz7">
+    <title lang="en">Dead Heat</title>
+    <desc lang="en">A retired Boston cop and his half-brother invest in a racehorse, but when the mob steals it, they become entangled in a dangerous criminal underworld.</desc>
   </programme>
-  <programme start="20261209105000 +0100" stop="20261209123200 +0100" channel="starz-stz8">
-    <title lang="en">Send It</title>
-    <desc lang="en">Billy Johnson, a kiteboarding star, meets Sky on his way to the world championships. Amid wild festivities, she inspires him to fight for his dreams.</desc>
+  <programme start="20261210114400 +0100" stop="20261210131100 +0100" channel="starz-stz7">
+    <title lang="en">Sex-Positive</title>
+    <desc lang="en">Virginia dives into sexual freedom after moving in with a lively group of polyamorous party animals. The one rule: no falling in love.</desc>
   </programme>
-  <programme start="20261209123200 +0100" stop="20261209144000 +0100" channel="starz-stz8">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  <programme start="20261210131100 +0100" stop="20261210145900 +0100" channel="starz-stz7">
+    <title lang="en">Purple Violets</title>
+    <desc lang="en">Patti's career stalls and her marriage falters until she reunites with her ex, now a bestselling author, while her friend Kate rekindles an old flame.</desc>
   </programme>
-  <programme start="20261209144000 +0100" stop="20261209162200 +0100" channel="starz-stz8">
-    <title lang="en">Baby Mama's Club</title>
-    <desc lang="en">When two friends become fathers at the same time, they seek out an eccentric style of counseling to aid them in relationships with their baby mamas.</desc>
+  <programme start="20261210145900 +0100" stop="20261210163900 +0100" channel="starz-stz7">
+    <title lang="en">Ex-Husbands</title>
+    <desc lang="en">Peter is facing a midlife crisis after his wife of 35 years leaves him. On a whim, he books a trip to Mexico, only to crash his son’s bachelor party.</desc>
   </programme>
-  <programme start="20261209162200 +0100" stop="20261209180500 +0100" channel="starz-stz8">
-    <title lang="en">The Heavy</title>
-    <desc lang="en">After learning someone wants him dead, Boots Mason hunts for revenge and uncovers secrets that make trust impossible.</desc>
+  <programme start="20261210163900 +0100" stop="20261210180600 +0100" channel="starz-stz7">
+    <title lang="en">I Really Hate My Ex!</title>
+    <desc lang="en">Three friends kidnap their exes to get closure, only to become internet sensations as their story captures the world's attention.</desc>
   </programme>
-  <programme start="20261209180500 +0100" stop="20261209195900 +0100" channel="starz-stz8">
-    <title lang="en">The Furious</title>
-    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
-</desc>
+  <programme start="20261210180600 +0100" stop="20261210193400 +0100" channel="starz-stz7">
+    <title lang="en">Haunted Heist</title>
+    <desc lang="en">A robbery at a haunted house forces four estranged friends to battle ghosts, and each other, through one wild night.</desc>
   </programme>
-  <programme start="20261209195900 +0100" stop="20261209214800 +0100" channel="starz-stz8">
-    <title lang="en">Life</title>
-    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
+  <programme start="20261210193400 +0100" stop="20261210212200 +0100" channel="starz-stz7">
+    <title lang="en">Purple Violets</title>
+    <desc lang="en">Patti's career stalls and her marriage falters until she reunites with her ex, now a bestselling author, while her friend Kate rekindles an old flame.</desc>
   </programme>
-  <programme start="20261209214800 +0100" stop="20261209235600 +0100" channel="starz-stz8">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  <programme start="20261210212200 +0100" stop="20261210225400 +0100" channel="starz-stz7">
+    <title lang="en">Lovely &amp; Amazing</title>
+    <desc lang="en">Jane and her daughters face identity struggles and family chaos. When Jane's health declines, they must come together for comfort and strength.</desc>
   </programme>
-  <programme start="20261209235600 +0100" stop="20261210010700 +0100" channel="starz-stz8">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  <programme start="20261210225400 +0100" stop="20261211002100 +0100" channel="starz-stz7">
+    <title lang="en">I Really Hate My Ex!</title>
+    <desc lang="en">Three friends kidnap their exes to get closure, only to become internet sensations as their story captures the world's attention.</desc>
   </programme>
-  <programme start="20261210010700 +0100" stop="20261210021800 +0100" channel="starz-stz8">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261211002100 +0100" stop="20261211020100 +0100" channel="starz-stz7">
+    <title lang="en">Ex-Husbands</title>
+    <desc lang="en">Peter is facing a midlife crisis after his wife of 35 years leaves him. On a whim, he books a trip to Mexico, only to crash his son’s bachelor party.</desc>
   </programme>
-  <programme start="20261210021800 +0100" stop="20261210040000 +0100" channel="starz-stz8">
-    <title lang="en">Baby Mama's Club</title>
-    <desc lang="en">When two friends become fathers at the same time, they seek out an eccentric style of counseling to aid them in relationships with their baby mamas.</desc>
+  <programme start="20261211020100 +0100" stop="20261211034900 +0100" channel="starz-stz7">
+    <title lang="en">Purple Violets</title>
+    <desc lang="en">Patti's career stalls and her marriage falters until she reunites with her ex, now a bestselling author, while her friend Kate rekindles an old flame.</desc>
   </programme>
-  <programme start="20261210040000 +0100" stop="20261210055400 +0100" channel="starz-stz8">
-    <title lang="en">The Furious</title>
-    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
-</desc>
+  <programme start="20261211034900 +0100" stop="20261211051700 +0100" channel="starz-stz7">
+    <title lang="en">Haunted Heist</title>
+    <desc lang="en">A robbery at a haunted house forces four estranged friends to battle ghosts, and each other, through one wild night.</desc>
+  </programme>
+  <programme start="20261211051700 +0100" stop="20261211065200 +0100" channel="starz-stz7">
+    <title lang="en">Table For Three</title>
+    <desc lang="en">After his girlfriend dumps him, Scott invites a seemingly ideal couple to share his apartment... only for them get involved in every part of his life.</desc>
   </programme>
   <programme start="20261210055400 +0100" stop="20261210073400 +0100" channel="starz-stz8">
     <title lang="en">El Gringo</title>
     <desc lang="en">A DEA agent survives a set-up and crosses the border into Mexico with a bag full of cash, landing in a town where everyone takes an interest in him.</desc>
   </programme>
-  <programme start="20261209045000 +0100" stop="20261209064900 +0100" channel="starz-stz9">
-    <title lang="en">Ted 2</title>
-    <desc lang="en">Declared legal property by the state, a foulmouthed teddy bear and his best friend team up with a pot-loving lawyer to fight for his personhood.</desc>
+  <programme start="20261210073400 +0100" stop="20261210084500 +0100" channel="starz-stz8">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
-  <programme start="20261209064900 +0100" stop="20261209082200 +0100" channel="starz-stz9">
-    <title lang="en">The Mortician</title>
-    <desc lang="en">A solitary mortician's life is turned upside down when a boy shows up at his doorstep after witnessing his mother's murder.</desc>
+  <programme start="20261210084500 +0100" stop="20261210095600 +0100" channel="starz-stz8">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
-  <programme start="20261209082200 +0100" stop="20261209100000 +0100" channel="starz-stz9">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
+  <programme start="20261210095600 +0100" stop="20261210113200 +0100" channel="starz-stz8">
+    <title lang="en">London Heist</title>
+    <desc lang="en">Following a heist in London, Jack's father is killed, and the stolen money disappears. Driven by vengeance, Jack sets out to uncover the truth.</desc>
   </programme>
-  <programme start="20261209105000 +0100" stop="20261209130700 +0100" channel="starz-stz9">
-    <title lang="en">Hostiles</title>
-    <desc lang="en">In 1892, a legendary Army captain reluctantly agrees to escort a Cheyenne chief and his family through dangerous territory.</desc>
-  </programme>
-  <programme start="20261209130700 +0100" stop="20261209144000 +0100" channel="starz-stz9">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
-  </programme>
-  <programme start="20261209144000 +0100" stop="20261209161100 +0100" channel="starz-stz9">
+  <programme start="20261210113200 +0100" stop="20261210125900 +0100" channel="starz-stz8">
     <title lang="en">Must Love Christmas</title>
     <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
   </programme>
-  <programme start="20261209161100 +0100" stop="20261209171000 +0100" channel="starz-stz9">
-    <title lang="en">S8 E5 - Send for the Devil</title>
-    <desc lang="en">With the Siege of Savannah raging nearby, Brianna and Roger find themselves on opposite sides of the conflict. Jamie confronts his demons at Lodge.</desc>
+  <programme start="20261210125900 +0100" stop="20261210151600 +0100" channel="starz-stz8">
+    <title lang="en">I'm Not There</title>
+    <desc lang="en">The life of Bob Dylan is examined through multiple variations of his own personality and career, as played by a series of different actors.</desc>
   </programme>
-  <programme start="20261209171000 +0100" stop="20261209181300 +0100" channel="starz-stz9">
-    <title lang="en">S8 E6 - Blessed Are the Merciful</title>
-    <desc lang="en">The Frasers and the MacKenzies recover after battle. Ian and Rachel meet someone who they hope can help them find Emily.</desc>
+  <programme start="20261210151600 +0100" stop="20261210164900 +0100" channel="starz-stz8">
+    <title lang="en">Happy Gilmore</title>
+    <desc lang="en">A hot-headed failed hockey player enters a professional golf tournament, using his massive drive to win prize money and save his grandma's home.</desc>
   </programme>
-  <programme start="20261209181300 +0100" stop="20261209195100 +0100" channel="starz-stz9">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
+  <programme start="20261210164900 +0100" stop="20261210182300 +0100" channel="starz-stz8">
+    <title lang="en">Army Of One</title>
+    <desc lang="en">Eccentric construction worker Gary Faulkner embarks on a mission to Pakistan after a divine encounter, determined to bring Osama Bin Laden to justice.</desc>
   </programme>
-  <programme start="20261209195100 +0100" stop="20261209213100 +0100" channel="starz-stz9">
-    <title lang="en">Home Again</title>
-    <desc lang="en">A single mother in Los Angeles experiences an unexpected twist in her life when she invites three young men to live with her.</desc>
+  <programme start="20261210182300 +0100" stop="20261210193400 +0100" channel="starz-stz8">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
   </programme>
-  <programme start="20261209213100 +0100" stop="20261209234000 +0100" channel="starz-stz9">
-    <title lang="en">Gridiron Gang</title>
-    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
+  <programme start="20261210193400 +0100" stop="20261210204500 +0100" channel="starz-stz8">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
-  <programme start="20261209234000 +0100" stop="20261210011300 +0100" channel="starz-stz9">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
+  <programme start="20261210204500 +0100" stop="20261210222800 +0100" channel="starz-stz8">
+    <title lang="en">Sin City: A Dame To Kill For</title>
+    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
   </programme>
-  <programme start="20261210011300 +0100" stop="20261210030000 +0100" channel="starz-stz9">
-    <title lang="en">Unexpected Christmas</title>
-    <desc lang="en">A family's perfect Christmas reunion is upended when old rivalries, secrets, and romantic mix-ups come to a head.</desc>
+  <programme start="20261210222800 +0100" stop="20261210235500 +0100" channel="starz-stz8">
+    <title lang="en">Must Love Christmas</title>
+    <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
   </programme>
-  <programme start="20261210030000 +0100" stop="20261210043600 +0100" channel="starz-stz9">
-    <title lang="en">A Richer Christmas</title>
-    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
+  <programme start="20261210235500 +0100" stop="20261211012700 +0100" channel="starz-stz8">
+    <title lang="en">Serendipity</title>
+    <desc lang="en">A chance meeting leads Jonathan and Sara to trust fate. Years later, they remain unable to forget each other despite new lives and commitments.</desc>
+  </programme>
+  <programme start="20261211012700 +0100" stop="20261211030000 +0100" channel="starz-stz8">
+    <title lang="en">Happy Gilmore</title>
+    <desc lang="en">A hot-headed failed hockey player enters a professional golf tournament, using his massive drive to win prize money and save his grandma's home.</desc>
+  </programme>
+  <programme start="20261211030000 +0100" stop="20261211044300 +0100" channel="starz-stz8">
+    <title lang="en">Sin City: A Dame To Kill For</title>
+    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
+  </programme>
+  <programme start="20261211044300 +0100" stop="20261211061700 +0100" channel="starz-stz8">
+    <title lang="en">Army Of One</title>
+    <desc lang="en">Eccentric construction worker Gary Faulkner embarks on a mission to Pakistan after a divine encounter, determined to bring Osama Bin Laden to justice.</desc>
   </programme>
   <programme start="20261210043600 +0100" stop="20261210064200 +0100" channel="starz-stz9">
     <title lang="en">Gridiron Gang</title>
     <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
+  </programme>
+  <programme start="20261210064200 +0100" stop="20261210085400 +0100" channel="starz-stz9">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261210085400 +0100" stop="20261210101500 +0100" channel="starz-stz9">
+    <title lang="en">Welcome to Sudden Death</title>
+    <desc lang="en">When terrorists take a packed arena and kidnap his daughter, an ex-special forces security guard races against the clock to save everyone inside.</desc>
+  </programme>
+  <programme start="20261210101500 +0100" stop="20261210122100 +0100" channel="starz-stz9">
+    <title lang="en">Gridiron Gang</title>
+    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
+  </programme>
+  <programme start="20261210122100 +0100" stop="20261210143100 +0100" channel="starz-stz9">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261210143100 +0100" stop="20261210161000 +0100" channel="starz-stz9">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261210161000 +0100" stop="20261210171300 +0100" channel="starz-stz9">
+    <title lang="en">S8 E7 - Evidence of Things Not Seen</title>
+    <desc lang="en">Jamie and Claire search for answers regarding a past tragedy that once threatened to tear them apart.</desc>
+  </programme>
+  <programme start="20261210171300 +0100" stop="20261210181100 +0100" channel="starz-stz9">
+    <title lang="en">S8 E8 - In the Forest</title>
+    <desc lang="en">Claire and Jamie receive an unexpected visitor on the Ridge.</desc>
+  </programme>
+  <programme start="20261210181100 +0100" stop="20261210194100 +0100" channel="starz-stz9">
+    <title lang="en">Motives</title>
+    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
+  </programme>
+  <programme start="20261210194100 +0100" stop="20261210211600 +0100" channel="starz-stz9">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
+  </programme>
+  <programme start="20261210211600 +0100" stop="20261210232600 +0100" channel="starz-stz9">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261210232600 +0100" stop="20261211010000 +0100" channel="starz-stz9">
+    <title lang="en">Fist Fight</title>
+    <desc lang="en">When a teacher's actions cost a colleague his job, the dispute escalates into an after-school showdown.</desc>
+  </programme>
+  <programme start="20261211010000 +0100" stop="20261211023000 +0100" channel="starz-stz9">
+    <title lang="en">Motives</title>
+    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
+  </programme>
+  <programme start="20261211023000 +0100" stop="20261211040500 +0100" channel="starz-stz9">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
+  </programme>
+  <programme start="20261211040500 +0100" stop="20261211051900 +0100" channel="starz-stz9">
+    <title lang="en">S3 E1 - Stack City</title>
+    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  </programme>
+  <programme start="20261211051900 +0100" stop="20261211063200 +0100" channel="starz-stz9">
+    <title lang="en">S3 E2 - Monster</title>
+    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
   </programme>
 </tv>
