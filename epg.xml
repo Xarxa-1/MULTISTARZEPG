@@ -21,257 +21,269 @@
   <channel id="starz-stz9">
     <display-name>STARZ Encore (STZ9)</display-name>
   </channel>
-  <programme start="20261213055000 +0100" stop="20261213065500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261213065500 +0100" stop="20261213084000 +0100" channel="starz-stz1">
-    <title lang="en">The Night Before</title>
-    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
-  </programme>
-  <programme start="20261213084000 +0100" stop="20261213094400 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261213094400 +0100" stop="20261213112500 +0100" channel="starz-stz1">
-    <title lang="en">Keanu</title>
-    <desc lang="en">Two cousins must face gangs, hit men, and drug dealers to rescue a kitten that once belonged to an L.A. crime boss and is now wanted by everyone.</desc>
-  </programme>
-  <programme start="20261213112500 +0100" stop="20261213133100 +0100" channel="starz-stz1">
-    <title lang="en">Gridiron Gang</title>
-    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
-  </programme>
-  <programme start="20261213133100 +0100" stop="20261213150000 +0100" channel="starz-stz1">
-    <title lang="en">Undercover Brother</title>
-    <desc lang="en">A cool secret agent battles a bizarre plan to brainwash the world, using clever gadgets, martial arts, and plenty of swagger to stop it.</desc>
-  </programme>
-  <programme start="20261213150000 +0100" stop="20261213165100 +0100" channel="starz-stz1">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
-  </programme>
-  <programme start="20261213165100 +0100" stop="20261213175500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261213175500 +0100" stop="20261213202000 +0100" channel="starz-stz1">
-    <title lang="en">Avengers: Age Of Ultron</title>
-    <desc lang="en">From Marvel Studios: An A.I. known as Ultron has the promise to bring world peace. But when Ultron turns against humanity, The Avengers must assemble.</desc>
-  </programme>
-  <programme start="20261213202000 +0100" stop="20261213212300 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261213212300 +0100" stop="20261213231100 +0100" channel="starz-stz1">
-    <title lang="en">A Bad Moms Christmas</title>
-    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
-  </programme>
-  <programme start="20261213231100 +0100" stop="20261214001500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261214001500 +0100" stop="20261214020000 +0100" channel="starz-stz1">
-    <title lang="en">The Night Before</title>
-    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
-  </programme>
-  <programme start="20261214020000 +0100" stop="20261214030400 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261214030400 +0100" stop="20261214040800 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261214040800 +0100" stop="20261214051200 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
   <programme start="20261214051200 +0100" stop="20261214065100 +0100" channel="starz-stz1">
     <title lang="en">Mutiny</title>
     <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
   </programme>
-  <programme start="20261213050800 +0100" stop="20261213072800 +0100" channel="starz-stz3">
-    <title lang="en">Flight</title>
-    <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
-  </programme>
-  <programme start="20261213072800 +0100" stop="20261213092600 +0100" channel="starz-stz3">
-    <title lang="en">Get Rich Or Die Tryin'</title>
-    <desc lang="en">An inner-city drug dealer decides to leave behind his criminal lifestyle to follow his dream of becoming a rap artist.</desc>
-  </programme>
-  <programme start="20261213092600 +0100" stop="20261213114000 +0100" channel="starz-stz3">
-    <title lang="en">Miami Vice</title>
-    <desc lang="en">Detectives Crockett and Tubbs investigate the murders of two federal agents, pulling them deep into the lethal world of drug traffickers.</desc>
-  </programme>
-  <programme start="20261213114000 +0100" stop="20261213134000 +0100" channel="starz-stz3">
-    <title lang="en">Marshall</title>
-    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
-  </programme>
-  <programme start="20261213134000 +0100" stop="20261213154400 +0100" channel="starz-stz3">
-    <title lang="en">Training Day</title>
-    <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
-  </programme>
-  <programme start="20261213154400 +0100" stop="20261213172800 +0100" channel="starz-stz3">
-    <title lang="en">Black Ops</title>
-    <desc lang="en">Trapped on a never-ending stairwell, members of a black ops team confront a mysterious and terrifying evil while trying to climb to the top.</desc>
-  </programme>
-  <programme start="20261213172800 +0100" stop="20261213192600 +0100" channel="starz-stz3">
-    <title lang="en">Get Rich Or Die Tryin'</title>
-    <desc lang="en">An inner-city drug dealer decides to leave behind his criminal lifestyle to follow his dream of becoming a rap artist.</desc>
-  </programme>
-  <programme start="20261213192600 +0100" stop="20261213214000 +0100" channel="starz-stz3">
-    <title lang="en">Miami Vice</title>
-    <desc lang="en">Detectives Crockett and Tubbs investigate the murders of two federal agents, pulling them deep into the lethal world of drug traffickers.</desc>
-  </programme>
-  <programme start="20261213214000 +0100" stop="20261213234400 +0100" channel="starz-stz3">
-    <title lang="en">Training Day</title>
-    <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
-  </programme>
-  <programme start="20261213234400 +0100" stop="20261214014300 +0100" channel="starz-stz3">
-    <title lang="en">Marshall</title>
-    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
-  </programme>
-  <programme start="20261214014300 +0100" stop="20261214034000 +0100" channel="starz-stz3">
-    <title lang="en">Get Rich Or Die Tryin'</title>
-    <desc lang="en">An inner-city drug dealer decides to leave behind his criminal lifestyle to follow his dream of becoming a rap artist.</desc>
-  </programme>
-  <programme start="20261214034000 +0100" stop="20261214044100 +0100" channel="starz-stz3">
+  <programme start="20261214065100 +0100" stop="20261214075500 +0100" channel="starz-stz1">
     <title lang="en">S3 E3 - A Dance with Chance</title>
     <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214075500 +0100" stop="20261214093200 +0100" channel="starz-stz1">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
+  </programme>
+  <programme start="20261214093200 +0100" stop="20261214103600 +0100" channel="starz-stz1">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214103600 +0100" stop="20261214123000 +0100" channel="starz-stz1">
+    <title lang="en">Repo Men</title>
+    <desc lang="en">An organ repo man gets an artificial heart replacement he can't afford, turning him into the target of his own deadly partner and best friend.</desc>
+  </programme>
+  <programme start="20261214123000 +0100" stop="20261214140000 +0100" channel="starz-stz1">
+    <title lang="en">Wrapped Up in Christmas</title>
+    <desc lang="en">A cynical mall manager must close struggling stores for Christmas, but unknowingly falls for the substitute mall Santa hired to decorate the mall.</desc>
+  </programme>
+  <programme start="20261214140000 +0100" stop="20261214160200 +0100" channel="starz-stz1">
+    <title lang="en">Marshall</title>
+    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
+  </programme>
+  <programme start="20261214160200 +0100" stop="20261214174000 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261214174000 +0100" stop="20261214184400 +0100" channel="starz-stz1">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214184400 +0100" stop="20261214202800 +0100" channel="starz-stz1">
+    <title lang="en">Sin City: A Dame To Kill For</title>
+    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
+  </programme>
+  <programme start="20261214202800 +0100" stop="20261214222100 +0100" channel="starz-stz1">
+    <title lang="en">Repo Men</title>
+    <desc lang="en">An organ repo man gets an artificial heart replacement he can't afford, turning him into the target of his own deadly partner and best friend.</desc>
+  </programme>
+  <programme start="20261214222100 +0100" stop="20261214232500 +0100" channel="starz-stz1">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214232500 +0100" stop="20261215012200 +0100" channel="starz-stz1">
+    <title lang="en">Atomic Blonde</title>
+    <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
+  </programme>
+  <programme start="20261215012200 +0100" stop="20261215030100 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261215030100 +0100" stop="20261215040500 +0100" channel="starz-stz1">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261215040500 +0100" stop="20261215054800 +0100" channel="starz-stz1">
+    <title lang="en">Sin City: A Dame To Kill For</title>
+    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
+  </programme>
+  <programme start="20261215054800 +0100" stop="20261215072600 +0100" channel="starz-stz1">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
   </programme>
   <programme start="20261214044100 +0100" stop="20261214064400 +0100" channel="starz-stz3">
     <title lang="en">Training Day</title>
     <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
   </programme>
-  <programme start="20261213055400 +0100" stop="20261213072000 +0100" channel="starz-stz5">
-    <title lang="en">Surfer, Dude</title>
-    <desc lang="en">A champion surfer's carefree life is threatened by sleazy businessmen, forcing him to fight for his freedom.</desc>
+  <programme start="20261214064400 +0100" stop="20261214074500 +0100" channel="starz-stz3">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
   </programme>
-  <programme start="20261213072000 +0100" stop="20261213085300 +0100" channel="starz-stz5">
-    <title lang="en">Singing In My Sleep</title>
-    <desc lang="en">A talented teen songwriter grapples with her late father's musical legacy, confronting his absence as the 20th anniversary of his debut album looms.</desc>
+  <programme start="20261214074500 +0100" stop="20261214092000 +0100" channel="starz-stz3">
+    <title lang="en">How To Be A Player</title>
+    <desc lang="en">A serial playboy's sister and her friend decide to teach him a lesson by throwing a party and inviting all of his secret girlfriends at once.</desc>
   </programme>
-  <programme start="20261213085300 +0100" stop="20261213103300 +0100" channel="starz-stz5">
-    <title lang="en">Northmen: A Viking Saga</title>
-    <desc lang="en">Shipwrecked in a strange land, marauding Vikings must battle a band of mercenaries after kidnapping the daughter of a Scottish king.</desc>
+  <programme start="20261214092000 +0100" stop="20261214105900 +0100" channel="starz-stz3">
+    <title lang="en">Love, Brooklyn</title>
+    <desc lang="en">Three Brooklynites navigate love, friendship, and careers against the rapidly changing landscape of their beloved city.</desc>
   </programme>
-  <programme start="20261213103300 +0100" stop="20261213121100 +0100" channel="starz-stz5">
-    <title lang="en">Not Forgotten</title>
-    <desc lang="en">When his 11-year-old daughter is kidnapped, a father must follow her into a barrio controlled by the mysterious religion of La Santa Muerte.</desc>
+  <programme start="20261214105900 +0100" stop="20261214131100 +0100" channel="starz-stz3">
+    <title lang="en">The Red Violin</title>
+    <desc lang="en">An antique violin, made in 1681 and painted with a maker's wife's blood, travels through four countries before reaching a Montreal auction.</desc>
   </programme>
-  <programme start="20261213121100 +0100" stop="20261213135300 +0100" channel="starz-stz5">
-    <title lang="en">Tenderness</title>
-    <desc lang="en">A detective hunts a freed teen killer before he strikes again, unaware of a shocking truth.</desc>
+  <programme start="20261214131100 +0100" stop="20261214145500 +0100" channel="starz-stz3">
+    <title lang="en">House Arrest</title>
+    <desc lang="en">Chanel is living the high life until she is wrongfully arrested while out shopping. Now under house arrest, she must adjust to her new lifestyle.</desc>
   </programme>
-  <programme start="20261213135300 +0100" stop="20261213153100 +0100" channel="starz-stz5">
-    <title lang="en">House Of D</title>
-    <desc lang="en">A man revisits his past and relationships, recalling the bond he shared with a mentally challenged janitor who shaped his childhood.</desc>
+  <programme start="20261214145500 +0100" stop="20261214163000 +0100" channel="starz-stz3">
+    <title lang="en">How To Be A Player</title>
+    <desc lang="en">A serial playboy's sister and her friend decide to teach him a lesson by throwing a party and inviting all of his secret girlfriends at once.</desc>
   </programme>
-  <programme start="20261213153100 +0100" stop="20261213171300 +0100" channel="starz-stz5">
-    <title lang="en">2 Days In Paris</title>
-    <desc lang="en">A New York couple attempt to re-infuse their relationship with romance on a European vacation.</desc>
+  <programme start="20261214163000 +0100" stop="20261214173200 +0100" channel="starz-stz3">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
   </programme>
-  <programme start="20261213171300 +0100" stop="20261213183000 +0100" channel="starz-stz5">
-    <title lang="en">The Ninth Passenger</title>
-    <desc lang="en">Eight students indulge in a wild party on a yacht, but the celebration takes a dark turn when a mysterious person starts eliminating them one by one.</desc>
+  <programme start="20261214173200 +0100" stop="20261214190100 +0100" channel="starz-stz3">
+    <title lang="en">Paper Soldiers</title>
+    <desc lang="en">Under the guidance from an experienced thief, a rookie burglar navigates the relationships in his life - all while committing robberies.</desc>
   </programme>
-  <programme start="20261213183000 +0100" stop="20261213200300 +0100" channel="starz-stz5">
-    <title lang="en">Singing In My Sleep</title>
-    <desc lang="en">A talented teen songwriter grapples with her late father's musical legacy, confronting his absence as the 20th anniversary of his debut album looms.</desc>
+  <programme start="20261214190100 +0100" stop="20261214211300 +0100" channel="starz-stz3">
+    <title lang="en">The Red Violin</title>
+    <desc lang="en">An antique violin, made in 1681 and painted with a maker's wife's blood, travels through four countries before reaching a Montreal auction.</desc>
   </programme>
-  <programme start="20261213200300 +0100" stop="20261213215400 +0100" channel="starz-stz5">
-    <title lang="en">Away From Her</title>
-    <desc lang="en">A man grappling with his wife's Alzheimer's faces a turning point when she forms a bond with another patient at her nursing home.</desc>
+  <programme start="20261214211300 +0100" stop="20261214225100 +0100" channel="starz-stz3">
+    <title lang="en">Love, Brooklyn</title>
+    <desc lang="en">Three Brooklynites navigate love, friendship, and careers against the rapidly changing landscape of their beloved city.</desc>
   </programme>
-  <programme start="20261213215400 +0100" stop="20261213233200 +0100" channel="starz-stz5">
-    <title lang="en">Not Forgotten</title>
-    <desc lang="en">When his 11-year-old daughter is kidnapped, a father must follow her into a barrio controlled by the mysterious religion of La Santa Muerte.</desc>
+  <programme start="20261214225100 +0100" stop="20261215003500 +0100" channel="starz-stz3">
+    <title lang="en">House Arrest</title>
+    <desc lang="en">Chanel is living the high life until she is wrongfully arrested while out shopping. Now under house arrest, she must adjust to her new lifestyle.</desc>
   </programme>
-  <programme start="20261213233200 +0100" stop="20261214004900 +0100" channel="starz-stz5">
-    <title lang="en">The Ninth Passenger</title>
-    <desc lang="en">Eight students indulge in a wild party on a yacht, but the celebration takes a dark turn when a mysterious person starts eliminating them one by one.</desc>
+  <programme start="20261215003500 +0100" stop="20261215013600 +0100" channel="starz-stz3">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
   </programme>
-  <programme start="20261214004900 +0100" stop="20261214023100 +0100" channel="starz-stz5">
-    <title lang="en">Tenderness</title>
-    <desc lang="en">A detective hunts a freed teen killer before he strikes again, unaware of a shocking truth.</desc>
+  <programme start="20261215013600 +0100" stop="20261215031800 +0100" channel="starz-stz3">
+    <title lang="en">Alex Cross</title>
+    <desc lang="en">A detective faces his darkest case yet: a lethal assassin who tortures victims and tests every limit of his resolve, morality, and physical endurance.</desc>
   </programme>
-  <programme start="20261214023100 +0100" stop="20261214040000 +0100" channel="starz-stz5">
-    <title lang="en">The Center of the World</title>
-    <desc lang="en">A tech genius pays a stripper $10,000 for three days in Vegas. When he breaks her rules, a paid arrangement sparks an intense erotic journey.</desc>
+  <programme start="20261215031800 +0100" stop="20261215044700 +0100" channel="starz-stz3">
+    <title lang="en">Paper Soldiers</title>
+    <desc lang="en">Under the guidance from an experienced thief, a rookie burglar navigates the relationships in his life - all while committing robberies.</desc>
   </programme>
-  <programme start="20261214040000 +0100" stop="20261214055100 +0100" channel="starz-stz5">
-    <title lang="en">Away From Her</title>
-    <desc lang="en">A man grappling with his wife's Alzheimer's faces a turning point when she forms a bond with another patient at her nursing home.</desc>
+  <programme start="20261215044700 +0100" stop="20261215062200 +0100" channel="starz-stz3">
+    <title lang="en">How To Be A Player</title>
+    <desc lang="en">A serial playboy's sister and her friend decide to teach him a lesson by throwing a party and inviting all of his secret girlfriends at once.</desc>
   </programme>
   <programme start="20261214055100 +0100" stop="20261214073300 +0100" channel="starz-stz5">
     <title lang="en">2 Days In Paris</title>
     <desc lang="en">A New York couple attempt to re-infuse their relationship with romance on a European vacation.</desc>
   </programme>
-  <programme start="20261213055000 +0100" stop="20261213065500 +0100" channel="starz-stz6">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261214073300 +0100" stop="20261214085900 +0100" channel="starz-stz5">
+    <title lang="en">Rock, Paper, Scissors</title>
+    <desc lang="en">A former killer battles memories and suspicion after leaving a mental hospital, trusting only a neighbor whose intentions may be sinister.</desc>
   </programme>
-  <programme start="20261213065500 +0100" stop="20261213084000 +0100" channel="starz-stz6">
-    <title lang="en">The Night Before</title>
-    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
+  <programme start="20261214085900 +0100" stop="20261214102600 +0100" channel="starz-stz5">
+    <title lang="en">The Row</title>
+    <desc lang="en">A college freshman discovers a dark secret about the sorority house she's pledging for after a series of murders terrorize the campus.</desc>
   </programme>
-  <programme start="20261213084000 +0100" stop="20261213094400 +0100" channel="starz-stz6">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261214102600 +0100" stop="20261214115900 +0100" channel="starz-stz5">
+    <title lang="en">Nemesis Game</title>
+    <desc lang="en">A college student's fascination with riddles turns frightening when the answers begin leading to deaths, drawing her into a dangerous mystery.</desc>
   </programme>
-  <programme start="20261213094400 +0100" stop="20261213112500 +0100" channel="starz-stz6">
-    <title lang="en">Keanu</title>
-    <desc lang="en">Two cousins must face gangs, hit men, and drug dealers to rescue a kitten that once belonged to an L.A. crime boss and is now wanted by everyone.</desc>
+  <programme start="20261214115900 +0100" stop="20261214132800 +0100" channel="starz-stz5">
+    <title lang="en">The Center of the World</title>
+    <desc lang="en">A tech genius pays a stripper $10,000 for three days in Vegas. When he breaks her rules, a paid arrangement sparks an intense erotic journey.</desc>
   </programme>
-  <programme start="20261213112500 +0100" stop="20261213133100 +0100" channel="starz-stz6">
-    <title lang="en">Gridiron Gang</title>
-    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
+  <programme start="20261214132800 +0100" stop="20261214150600 +0100" channel="starz-stz5">
+    <title lang="en">Death Defying Acts</title>
+    <desc lang="en">A con artist posing as a psychic takes Houdini's challenge and his heart as he faces his most dangerous stunt.</desc>
   </programme>
-  <programme start="20261213133100 +0100" stop="20261213150000 +0100" channel="starz-stz6">
-    <title lang="en">Undercover Brother</title>
-    <desc lang="en">A cool secret agent battles a bizarre plan to brainwash the world, using clever gadgets, martial arts, and plenty of swagger to stop it.</desc>
+  <programme start="20261214150600 +0100" stop="20261214165000 +0100" channel="starz-stz5">
+    <title lang="en">Still Mine</title>
+    <desc lang="en">A devoted husband races to build a home for his wife as her memory fades and legal obstacles stand in his way.</desc>
   </programme>
-  <programme start="20261213150000 +0100" stop="20261213165100 +0100" channel="starz-stz6">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
+  <programme start="20261214165000 +0100" stop="20261214183800 +0100" channel="starz-stz5">
+    <title lang="en">Purple Violets</title>
+    <desc lang="en">Patti's career stalls and her marriage falters until she reunites with her ex, now a bestselling author, while her friend Kate rekindles an old flame.</desc>
   </programme>
-  <programme start="20261213165100 +0100" stop="20261213175500 +0100" channel="starz-stz6">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261214183800 +0100" stop="20261214200300 +0100" channel="starz-stz5">
+    <title lang="en">Rock, Paper, Scissors</title>
+    <desc lang="en">A former killer battles memories and suspicion after leaving a mental hospital, trusting only a neighbor whose intentions may be sinister.</desc>
   </programme>
-  <programme start="20261213175500 +0100" stop="20261213202000 +0100" channel="starz-stz6">
-    <title lang="en">Avengers: Age Of Ultron</title>
-    <desc lang="en">From Marvel Studios: An A.I. known as Ultron has the promise to bring world peace. But when Ultron turns against humanity, The Avengers must assemble.</desc>
+  <programme start="20261214200300 +0100" stop="20261214213000 +0100" channel="starz-stz5">
+    <title lang="en">The Row</title>
+    <desc lang="en">A college freshman discovers a dark secret about the sorority house she's pledging for after a series of murders terrorize the campus.</desc>
   </programme>
-  <programme start="20261213202000 +0100" stop="20261213212300 +0100" channel="starz-stz6">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261214213000 +0100" stop="20261214231400 +0100" channel="starz-stz5">
+    <title lang="en">Still Mine</title>
+    <desc lang="en">A devoted husband races to build a home for his wife as her memory fades and legal obstacles stand in his way.</desc>
   </programme>
-  <programme start="20261213212300 +0100" stop="20261213231100 +0100" channel="starz-stz6">
-    <title lang="en">A Bad Moms Christmas</title>
-    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
+  <programme start="20261214231400 +0100" stop="20261215004200 +0100" channel="starz-stz5">
+    <title lang="en">Open House</title>
+    <desc lang="en">A divorcing couple's home sale turns terrifying when a buyer never leaves, trapping Alice in the basement while the intruder moves in upstairs.</desc>
   </programme>
-  <programme start="20261213231100 +0100" stop="20261214001500 +0100" channel="starz-stz6">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261215004200 +0100" stop="20261215022000 +0100" channel="starz-stz5">
+    <title lang="en">Death Defying Acts</title>
+    <desc lang="en">A con artist posing as a psychic takes Houdini's challenge and his heart as he faces his most dangerous stunt.</desc>
   </programme>
-  <programme start="20261214001500 +0100" stop="20261214020000 +0100" channel="starz-stz6">
-    <title lang="en">The Night Before</title>
-    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
+  <programme start="20261215022000 +0100" stop="20261215040000 +0100" channel="starz-stz5">
+    <title lang="en">Youth In Oregon</title>
+    <desc lang="en">On a cross-country trip to Oregon, a man tries to reconnect with his aging father-in-law and help him rediscover a reason to keep living.</desc>
   </programme>
-  <programme start="20261214020000 +0100" stop="20261214030400 +0100" channel="starz-stz6">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261215040000 +0100" stop="20261215054800 +0100" channel="starz-stz5">
+    <title lang="en">Purple Violets</title>
+    <desc lang="en">Patti's career stalls and her marriage falters until she reunites with her ex, now a bestselling author, while her friend Kate rekindles an old flame.</desc>
   </programme>
-  <programme start="20261214030400 +0100" stop="20261214040800 +0100" channel="starz-stz6">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261214040800 +0100" stop="20261214051200 +0100" channel="starz-stz6">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261215054800 +0100" stop="20261215071600 +0100" channel="starz-stz5">
+    <title lang="en">Open House</title>
+    <desc lang="en">A divorcing couple's home sale turns terrifying when a buyer never leaves, trapping Alice in the basement while the intruder moves in upstairs.</desc>
   </programme>
   <programme start="20261214051200 +0100" stop="20261214065100 +0100" channel="starz-stz6">
     <title lang="en">Mutiny</title>
     <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261214065100 +0100" stop="20261214075500 +0100" channel="starz-stz6">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214075500 +0100" stop="20261214093200 +0100" channel="starz-stz6">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
+  </programme>
+  <programme start="20261214093200 +0100" stop="20261214103600 +0100" channel="starz-stz6">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214103600 +0100" stop="20261214123000 +0100" channel="starz-stz6">
+    <title lang="en">Repo Men</title>
+    <desc lang="en">An organ repo man gets an artificial heart replacement he can't afford, turning him into the target of his own deadly partner and best friend.</desc>
+  </programme>
+  <programme start="20261214123000 +0100" stop="20261214140000 +0100" channel="starz-stz6">
+    <title lang="en">Wrapped Up in Christmas</title>
+    <desc lang="en">A cynical mall manager must close struggling stores for Christmas, but unknowingly falls for the substitute mall Santa hired to decorate the mall.</desc>
+  </programme>
+  <programme start="20261214140000 +0100" stop="20261214160200 +0100" channel="starz-stz6">
+    <title lang="en">Marshall</title>
+    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
+  </programme>
+  <programme start="20261214160200 +0100" stop="20261214174000 +0100" channel="starz-stz6">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261214174000 +0100" stop="20261214184400 +0100" channel="starz-stz6">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214184400 +0100" stop="20261214202800 +0100" channel="starz-stz6">
+    <title lang="en">Sin City: A Dame To Kill For</title>
+    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
+  </programme>
+  <programme start="20261214202800 +0100" stop="20261214222100 +0100" channel="starz-stz6">
+    <title lang="en">Repo Men</title>
+    <desc lang="en">An organ repo man gets an artificial heart replacement he can't afford, turning him into the target of his own deadly partner and best friend.</desc>
+  </programme>
+  <programme start="20261214222100 +0100" stop="20261214232500 +0100" channel="starz-stz6">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214232500 +0100" stop="20261215012200 +0100" channel="starz-stz6">
+    <title lang="en">Atomic Blonde</title>
+    <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
+  </programme>
+  <programme start="20261215012200 +0100" stop="20261215030100 +0100" channel="starz-stz6">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261215030100 +0100" stop="20261215040500 +0100" channel="starz-stz6">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261215040500 +0100" stop="20261215054800 +0100" channel="starz-stz6">
+    <title lang="en">Sin City: A Dame To Kill For</title>
+    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
+  </programme>
+  <programme start="20261215054800 +0100" stop="20261215072600 +0100" channel="starz-stz6">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
   </programme>
   <programme start="20261213051500 +0100" stop="20261213064400 +0100" channel="starz-stz7">
     <title lang="en">CB4</title>
@@ -333,133 +345,136 @@
     <title lang="en">A Lot Like Love</title>
     <desc lang="en">A young couple spark on their first meeting, but decide to pass - except they keep running into one another before fanning the flames of love.</desc>
   </programme>
-  <programme start="20261213045800 +0100" stop="20261213063400 +0100" channel="starz-stz8">
-    <title lang="en">Alarum</title>
-    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
-  </programme>
-  <programme start="20261213063400 +0100" stop="20261213080400 +0100" channel="starz-stz8">
-    <title lang="en">Enter Nowhere</title>
-    <desc lang="en">Stranded in a remote cabin, three strangers uncover a mysterious connection and learn what they must do to escape the freezing woods alive.</desc>
-  </programme>
-  <programme start="20261213080400 +0100" stop="20261213092900 +0100" channel="starz-stz8">
-    <title lang="en">Sex-Positive</title>
-    <desc lang="en">Virginia dives into sexual freedom after moving in with a lively group of polyamorous party animals. The one rule: no falling in love.</desc>
-  </programme>
-  <programme start="20261213092900 +0100" stop="20261213111100 +0100" channel="starz-stz8">
-    <title lang="en">The Heavy</title>
-    <desc lang="en">After learning someone wants him dead, Boots Mason hunts for revenge and uncovers secrets that make trust impossible.</desc>
-  </programme>
-  <programme start="20261213111100 +0100" stop="20261213124700 +0100" channel="starz-stz8">
-    <title lang="en">Alarum</title>
-    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
-  </programme>
-  <programme start="20261213124700 +0100" stop="20261213144200 +0100" channel="starz-stz8">
-    <title lang="en">Welcome Home Roscoe Jenkins</title>
-    <desc lang="en">Returning to his Southern hometown, a celebrated TV host faces outrageous predicaments as his big-city attitude collides with small-town values.</desc>
-  </programme>
-  <programme start="20261213144200 +0100" stop="20261213165000 +0100" channel="starz-stz8">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261213165000 +0100" stop="20261213182000 +0100" channel="starz-stz8">
-    <title lang="en">Enter Nowhere</title>
-    <desc lang="en">Stranded in a remote cabin, three strangers uncover a mysterious connection and learn what they must do to escape the freezing woods alive.</desc>
-  </programme>
-  <programme start="20261213182000 +0100" stop="20261213194100 +0100" channel="starz-stz8">
-    <title lang="en">The Knife</title>
-    <desc lang="en">After a home invasion, a young family is pushed to their breaking point as a relentless detective unearths secrets they’ve fought to keep buried.</desc>
-  </programme>
-  <programme start="20261213194100 +0100" stop="20261213210600 +0100" channel="starz-stz8">
-    <title lang="en">Sex-Positive</title>
-    <desc lang="en">Virginia dives into sexual freedom after moving in with a lively group of polyamorous party animals. The one rule: no falling in love.</desc>
-  </programme>
-  <programme start="20261213210600 +0100" stop="20261213225800 +0100" channel="starz-stz8">
-    <title lang="en">Forgetting Sarah Marshall</title>
-    <desc lang="en">Dumped by his TV star girlfriend for a rock star, a musician takes a Hawaiian vacation to move on, only to find his ex at the same resort.</desc>
-  </programme>
-  <programme start="20261213225800 +0100" stop="20261214005200 +0100" channel="starz-stz8">
-    <title lang="en">The Furious</title>
-    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
-</desc>
-  </programme>
-  <programme start="20261214005200 +0100" stop="20261214030000 +0100" channel="starz-stz8">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261214030000 +0100" stop="20261214043900 +0100" channel="starz-stz8">
-    <title lang="en">Power Ballad</title>
-    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
-  </programme>
   <programme start="20261214043900 +0100" stop="20261214063100 +0100" channel="starz-stz8">
     <title lang="en">Forgetting Sarah Marshall</title>
     <desc lang="en">Dumped by his TV star girlfriend for a rock star, a musician takes a Hawaiian vacation to move on, only to find his ex at the same resort.</desc>
   </programme>
-  <programme start="20261213055000 +0100" stop="20261213065500 +0100" channel="starz-stz9">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261214063100 +0100" stop="20261214080400 +0100" channel="starz-stz8">
+    <title lang="en">These Girls</title>
+    <desc lang="en">Three friends share the older married man they all desire, leaving him desperate to keep up.</desc>
   </programme>
-  <programme start="20261213065500 +0100" stop="20261213084000 +0100" channel="starz-stz9">
-    <title lang="en">The Night Before</title>
-    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
+  <programme start="20261214080400 +0100" stop="20261214093400 +0100" channel="starz-stz8">
+    <title lang="en">The Mortician</title>
+    <desc lang="en">A solitary mortician's life is turned upside down when a boy shows up at his doorstep after witnessing his mother's murder.</desc>
   </programme>
-  <programme start="20261213084000 +0100" stop="20261213094400 +0100" channel="starz-stz9">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261214093400 +0100" stop="20261214110100 +0100" channel="starz-stz8">
+    <title lang="en">Bending All The Rules</title>
+    <desc lang="en">A free-spirited photographer confronts her fear of commitment when two wildly different men wage a fierce and funny battle for her affections.</desc>
   </programme>
-  <programme start="20261213094400 +0100" stop="20261213112500 +0100" channel="starz-stz9">
-    <title lang="en">Keanu</title>
-    <desc lang="en">Two cousins must face gangs, hit men, and drug dealers to rescue a kitten that once belonged to an L.A. crime boss and is now wanted by everyone.</desc>
+  <programme start="20261214110100 +0100" stop="20261214124000 +0100" channel="starz-stz8">
+    <title lang="en">Power Ballad</title>
+    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
   </programme>
-  <programme start="20261213112500 +0100" stop="20261213133100 +0100" channel="starz-stz9">
-    <title lang="en">Gridiron Gang</title>
-    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
+  <programme start="20261214124000 +0100" stop="20261214140700 +0100" channel="starz-stz8">
+    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
+    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
   </programme>
-  <programme start="20261213133100 +0100" stop="20261213150000 +0100" channel="starz-stz9">
-    <title lang="en">Undercover Brother</title>
-    <desc lang="en">A cool secret agent battles a bizarre plan to brainwash the world, using clever gadgets, martial arts, and plenty of swagger to stop it.</desc>
+  <programme start="20261214140700 +0100" stop="20261214154900 +0100" channel="starz-stz8">
+    <title lang="en">Shanghai Calling</title>
+    <desc lang="en">Sent to Shanghai instead of making partner, an ambitious attorney discovers unexpected opportunities beyond his career goals.</desc>
   </programme>
-  <programme start="20261213150000 +0100" stop="20261213165100 +0100" channel="starz-stz9">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
+  <programme start="20261214154900 +0100" stop="20261214172700 +0100" channel="starz-stz8">
+    <title lang="en">In Too Deep</title>
+    <desc lang="en">An undercover cop infiltrates a deadly crime lord's syndicate, only to lose himself as his real identity blurs with his criminal street persona.</desc>
   </programme>
-  <programme start="20261213165100 +0100" stop="20261213175500 +0100" channel="starz-stz9">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261214172700 +0100" stop="20261214191800 +0100" channel="starz-stz8">
+    <title lang="en">The Raven</title>
+    <desc lang="en">A young detective in Baltimore teams up with Edgar Allan Poe to stop a killer who is enacting gruesome murders inspired by Poe's own stories.</desc>
   </programme>
-  <programme start="20261213175500 +0100" stop="20261213202000 +0100" channel="starz-stz9">
-    <title lang="en">Avengers: Age Of Ultron</title>
-    <desc lang="en">From Marvel Studios: An A.I. known as Ultron has the promise to bring world peace. But when Ultron turns against humanity, The Avengers must assemble.</desc>
+  <programme start="20261214191800 +0100" stop="20261214204900 +0100" channel="starz-stz8">
+    <title lang="en">Billy Madison</title>
+    <desc lang="en">Billy must redo all 12 grades to inherit the family business, surviving rivals, crushes, and plenty of chaos.</desc>
   </programme>
-  <programme start="20261213202000 +0100" stop="20261213212300 +0100" channel="starz-stz9">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261214204900 +0100" stop="20261214221600 +0100" channel="starz-stz8">
+    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
+    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
   </programme>
-  <programme start="20261213212300 +0100" stop="20261213231100 +0100" channel="starz-stz9">
-    <title lang="en">A Bad Moms Christmas</title>
-    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
+  <programme start="20261214221600 +0100" stop="20261214235200 +0100" channel="starz-stz8">
+    <title lang="en">Juice</title>
+    <desc lang="en">Four urban teens become entangled in their quest for power and happiness, which they call &quot;the juice.&quot;</desc>
   </programme>
-  <programme start="20261213231100 +0100" stop="20261214001500 +0100" channel="starz-stz9">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261214235200 +0100" stop="20261215013400 +0100" channel="starz-stz8">
+    <title lang="en">Shanghai Calling</title>
+    <desc lang="en">Sent to Shanghai instead of making partner, an ambitious attorney discovers unexpected opportunities beyond his career goals.</desc>
   </programme>
-  <programme start="20261214001500 +0100" stop="20261214020000 +0100" channel="starz-stz9">
-    <title lang="en">The Night Before</title>
-    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
+  <programme start="20261215013400 +0100" stop="20261215030500 +0100" channel="starz-stz8">
+    <title lang="en">Billy Madison</title>
+    <desc lang="en">Billy must redo all 12 grades to inherit the family business, surviving rivals, crushes, and plenty of chaos.</desc>
   </programme>
-  <programme start="20261214020000 +0100" stop="20261214030400 +0100" channel="starz-stz9">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261215030500 +0100" stop="20261215044300 +0100" channel="starz-stz8">
+    <title lang="en">In Too Deep</title>
+    <desc lang="en">An undercover cop infiltrates a deadly crime lord's syndicate, only to lose himself as his real identity blurs with his criminal street persona.</desc>
   </programme>
-  <programme start="20261214030400 +0100" stop="20261214040800 +0100" channel="starz-stz9">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261214040800 +0100" stop="20261214051200 +0100" channel="starz-stz9">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  <programme start="20261215044300 +0100" stop="20261215061900 +0100" channel="starz-stz8">
+    <title lang="en">Juice</title>
+    <desc lang="en">Four urban teens become entangled in their quest for power and happiness, which they call &quot;the juice.&quot;</desc>
   </programme>
   <programme start="20261214051200 +0100" stop="20261214065100 +0100" channel="starz-stz9">
     <title lang="en">Mutiny</title>
     <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261214065100 +0100" stop="20261214075500 +0100" channel="starz-stz9">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214075500 +0100" stop="20261214093200 +0100" channel="starz-stz9">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
+  </programme>
+  <programme start="20261214093200 +0100" stop="20261214103600 +0100" channel="starz-stz9">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214103600 +0100" stop="20261214123000 +0100" channel="starz-stz9">
+    <title lang="en">Repo Men</title>
+    <desc lang="en">An organ repo man gets an artificial heart replacement he can't afford, turning him into the target of his own deadly partner and best friend.</desc>
+  </programme>
+  <programme start="20261214123000 +0100" stop="20261214140000 +0100" channel="starz-stz9">
+    <title lang="en">Wrapped Up in Christmas</title>
+    <desc lang="en">A cynical mall manager must close struggling stores for Christmas, but unknowingly falls for the substitute mall Santa hired to decorate the mall.</desc>
+  </programme>
+  <programme start="20261214140000 +0100" stop="20261214160200 +0100" channel="starz-stz9">
+    <title lang="en">Marshall</title>
+    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
+  </programme>
+  <programme start="20261214160200 +0100" stop="20261214174000 +0100" channel="starz-stz9">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261214174000 +0100" stop="20261214184400 +0100" channel="starz-stz9">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214184400 +0100" stop="20261214202800 +0100" channel="starz-stz9">
+    <title lang="en">Sin City: A Dame To Kill For</title>
+    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
+  </programme>
+  <programme start="20261214202800 +0100" stop="20261214222100 +0100" channel="starz-stz9">
+    <title lang="en">Repo Men</title>
+    <desc lang="en">An organ repo man gets an artificial heart replacement he can't afford, turning him into the target of his own deadly partner and best friend.</desc>
+  </programme>
+  <programme start="20261214222100 +0100" stop="20261214232500 +0100" channel="starz-stz9">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261214232500 +0100" stop="20261215012200 +0100" channel="starz-stz9">
+    <title lang="en">Atomic Blonde</title>
+    <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
+  </programme>
+  <programme start="20261215012200 +0100" stop="20261215030100 +0100" channel="starz-stz9">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261215030100 +0100" stop="20261215040500 +0100" channel="starz-stz9">
+    <title lang="en">S3 E3 - A Dance with Chance</title>
+    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
+  </programme>
+  <programme start="20261215040500 +0100" stop="20261215054800 +0100" channel="starz-stz9">
+    <title lang="en">Sin City: A Dame To Kill For</title>
+    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
+  </programme>
+  <programme start="20261215054800 +0100" stop="20261215072600 +0100" channel="starz-stz9">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
   </programme>
 </tv>
