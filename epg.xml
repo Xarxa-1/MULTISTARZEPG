@@ -21,134 +21,141 @@
   <channel id="starz-stz9">
     <display-name>STARZ Encore (STZ9)</display-name>
   </channel>
-  <programme start="20261220040200 +0100" stop="20261220060100 +0100" channel="starz-stz1">
-    <title lang="en">The Furious</title>
-    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
-</desc>
-  </programme>
-  <programme start="20261220060100 +0100" stop="20261220070400 +0100" channel="starz-stz1">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261220070400 +0100" stop="20261220084100 +0100" channel="starz-stz1">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
-  <programme start="20261220084100 +0100" stop="20261220094400 +0100" channel="starz-stz1">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261220094400 +0100" stop="20261220110500 +0100" channel="starz-stz1">
-    <title lang="en">Resurrection Road</title>
-    <desc lang="en">Six soldiers infiltrate a Confederate fort in Arkansas, but their mission takes a chilling turn when they uncover a dark, sinister secret.</desc>
-  </programme>
-  <programme start="20261220110500 +0100" stop="20261220131600 +0100" channel="starz-stz1">
-    <title lang="en">Fast Five</title>
-    <desc lang="en">Hunted in Rio by a federal agent and a drug kingpin, Dominic Toretto and Brian O’Conner plan a massive heist to win their freedom.</desc>
-  </programme>
-  <programme start="20261220131600 +0100" stop="20261220145600 +0100" channel="starz-stz1">
-    <title lang="en">In The Grey</title>
-    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
-  </programme>
-  <programme start="20261220145600 +0100" stop="20261220163500 +0100" channel="starz-stz1">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
-  <programme start="20261220163500 +0100" stop="20261220174000 +0100" channel="starz-stz1">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261220174000 +0100" stop="20261220191000 +0100" channel="starz-stz1">
-    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
-    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
-  </programme>
-  <programme start="20261220191000 +0100" stop="20261220201500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261220201500 +0100" stop="20261220220000 +0100" channel="starz-stz1">
-    <title lang="en">The Fast and the Furious: Tokyo Drift</title>
-    <desc lang="en">In Tokyo, street racer Sean Boswell embraces drifting and finds himself caught between racing glory and the criminal underworld.</desc>
-  </programme>
-  <programme start="20261220220000 +0100" stop="20261220235000 +0100" channel="starz-stz1">
-    <title lang="en">Fast &amp; Furious</title>
-    <desc lang="en">Seeking revenge, Dominic Toretto returns home and clashes once again with Brian O’Conner. A shared enemy forces the rivals into an uneasy alliance.</desc>
-  </programme>
-  <programme start="20261220235000 +0100" stop="20261221020100 +0100" channel="starz-stz1">
-    <title lang="en">Fast Five</title>
-    <desc lang="en">Hunted in Rio by a federal agent and a drug kingpin, Dominic Toretto and Brian O’Conner plan a massive heist to win their freedom.</desc>
-  </programme>
-  <programme start="20261221020100 +0100" stop="20261221030500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261221030500 +0100" stop="20261221041000 +0100" channel="starz-stz1">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261221041000 +0100" stop="20261221051500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
   <programme start="20261221051500 +0100" stop="20261221060200 +0100" channel="starz-stz1">
     <title lang="en">S1 E1 - Episode 1</title>
     <desc lang="en">Seductive Russian spy Anna Chapman lands in NYC from the UK. As the FBI tracks her rise to London's elite, is she just partying or on a mission?</desc>
   </programme>
-  <programme start="20261220050600 +0100" stop="20261220065500 +0100" channel="starz-stz3">
-    <title lang="en">Life</title>
-    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
+  <programme start="20261221060300 +0100" stop="20261221065100 +0100" channel="starz-stz1">
+    <title lang="en">S1 E2 - Episode 2</title>
+    <desc lang="en">The FBI exposes Anna Chapman and a web of Russian spies in the US, sparking a historic spy swap and suspicious deaths amid tense relations with Putin.</desc>
   </programme>
-  <programme start="20261220065500 +0100" stop="20261220091400 +0100" channel="starz-stz3">
-    <title lang="en">Star Wars: The Force Awakens</title>
-    <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
-  </programme>
-  <programme start="20261220091400 +0100" stop="20261220113400 +0100" channel="starz-stz3">
-    <title lang="en">Flight</title>
-    <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
-  </programme>
-  <programme start="20261220113400 +0100" stop="20261220123800 +0100" channel="starz-stz3">
-    <title lang="en">Another Merry Deranged Holy Unhinged Christmas Affair</title>
-    <desc lang="en">Two couples come together for the holidays, encountering humor, surprises, and plenty of holiday cheer.</desc>
-  </programme>
-  <programme start="20261220123800 +0100" stop="20261220141300 +0100" channel="starz-stz3">
-    <title lang="en">Splash City</title>
-    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
-  </programme>
-  <programme start="20261220141300 +0100" stop="20261220163300 +0100" channel="starz-stz3">
-    <title lang="en">Star Wars: The Force Awakens</title>
-    <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
-  </programme>
-  <programme start="20261220163300 +0100" stop="20261220185300 +0100" channel="starz-stz3">
-    <title lang="en">Flight</title>
-    <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
-  </programme>
-  <programme start="20261220185300 +0100" stop="20261220201700 +0100" channel="starz-stz3">
-    <title lang="en">Saturday Church</title>
-    <desc lang="en">A 14 year-old struggling with gender identity and religion begins to use fantasy to escape life in the inner city and find passion in the process.</desc>
-  </programme>
-  <programme start="20261220201700 +0100" stop="20261220214700 +0100" channel="starz-stz3">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
-  </programme>
-  <programme start="20261220214700 +0100" stop="20261220232100 +0100" channel="starz-stz3">
-    <title lang="en">Black Nativity</title>
-    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
-  </programme>
-  <programme start="20261220232100 +0100" stop="20261221014100 +0100" channel="starz-stz3">
-    <title lang="en">Flight</title>
-    <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
-  </programme>
-  <programme start="20261221014100 +0100" stop="20261221040000 +0100" channel="starz-stz3">
-    <title lang="en">Star Wars: The Force Awakens</title>
-    <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
-  </programme>
-  <programme start="20261221040000 +0100" stop="20261221050300 +0100" channel="starz-stz3">
+  <programme start="20261221065200 +0100" stop="20261221075800 +0100" channel="starz-stz1">
     <title lang="en">S3 E4 - The Big Blind</title>
     <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261221075800 +0100" stop="20261221095900 +0100" channel="starz-stz1">
+    <title lang="en">Get Rich Or Die Tryin'</title>
+    <desc lang="en">An inner-city drug dealer decides to leave behind his criminal lifestyle to follow his dream of becoming a rap artist.</desc>
+  </programme>
+  <programme start="20261221095900 +0100" stop="20261221112600 +0100" channel="starz-stz1">
+    <title lang="en">Christmas Cover-Up</title>
+    <desc lang="en">Tori, Gwen and Sam have dreamed of killing their boss for years. This Christmas is no different—but some wishes are better left unspoken.</desc>
+  </programme>
+  <programme start="20261221112600 +0100" stop="20261221134600 +0100" channel="starz-stz1">
+    <title lang="en">Get On Up</title>
+    <desc lang="en">A fearless look at the life of James Brown, tracking his rise from childhood poverty to becoming the iconic Godfather of Soul.</desc>
+  </programme>
+  <programme start="20261221134600 +0100" stop="20261221153200 +0100" channel="starz-stz1">
+    <title lang="en">Unexpected Christmas</title>
+    <desc lang="en">A family's perfect Christmas reunion is upended when old rivalries, secrets, and romantic mix-ups come to a head.</desc>
+  </programme>
+  <programme start="20261221153200 +0100" stop="20261221171000 +0100" channel="starz-stz1">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
+  </programme>
+  <programme start="20261221171000 +0100" stop="20261221181300 +0100" channel="starz-stz1">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261221181300 +0100" stop="20261221201700 +0100" channel="starz-stz1">
+    <title lang="en">Training Day</title>
+    <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
+  </programme>
+  <programme start="20261221201700 +0100" stop="20261221215600 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261221215600 +0100" stop="20261221230100 +0100" channel="starz-stz1">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261221230100 +0100" stop="20261222010100 +0100" channel="starz-stz1">
+    <title lang="en">The Bone Collector</title>
+    <desc lang="en">A serial killer leaves cryptic puzzle pieces, forcing quadriplegic ex-detective Lincoln Rhyme and rookie Amelia Donaghy to team up and solve the case.</desc>
+  </programme>
+  <programme start="20261222010100 +0100" stop="20261222030600 +0100" channel="starz-stz1">
+    <title lang="en">Training Day</title>
+    <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
+  </programme>
+  <programme start="20261222030600 +0100" stop="20261222041100 +0100" channel="starz-stz1">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261222041100 +0100" stop="20261222055000 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261222055000 +0100" stop="20261222072800 +0100" channel="starz-stz1">
+    <title lang="en">Splash City</title>
+    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
   </programme>
   <programme start="20261221050300 +0100" stop="20261221063700 +0100" channel="starz-stz3">
     <title lang="en">Black Nativity</title>
     <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
+  </programme>
+  <programme start="20261221063700 +0100" stop="20261221074000 +0100" channel="starz-stz3">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261221074000 +0100" stop="20261221091500 +0100" channel="starz-stz3">
+    <title lang="en">Honey</title>
+    <desc lang="en">An aspiring dancer is offered her dream job as a music video choreographer - but if she stands on her principles, she'll never get the gig.</desc>
+  </programme>
+  <programme start="20261221091500 +0100" stop="20261221110300 +0100" channel="starz-stz3">
+    <title lang="en">Come As You Are</title>
+    <desc lang="en">Three disabled young men flee their overbearing parents on a road trip to a Montreal brothel to lose their virginity and claim independence.</desc>
+  </programme>
+  <programme start="20261221110300 +0100" stop="20261221123000 +0100" channel="starz-stz3">
+    <title lang="en">Make or Bake Christmas</title>
+    <desc lang="en">A young woman goes undercover to acquire a Christmas bakery, and unexpectedly falls for its owner.</desc>
+  </programme>
+  <programme start="20261221123000 +0100" stop="20261221140500 +0100" channel="starz-stz3">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
+  </programme>
+  <programme start="20261221140500 +0100" stop="20261221153500 +0100" channel="starz-stz3">
+    <title lang="en">Phat Beach</title>
+    <desc lang="en">Benny's dull summer job takes a turn when Durrell arrives. They go to the beach to sell sunglasses, but fun and bikinis quickly become the real focus.</desc>
+  </programme>
+  <programme start="20261221153500 +0100" stop="20261221170700 +0100" channel="starz-stz3">
+    <title lang="en">Fist Fight</title>
+    <desc lang="en">When a teacher's actions cost a colleague his job, the dispute escalates into an after-school showdown.</desc>
+  </programme>
+  <programme start="20261221170700 +0100" stop="20261221181000 +0100" channel="starz-stz3">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261221181000 +0100" stop="20261221195200 +0100" channel="starz-stz3">
+    <title lang="en">Baby Mama's Club</title>
+    <desc lang="en">When two friends become fathers at the same time, they seek out an eccentric style of counseling to aid them in relationships with their baby mamas.</desc>
+  </programme>
+  <programme start="20261221195200 +0100" stop="20261221215200 +0100" channel="starz-stz3">
+    <title lang="en">Marshall</title>
+    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
+  </programme>
+  <programme start="20261221215200 +0100" stop="20261221232000 +0100" channel="starz-stz3">
+    <title lang="en">Motives</title>
+    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
+  </programme>
+  <programme start="20261221232000 +0100" stop="20261222005500 +0100" channel="starz-stz3">
+    <title lang="en">Motives 2: Retribution</title>
+    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
+  </programme>
+  <programme start="20261222005500 +0100" stop="20261222015800 +0100" channel="starz-stz3">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261222015800 +0100" stop="20261222033300 +0100" channel="starz-stz3">
+    <title lang="en">Honey</title>
+    <desc lang="en">An aspiring dancer is offered her dream job as a music video choreographer - but if she stands on her principles, she'll never get the gig.</desc>
+  </programme>
+  <programme start="20261222033300 +0100" stop="20261222050200 +0100" channel="starz-stz3">
+    <title lang="en">CB4</title>
+    <desc lang="en">A middle-class kid poses as a tough gangsta rapper to form the hit group CB4, but the real criminal he mimicked is out for revenge, not autographs.</desc>
+  </programme>
+  <programme start="20261222050200 +0100" stop="20261222064400 +0100" channel="starz-stz3">
+    <title lang="en">Baby Mama's Club</title>
+    <desc lang="en">When two friends become fathers at the same time, they seek out an eccentric style of counseling to aid them in relationships with their baby mamas.</desc>
   </programme>
   <programme start="20261220052900 +0100" stop="20261220074900 +0100" channel="starz-stz5">
     <title lang="en">The Talented Mr. Ripley</title>
@@ -210,78 +217,73 @@
     <title lang="en">Dummy</title>
     <desc lang="en">A socially inept young man who struggles to express his feelings learns to communicate with the world through his dummy and the art of ventriloquism.</desc>
   </programme>
-  <programme start="20261220040200 +0100" stop="20261220060100 +0100" channel="starz-stz6">
-    <title lang="en">The Furious</title>
-    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
-</desc>
-  </programme>
-  <programme start="20261220060100 +0100" stop="20261220070400 +0100" channel="starz-stz6">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261220070400 +0100" stop="20261220084100 +0100" channel="starz-stz6">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
-  <programme start="20261220084100 +0100" stop="20261220094400 +0100" channel="starz-stz6">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261220094400 +0100" stop="20261220110500 +0100" channel="starz-stz6">
-    <title lang="en">Resurrection Road</title>
-    <desc lang="en">Six soldiers infiltrate a Confederate fort in Arkansas, but their mission takes a chilling turn when they uncover a dark, sinister secret.</desc>
-  </programme>
-  <programme start="20261220110500 +0100" stop="20261220131600 +0100" channel="starz-stz6">
-    <title lang="en">Fast Five</title>
-    <desc lang="en">Hunted in Rio by a federal agent and a drug kingpin, Dominic Toretto and Brian O’Conner plan a massive heist to win their freedom.</desc>
-  </programme>
-  <programme start="20261220131600 +0100" stop="20261220145600 +0100" channel="starz-stz6">
-    <title lang="en">In The Grey</title>
-    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
-  </programme>
-  <programme start="20261220145600 +0100" stop="20261220163500 +0100" channel="starz-stz6">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
-  <programme start="20261220163500 +0100" stop="20261220174000 +0100" channel="starz-stz6">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261220174000 +0100" stop="20261220191000 +0100" channel="starz-stz6">
-    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
-    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
-  </programme>
-  <programme start="20261220191000 +0100" stop="20261220201500 +0100" channel="starz-stz6">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261220201500 +0100" stop="20261220220000 +0100" channel="starz-stz6">
-    <title lang="en">The Fast and the Furious: Tokyo Drift</title>
-    <desc lang="en">In Tokyo, street racer Sean Boswell embraces drifting and finds himself caught between racing glory and the criminal underworld.</desc>
-  </programme>
-  <programme start="20261220220000 +0100" stop="20261220235000 +0100" channel="starz-stz6">
-    <title lang="en">Fast &amp; Furious</title>
-    <desc lang="en">Seeking revenge, Dominic Toretto returns home and clashes once again with Brian O’Conner. A shared enemy forces the rivals into an uneasy alliance.</desc>
-  </programme>
-  <programme start="20261220235000 +0100" stop="20261221020100 +0100" channel="starz-stz6">
-    <title lang="en">Fast Five</title>
-    <desc lang="en">Hunted in Rio by a federal agent and a drug kingpin, Dominic Toretto and Brian O’Conner plan a massive heist to win their freedom.</desc>
-  </programme>
-  <programme start="20261221020100 +0100" stop="20261221030500 +0100" channel="starz-stz6">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261221030500 +0100" stop="20261221041000 +0100" channel="starz-stz6">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261221041000 +0100" stop="20261221051500 +0100" channel="starz-stz6">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
   <programme start="20261221051500 +0100" stop="20261221060200 +0100" channel="starz-stz6">
     <title lang="en">S1 E1 - Episode 1</title>
     <desc lang="en">Seductive Russian spy Anna Chapman lands in NYC from the UK. As the FBI tracks her rise to London's elite, is she just partying or on a mission?</desc>
+  </programme>
+  <programme start="20261221060300 +0100" stop="20261221065100 +0100" channel="starz-stz6">
+    <title lang="en">S1 E2 - Episode 2</title>
+    <desc lang="en">The FBI exposes Anna Chapman and a web of Russian spies in the US, sparking a historic spy swap and suspicious deaths amid tense relations with Putin.</desc>
+  </programme>
+  <programme start="20261221065200 +0100" stop="20261221075800 +0100" channel="starz-stz6">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261221075800 +0100" stop="20261221095900 +0100" channel="starz-stz6">
+    <title lang="en">Get Rich Or Die Tryin'</title>
+    <desc lang="en">An inner-city drug dealer decides to leave behind his criminal lifestyle to follow his dream of becoming a rap artist.</desc>
+  </programme>
+  <programme start="20261221095900 +0100" stop="20261221112600 +0100" channel="starz-stz6">
+    <title lang="en">Christmas Cover-Up</title>
+    <desc lang="en">Tori, Gwen and Sam have dreamed of killing their boss for years. This Christmas is no different—but some wishes are better left unspoken.</desc>
+  </programme>
+  <programme start="20261221112600 +0100" stop="20261221134600 +0100" channel="starz-stz6">
+    <title lang="en">Get On Up</title>
+    <desc lang="en">A fearless look at the life of James Brown, tracking his rise from childhood poverty to becoming the iconic Godfather of Soul.</desc>
+  </programme>
+  <programme start="20261221134600 +0100" stop="20261221153200 +0100" channel="starz-stz6">
+    <title lang="en">Unexpected Christmas</title>
+    <desc lang="en">A family's perfect Christmas reunion is upended when old rivalries, secrets, and romantic mix-ups come to a head.</desc>
+  </programme>
+  <programme start="20261221153200 +0100" stop="20261221171000 +0100" channel="starz-stz6">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
+  </programme>
+  <programme start="20261221171000 +0100" stop="20261221181300 +0100" channel="starz-stz6">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261221181300 +0100" stop="20261221201700 +0100" channel="starz-stz6">
+    <title lang="en">Training Day</title>
+    <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
+  </programme>
+  <programme start="20261221201700 +0100" stop="20261221215600 +0100" channel="starz-stz6">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261221215600 +0100" stop="20261221230100 +0100" channel="starz-stz6">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261221230100 +0100" stop="20261222010100 +0100" channel="starz-stz6">
+    <title lang="en">The Bone Collector</title>
+    <desc lang="en">A serial killer leaves cryptic puzzle pieces, forcing quadriplegic ex-detective Lincoln Rhyme and rookie Amelia Donaghy to team up and solve the case.</desc>
+  </programme>
+  <programme start="20261222010100 +0100" stop="20261222030600 +0100" channel="starz-stz6">
+    <title lang="en">Training Day</title>
+    <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
+  </programme>
+  <programme start="20261222030600 +0100" stop="20261222041100 +0100" channel="starz-stz6">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261222041100 +0100" stop="20261222055000 +0100" channel="starz-stz6">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261222055000 +0100" stop="20261222072800 +0100" channel="starz-stz6">
+    <title lang="en">Splash City</title>
+    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
   </programme>
   <programme start="20261220053000 +0100" stop="20261220070800 +0100" channel="starz-stz7">
     <title lang="en">Home Again</title>
@@ -339,141 +341,133 @@
     <title lang="en">Ted 2</title>
     <desc lang="en">Declared legal property by the state, a foulmouthed teddy bear and his best friend team up with a pot-loving lawyer to fight for his personhood.</desc>
   </programme>
-  <programme start="20261220044100 +0100" stop="20261220061100 +0100" channel="starz-stz8">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
-  </programme>
-  <programme start="20261220061100 +0100" stop="20261220074200 +0100" channel="starz-stz8">
-    <title lang="en">Solitary Man</title>
-    <desc lang="en">Ben's empire is gone, his marriage over. On a college tour with his girlfriend's daughter, his desires and secrets put everything at risk.</desc>
-  </programme>
-  <programme start="20261220074200 +0100" stop="20261220091700 +0100" channel="starz-stz8">
-    <title lang="en">Neon Lights</title>
-    <desc lang="en">A tech tycoon reunites with his estranged foster family at a remote estate, where a series of disappearances turns deadly.</desc>
-  </programme>
-  <programme start="20261220091700 +0100" stop="20261220104300 +0100" channel="starz-stz8">
-    <title lang="en">Holla</title>
-    <desc lang="en">A TV star is stranded with seven of her friends and a murderous sociopath in a cabin on the grounds of Camp Diamond Creek.</desc>
-  </programme>
-  <programme start="20261220104300 +0100" stop="20261220120000 +0100" channel="starz-stz8">
-    <title lang="en">The Hard Hit</title>
-    <desc lang="en">When a criminal organization kills an Interpol agent's wife and daughter, he gets revenge.</desc>
-  </programme>
-  <programme start="20261220120000 +0100" stop="20261220125500 +0100" channel="starz-stz8">
-    <title lang="en">S1 E5 - The Ultimatum</title>
-    <desc lang="en">An ultimatum from Pete only serves to deepen Evie's obsession with Danny.</desc>
-  </programme>
-  <programme start="20261220125500 +0100" stop="20261220134800 +0100" channel="starz-stz8">
-    <title lang="en">S1 E6 - Crimes of Passion</title>
-    <desc lang="en">Secrets spill out during a violent showdown. Will anyone's relationship survive?</desc>
-  </programme>
-  <programme start="20261220134800 +0100" stop="20261220155400 +0100" channel="starz-stz8">
-    <title lang="en">Gridiron Gang</title>
-    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
-  </programme>
-  <programme start="20261220155400 +0100" stop="20261220172300 +0100" channel="starz-stz8">
-    <title lang="en">Bloodthirst</title>
-    <desc lang="en">In a world dominated by vampires, a skilled vampire hunter races to destroy the master vampire before he becomes the next victim.</desc>
-  </programme>
-  <programme start="20261220172300 +0100" stop="20261220194900 +0100" channel="starz-stz8">
-    <title lang="en">Minority Report</title>
-    <desc lang="en">In 2054, Officer John Anderton is accused of a future murder. On the run from his own unit, he kidnaps a precog and races to uncover the truth.</desc>
-  </programme>
-  <programme start="20261220194900 +0100" stop="20261220211900 +0100" channel="starz-stz8">
-    <title lang="en">Lucy</title>
-    <desc lang="en">A dangerous substance unlocks 100% of a Lucy's brain capacity, transforming her into a merciless, highly evolved warrior out for revenge.</desc>
-  </programme>
-  <programme start="20261220211900 +0100" stop="20261220234100 +0100" channel="starz-stz8">
-    <title lang="en">Avengers: Age Of Ultron</title>
-    <desc lang="en">From Marvel Studios: An A.I. known as Ultron has the promise to bring world peace. But when Ultron turns against humanity, The Avengers must assemble.</desc>
-  </programme>
-  <programme start="20261220234100 +0100" stop="20261221013900 +0100" channel="starz-stz8">
-    <title lang="en">Ant-Man</title>
-    <desc lang="en">From Marvel: Looking for a new start, master thief Scott Lang is approached by Dr. Pym, creator of a technology that can shrink a man to insect size.</desc>
-  </programme>
-  <programme start="20261221013900 +0100" stop="20261221030000 +0100" channel="starz-stz8">
-    <title lang="en">Welcome to Sudden Death</title>
-    <desc lang="en">When terrorists take a packed arena and kidnap his daughter, an ex-special forces security guard races against the clock to save everyone inside.</desc>
-  </programme>
-  <programme start="20261221030000 +0100" stop="20261221043000 +0100" channel="starz-stz8">
-    <title lang="en">Lucy</title>
-    <desc lang="en">A dangerous substance unlocks 100% of a Lucy's brain capacity, transforming her into a merciless, highly evolved warrior out for revenge.</desc>
-  </programme>
   <programme start="20261221043000 +0100" stop="20261221060400 +0100" channel="starz-stz8">
     <title lang="en">Army Of One</title>
     <desc lang="en">Eccentric construction worker Gary Faulkner embarks on a mission to Pakistan after a divine encounter, determined to bring Osama Bin Laden to justice.</desc>
   </programme>
-  <programme start="20261220040200 +0100" stop="20261220060100 +0100" channel="starz-stz9">
+  <programme start="20261221060400 +0100" stop="20261221075000 +0100" channel="starz-stz8">
+    <title lang="en">Chosen</title>
+    <desc lang="en">After his wife's death, a quiet lawyer poses as an SS officer to rescue resistance fighters and discovers the hero deep within himself.</desc>
+  </programme>
+  <programme start="20261221075000 +0100" stop="20261221092900 +0100" channel="starz-stz8">
+    <title lang="en">Blaze You Out</title>
+    <desc lang="en">An unyielding young woman ventures into the ruthless underworld of a town's heroin trade in order to save her younger sister's life.</desc>
+  </programme>
+  <programme start="20261221092900 +0100" stop="20261221105600 +0100" channel="starz-stz8">
+    <title lang="en">Must Love Christmas</title>
+    <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
+  </programme>
+  <programme start="20261221105600 +0100" stop="20261221131200 +0100" channel="starz-stz8">
+    <title lang="en">I'm Not There</title>
+    <desc lang="en">The life of Bob Dylan is examined through multiple variations of his own personality and career, as played by a series of different actors.</desc>
+  </programme>
+  <programme start="20261221131200 +0100" stop="20261221145100 +0100" channel="starz-stz8">
+    <title lang="en">Power Ballad</title>
+    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  </programme>
+  <programme start="20261221145100 +0100" stop="20261221164500 +0100" channel="starz-stz8">
     <title lang="en">The Furious</title>
     <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
 </desc>
   </programme>
-  <programme start="20261220060100 +0100" stop="20261220070400 +0100" channel="starz-stz9">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  <programme start="20261221164500 +0100" stop="20261221184100 +0100" channel="starz-stz8">
+    <title lang="en">Triple 9</title>
+    <desc lang="en">Two Atlanta cops suspect their own squad is tied to a bank robbery and race to uncover deep corruption before they become the next targets.</desc>
   </programme>
-  <programme start="20261220070400 +0100" stop="20261220084100 +0100" channel="starz-stz9">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
-  <programme start="20261220084100 +0100" stop="20261220094400 +0100" channel="starz-stz9">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261220094400 +0100" stop="20261220110500 +0100" channel="starz-stz9">
+  <programme start="20261221184100 +0100" stop="20261221195900 +0100" channel="starz-stz8">
     <title lang="en">Resurrection Road</title>
     <desc lang="en">Six soldiers infiltrate a Confederate fort in Arkansas, but their mission takes a chilling turn when they uncover a dark, sinister secret.</desc>
   </programme>
-  <programme start="20261220110500 +0100" stop="20261220131600 +0100" channel="starz-stz9">
-    <title lang="en">Fast Five</title>
-    <desc lang="en">Hunted in Rio by a federal agent and a drug kingpin, Dominic Toretto and Brian O’Conner plan a massive heist to win their freedom.</desc>
+  <programme start="20261221195900 +0100" stop="20261221221500 +0100" channel="starz-stz8">
+    <title lang="en">I'm Not There</title>
+    <desc lang="en">The life of Bob Dylan is examined through multiple variations of his own personality and career, as played by a series of different actors.</desc>
   </programme>
-  <programme start="20261220131600 +0100" stop="20261220145600 +0100" channel="starz-stz9">
-    <title lang="en">In The Grey</title>
-    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
+  <programme start="20261221221500 +0100" stop="20261221235000 +0100" channel="starz-stz8">
+    <title lang="en">Hotel Artemis</title>
+    <desc lang="en">A wounded robber checks into a secret criminal hospital, where a deadly assassin's mission turns the facility into a fight for survival.</desc>
   </programme>
-  <programme start="20261220145600 +0100" stop="20261220163500 +0100" channel="starz-stz9">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  <programme start="20261221235000 +0100" stop="20261222012900 +0100" channel="starz-stz8">
+    <title lang="en">Power Ballad</title>
+    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
   </programme>
-  <programme start="20261220163500 +0100" stop="20261220174000 +0100" channel="starz-stz9">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  <programme start="20261222012900 +0100" stop="20261222030200 +0100" channel="starz-stz8">
+    <title lang="en">The Howling: Reborn</title>
+    <desc lang="en">A teenage outsider learns he is a werewolf and must confront a vicious pack of these creatures when they pose a threat to him and his new girlfriend.</desc>
   </programme>
-  <programme start="20261220174000 +0100" stop="20261220191000 +0100" channel="starz-stz9">
-    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
-    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
+  <programme start="20261222030200 +0100" stop="20261222045800 +0100" channel="starz-stz8">
+    <title lang="en">Triple 9</title>
+    <desc lang="en">Two Atlanta cops suspect their own squad is tied to a bank robbery and race to uncover deep corruption before they become the next targets.</desc>
   </programme>
-  <programme start="20261220191000 +0100" stop="20261220201500 +0100" channel="starz-stz9">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261220201500 +0100" stop="20261220220000 +0100" channel="starz-stz9">
-    <title lang="en">The Fast and the Furious: Tokyo Drift</title>
-    <desc lang="en">In Tokyo, street racer Sean Boswell embraces drifting and finds himself caught between racing glory and the criminal underworld.</desc>
-  </programme>
-  <programme start="20261220220000 +0100" stop="20261220235000 +0100" channel="starz-stz9">
-    <title lang="en">Fast &amp; Furious</title>
-    <desc lang="en">Seeking revenge, Dominic Toretto returns home and clashes once again with Brian O’Conner. A shared enemy forces the rivals into an uneasy alliance.</desc>
-  </programme>
-  <programme start="20261220235000 +0100" stop="20261221020100 +0100" channel="starz-stz9">
-    <title lang="en">Fast Five</title>
-    <desc lang="en">Hunted in Rio by a federal agent and a drug kingpin, Dominic Toretto and Brian O’Conner plan a massive heist to win their freedom.</desc>
-  </programme>
-  <programme start="20261221020100 +0100" stop="20261221030500 +0100" channel="starz-stz9">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261221030500 +0100" stop="20261221041000 +0100" channel="starz-stz9">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261221041000 +0100" stop="20261221051500 +0100" channel="starz-stz9">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  <programme start="20261222045800 +0100" stop="20261222063300 +0100" channel="starz-stz8">
+    <title lang="en">Hotel Artemis</title>
+    <desc lang="en">A wounded robber checks into a secret criminal hospital, where a deadly assassin's mission turns the facility into a fight for survival.</desc>
   </programme>
   <programme start="20261221051500 +0100" stop="20261221060200 +0100" channel="starz-stz9">
     <title lang="en">S1 E1 - Episode 1</title>
     <desc lang="en">Seductive Russian spy Anna Chapman lands in NYC from the UK. As the FBI tracks her rise to London's elite, is she just partying or on a mission?</desc>
+  </programme>
+  <programme start="20261221060300 +0100" stop="20261221065100 +0100" channel="starz-stz9">
+    <title lang="en">S1 E2 - Episode 2</title>
+    <desc lang="en">The FBI exposes Anna Chapman and a web of Russian spies in the US, sparking a historic spy swap and suspicious deaths amid tense relations with Putin.</desc>
+  </programme>
+  <programme start="20261221065200 +0100" stop="20261221075800 +0100" channel="starz-stz9">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261221075800 +0100" stop="20261221095900 +0100" channel="starz-stz9">
+    <title lang="en">Get Rich Or Die Tryin'</title>
+    <desc lang="en">An inner-city drug dealer decides to leave behind his criminal lifestyle to follow his dream of becoming a rap artist.</desc>
+  </programme>
+  <programme start="20261221095900 +0100" stop="20261221112600 +0100" channel="starz-stz9">
+    <title lang="en">Christmas Cover-Up</title>
+    <desc lang="en">Tori, Gwen and Sam have dreamed of killing their boss for years. This Christmas is no different—but some wishes are better left unspoken.</desc>
+  </programme>
+  <programme start="20261221112600 +0100" stop="20261221134600 +0100" channel="starz-stz9">
+    <title lang="en">Get On Up</title>
+    <desc lang="en">A fearless look at the life of James Brown, tracking his rise from childhood poverty to becoming the iconic Godfather of Soul.</desc>
+  </programme>
+  <programme start="20261221134600 +0100" stop="20261221153200 +0100" channel="starz-stz9">
+    <title lang="en">Unexpected Christmas</title>
+    <desc lang="en">A family's perfect Christmas reunion is upended when old rivalries, secrets, and romantic mix-ups come to a head.</desc>
+  </programme>
+  <programme start="20261221153200 +0100" stop="20261221171000 +0100" channel="starz-stz9">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
+  </programme>
+  <programme start="20261221171000 +0100" stop="20261221181300 +0100" channel="starz-stz9">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261221181300 +0100" stop="20261221201700 +0100" channel="starz-stz9">
+    <title lang="en">Training Day</title>
+    <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
+  </programme>
+  <programme start="20261221201700 +0100" stop="20261221215600 +0100" channel="starz-stz9">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261221215600 +0100" stop="20261221230100 +0100" channel="starz-stz9">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261221230100 +0100" stop="20261222010100 +0100" channel="starz-stz9">
+    <title lang="en">The Bone Collector</title>
+    <desc lang="en">A serial killer leaves cryptic puzzle pieces, forcing quadriplegic ex-detective Lincoln Rhyme and rookie Amelia Donaghy to team up and solve the case.</desc>
+  </programme>
+  <programme start="20261222010100 +0100" stop="20261222030600 +0100" channel="starz-stz9">
+    <title lang="en">Training Day</title>
+    <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
+  </programme>
+  <programme start="20261222030600 +0100" stop="20261222041100 +0100" channel="starz-stz9">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  </programme>
+  <programme start="20261222041100 +0100" stop="20261222055000 +0100" channel="starz-stz9">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261222055000 +0100" stop="20261222072800 +0100" channel="starz-stz9">
+    <title lang="en">Splash City</title>
+    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
   </programme>
 </tv>
