@@ -21,269 +21,237 @@
   <channel id="starz-stz9">
     <display-name>STARZ Encore (STZ9)</display-name>
   </channel>
-  <programme start="20261223054700 +0100" stop="20261223064100 +0100" channel="starz-stz1">
-    <title lang="en">S1 E4 - Protect Yourself at All Times</title>
-    <desc lang="en">London's gangland is pushed to the brink of war. But for Duke, the consequences strike painfully close to home.</desc>
-  </programme>
-  <programme start="20261223064100 +0100" stop="20261223081700 +0100" channel="starz-stz1">
-    <title lang="en">Black Christmas</title>
-    <desc lang="en">A masked stalker targets sorority sisters over holiday break. As body counts rise, the young women unite to fight back against the killer.</desc>
-  </programme>
-  <programme start="20261223081700 +0100" stop="20261223102500 +0100" channel="starz-stz1">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261223102500 +0100" stop="20261223122600 +0100" channel="starz-stz1">
-    <title lang="en">Marshall</title>
-    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
-  </programme>
-  <programme start="20261223122600 +0100" stop="20261223142600 +0100" channel="starz-stz1">
-    <title lang="en">Ant-Man</title>
-    <desc lang="en">From Marvel: Looking for a new start, master thief Scott Lang is approached by Dr. Pym, creator of a technology that can shrink a man to insect size.</desc>
-  </programme>
-  <programme start="20261223142600 +0100" stop="20261223161500 +0100" channel="starz-stz1">
-    <title lang="en">Pixels</title>
-    <desc lang="en">When aliens invade using classic arcade games as their battle plans, a former video game champion must lead a team of gamers to stop them.</desc>
-  </programme>
-  <programme start="20261223161500 +0100" stop="20261223175600 +0100" channel="starz-stz1">
-    <title lang="en">A Christmas Destiny</title>
-    <desc lang="en">Five years after one magical Christmas Eve, two strangers who lost touch meet again at a family holiday party, each now with someone else.</desc>
-  </programme>
-  <programme start="20261223175600 +0100" stop="20261223192600 +0100" channel="starz-stz1">
-    <title lang="en">Must Love Christmas</title>
-    <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
-  </programme>
-  <programme start="20261223192600 +0100" stop="20261223205600 +0100" channel="starz-stz1">
-    <title lang="en">When Christmas Was Young</title>
-    <desc lang="en">A music manager desperately seeking a hit song falls for a former singer-songwriter while trying to secure the rights to her old Christmas track.</desc>
-  </programme>
-  <programme start="20261223205600 +0100" stop="20261223230600 +0100" channel="starz-stz1">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261223230600 +0100" stop="20261224004600 +0100" channel="starz-stz1">
-    <title lang="en">Power Ballad</title>
-    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
-  </programme>
-  <programme start="20261224004600 +0100" stop="20261224030000 +0100" channel="starz-stz1">
-    <title lang="en">Fast &amp; Furious 6</title>
-    <desc lang="en">Dominic Toretto and his crew join Hobbs to stop a team of criminal drivers and earn full pardons that could restore their lives.</desc>
-  </programme>
-  <programme start="20261224030000 +0100" stop="20261224035400 +0100" channel="starz-stz1">
-    <title lang="en">S1 E5 - I Want This</title>
-    <desc lang="en">A deadly rescue mission creates new possibilities for Duke, until an almighty twist causes his overwhelming need for revenge to eclipse him once more.</desc>
-  </programme>
-  <programme start="20261224035400 +0100" stop="20261224045100 +0100" channel="starz-stz1">
-    <title lang="en">S1 E6 - There Is a War Coming</title>
-    <desc lang="en">Duke prepares for his long-awaited shot at revenge, while others take matters into their own hands.</desc>
-  </programme>
-  <programme start="20261224045100 +0100" stop="20261224054500 +0100" channel="starz-stz1">
-    <title lang="en">S1 E7 - Without Me, There Is No You</title>
-    <desc lang="en">With time running out, Duke closes in on his target. But an unexpected countermove leaves him staring down the barrel of defeat.</desc>
-  </programme>
   <programme start="20261224054500 +0100" stop="20261224063900 +0100" channel="starz-stz1">
     <title lang="en">S1 E8 - You Won't See Me Coming</title>
     <desc lang="en">An explosive showdown leads Duke to a surprising truth, rocking him to the core, as an audacious move captures the world's attention.</desc>
   </programme>
-  <programme start="20261223042900 +0100" stop="20261223061300 +0100" channel="starz-stz3">
-    <title lang="en">House Arrest</title>
-    <desc lang="en">Chanel is living the high life until she is wrongfully arrested while out shopping. Now under house arrest, she must adjust to her new lifestyle.</desc>
+  <programme start="20261224063900 +0100" stop="20261224082400 +0100" channel="starz-stz1">
+    <title lang="en">A Bad Moms Christmas</title>
+    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
   </programme>
-  <programme start="20261223061300 +0100" stop="20261223071600 +0100" channel="starz-stz3">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  <programme start="20261224082400 +0100" stop="20261224100500 +0100" channel="starz-stz1">
+    <title lang="en">Wanderlust</title>
+    <desc lang="en">After losing his Manhattan job, George and his wife, Linda, hit the road and land at Elysium, a free-spirited community of hippies and nudists.</desc>
   </programme>
-  <programme start="20261223071600 +0100" stop="20261223085500 +0100" channel="starz-stz3">
-    <title lang="en">In Too Deep</title>
-    <desc lang="en">An undercover cop infiltrates a deadly crime lord's syndicate, only to lose himself as his real identity blurs with his criminal street persona.</desc>
+  <programme start="20261224100500 +0100" stop="20261224114100 +0100" channel="starz-stz1">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
   </programme>
-  <programme start="20261223085500 +0100" stop="20261223104800 +0100" channel="starz-stz3">
-    <title lang="en">Repo Men</title>
-    <desc lang="en">An organ repo man gets an artificial heart replacement he can't afford, turning him into the target of his own deadly partner and best friend.</desc>
+  <programme start="20261224114100 +0100" stop="20261224131000 +0100" channel="starz-stz1">
+    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
+    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
   </programme>
-  <programme start="20261223104800 +0100" stop="20261223122300 +0100" channel="starz-stz3">
-    <title lang="en">Splash City</title>
-    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
+  <programme start="20261224131000 +0100" stop="20261224151600 +0100" channel="starz-stz1">
+    <title lang="en">The Preacher's Wife</title>
+    <desc lang="en">When God overhears a church preacher despairing the potential loss of a youth center, he dispatches an angel to help him out.</desc>
   </programme>
-  <programme start="20261223122300 +0100" stop="20261223135000 +0100" channel="starz-stz3">
-    <title lang="en">Undercover Brother</title>
-    <desc lang="en">A cool secret agent battles a bizarre plan to brainwash the world, using clever gadgets, martial arts, and plenty of swagger to stop it.</desc>
+  <programme start="20261224151600 +0100" stop="20261224165000 +0100" channel="starz-stz1">
+    <title lang="en">Black Nativity</title>
+    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
   </programme>
-  <programme start="20261223135000 +0100" stop="20261223155400 +0100" channel="starz-stz3">
-    <title lang="en">Notorious</title>
-    <desc lang="en">Biggie rises from Brooklyn to rap fame, juggling family, fame, and controversy to become one of hip-hop's greatest MCs.</desc>
+  <programme start="20261224165000 +0100" stop="20261224183500 +0100" channel="starz-stz1">
+    <title lang="en">A Bad Moms Christmas</title>
+    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
   </programme>
-  <programme start="20261223155400 +0100" stop="20261223165700 +0100" channel="starz-stz3">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  <programme start="20261224183500 +0100" stop="20261224202000 +0100" channel="starz-stz1">
+    <title lang="en">Unexpected Christmas</title>
+    <desc lang="en">A family's perfect Christmas reunion is upended when old rivalries, secrets, and romantic mix-ups come to a head.</desc>
   </programme>
-  <programme start="20261223165700 +0100" stop="20261223183200 +0100" channel="starz-stz3">
-    <title lang="en">Naked Singularity</title>
-    <desc lang="en">An idealistic NYC public defender burned out by the system takes matters into his own hands when he joins an old client on a high-stakes drug heist.</desc>
+  <programme start="20261224202000 +0100" stop="20261224215500 +0100" channel="starz-stz1">
+    <title lang="en">A Richer Christmas</title>
+    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
   </programme>
-  <programme start="20261223183200 +0100" stop="20261223194200 +0100" channel="starz-stz3">
-    <title lang="en">A Christmas Scam</title>
-    <desc lang="en">An R&amp;B singer’s Christmas concert is threatened by missing money, a trusted friend’s betrayal and a family secret that could change everything.</desc>
+  <programme start="20261224215500 +0100" stop="20261224234100 +0100" channel="starz-stz1">
+    <title lang="en">A Bad Moms Christmas</title>
+    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
   </programme>
-  <programme start="20261223194200 +0100" stop="20261223210400 +0100" channel="starz-stz3">
-    <title lang="en">Hittin' It!</title>
-    <desc lang="en">Two college roommates plan the ultimate beach getaway, but a wild party leaves their borrowed Miami house in ruins days before its owner returns.</desc>
+  <programme start="20261224234100 +0100" stop="20261225012600 +0100" channel="starz-stz1">
+    <title lang="en">The Night Before</title>
+    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
   </programme>
-  <programme start="20261223210400 +0100" stop="20261223223900 +0100" channel="starz-stz3">
-    <title lang="en">Splash City</title>
-    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
+  <programme start="20261225012600 +0100" stop="20261225030000 +0100" channel="starz-stz1">
+    <title lang="en">Black Nativity</title>
+    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
   </programme>
-  <programme start="20261223223900 +0100" stop="20261223234200 +0100" channel="starz-stz3">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  <programme start="20261225030000 +0100" stop="20261225050500 +0100" channel="starz-stz1">
+    <title lang="en">The Preacher's Wife</title>
+    <desc lang="en">When God overhears a church preacher despairing the potential loss of a youth center, he dispatches an angel to help him out.</desc>
   </programme>
-  <programme start="20261223234200 +0100" stop="20261224010900 +0100" channel="starz-stz3">
-    <title lang="en">Undercover Brother</title>
-    <desc lang="en">A cool secret agent battles a bizarre plan to brainwash the world, using clever gadgets, martial arts, and plenty of swagger to stop it.</desc>
-  </programme>
-  <programme start="20261224010900 +0100" stop="20261224031300 +0100" channel="starz-stz3">
-    <title lang="en">Notorious</title>
-    <desc lang="en">Biggie rises from Brooklyn to rap fame, juggling family, fame, and controversy to become one of hip-hop's greatest MCs.</desc>
-  </programme>
-  <programme start="20261224031300 +0100" stop="20261224044800 +0100" channel="starz-stz3">
-    <title lang="en">Naked Singularity</title>
-    <desc lang="en">An idealistic NYC public defender burned out by the system takes matters into his own hands when he joins an old client on a high-stakes drug heist.</desc>
-  </programme>
-  <programme start="20261224044800 +0100" stop="20261224055100 +0100" channel="starz-stz3">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
+  <programme start="20261225050500 +0100" stop="20261225063900 +0100" channel="starz-stz1">
+    <title lang="en">Serendipity</title>
+    <desc lang="en">A chance meeting leads Jonathan and Sara to trust fate. Years later, they remain unable to forget each other despite new lives and commitments.</desc>
   </programme>
   <programme start="20261224055100 +0100" stop="20261224072900 +0100" channel="starz-stz3">
     <title lang="en">Menace II Society</title>
     <desc lang="en">A young hustler strives to break free from the challenges and lures of the ghetto in pursuit of a better future.</desc>
   </programme>
-  <programme start="20261223053000 +0100" stop="20261223072400 +0100" channel="starz-stz5">
-    <title lang="en">The Lucky Ones</title>
-    <desc lang="en">Three off-duty soldiers who return from Iraq suffering different injuries go on a road trip, only to learn that life has moved on without them.</desc>
+  <programme start="20261224072900 +0100" stop="20261224085600 +0100" channel="starz-stz3">
+    <title lang="en">Holla</title>
+    <desc lang="en">A TV star is stranded with seven of her friends and a murderous sociopath in a cabin on the grounds of Camp Diamond Creek.</desc>
   </programme>
-  <programme start="20261223072400 +0100" stop="20261223085800 +0100" channel="starz-stz5">
-    <title lang="en">Krystal</title>
-    <desc lang="en">Taylor falls for Krystal, an ex-addict. Pretending to be in AA, he faces secrets and family drama as love teaches him to live without fear.</desc>
+  <programme start="20261224085600 +0100" stop="20261224110500 +0100" channel="starz-stz3">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
   </programme>
-  <programme start="20261223085800 +0100" stop="20261223103300 +0100" channel="starz-stz5">
-    <title lang="en">Pet</title>
-    <desc lang="en">A young waitress engages in psychological warfare with the lonely man who abducts her, revealing the darkness lurking in each of them.</desc>
+  <programme start="20261224110500 +0100" stop="20261224123300 +0100" channel="starz-stz3">
+    <title lang="en">Must Love Christmas</title>
+    <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
   </programme>
-  <programme start="20261223103300 +0100" stop="20261223120600 +0100" channel="starz-stz5">
-    <title lang="en">Singing In My Sleep</title>
-    <desc lang="en">A talented teen songwriter grapples with her late father's musical legacy, confronting his absence as the 20th anniversary of his debut album looms.</desc>
+  <programme start="20261224123300 +0100" stop="20261224140700 +0100" channel="starz-stz3">
+    <title lang="en">Black Christmas</title>
+    <desc lang="en">A masked stalker targets sorority sisters over holiday break. As body counts rise, the young women unite to fight back against the killer.</desc>
   </programme>
-  <programme start="20261223120600 +0100" stop="20261223132700 +0100" channel="starz-stz5">
-    <title lang="en">The Knife</title>
-    <desc lang="en">After a home invasion, a young family is pushed to their breaking point as a relentless detective unearths secrets they’ve fought to keep buried.</desc>
+  <programme start="20261224140700 +0100" stop="20261224153500 +0100" channel="starz-stz3">
+    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
+    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
   </programme>
-  <programme start="20261223132700 +0100" stop="20261223150700 +0100" channel="starz-stz5">
-    <title lang="en">Ex-Husbands</title>
-    <desc lang="en">Peter is facing a midlife crisis after his wife of 35 years leaves him. On a whim, he books a trip to Mexico, only to crash his son’s bachelor party.</desc>
+  <programme start="20261224153500 +0100" stop="20261224174300 +0100" channel="starz-stz3">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
   </programme>
-  <programme start="20261223150700 +0100" stop="20261223164200 +0100" channel="starz-stz5">
-    <title lang="en">Plan C</title>
-    <desc lang="en">A secret grassroots organization fights to expand access to abortion pills across the United States.</desc>
+  <programme start="20261224174300 +0100" stop="20261224191600 +0100" channel="starz-stz3">
+    <title lang="en">Black Christmas</title>
+    <desc lang="en">A masked stalker targets sorority sisters over holiday break. As body counts rise, the young women unite to fight back against the killer.</desc>
   </programme>
-  <programme start="20261223164200 +0100" stop="20261223181600 +0100" channel="starz-stz5">
-    <title lang="en">Krystal</title>
-    <desc lang="en">Taylor falls for Krystal, an ex-addict. Pretending to be in AA, he faces secrets and family drama as love teaches him to live without fear.</desc>
+  <programme start="20261224191600 +0100" stop="20261224204300 +0100" channel="starz-stz3">
+    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
+    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
   </programme>
-  <programme start="20261223181600 +0100" stop="20261223200700 +0100" channel="starz-stz5">
-    <title lang="en">The Raven</title>
-    <desc lang="en">A young detective in Baltimore teams up with Edgar Allan Poe to stop a killer who is enacting gruesome murders inspired by Poe's own stories.</desc>
+  <programme start="20261224204300 +0100" stop="20261224222800 +0100" channel="starz-stz3">
+    <title lang="en">12 Baes of Christmas</title>
+    <desc lang="en">Following a painful split from her longtime partner, a woman plunges into the online dating world, determined to find a partner for the holidays.</desc>
   </programme>
-  <programme start="20261223200700 +0100" stop="20261223212800 +0100" channel="starz-stz5">
-    <title lang="en">The Knife</title>
-    <desc lang="en">After a home invasion, a young family is pushed to their breaking point as a relentless detective unearths secrets they’ve fought to keep buried.</desc>
+  <programme start="20261224222800 +0100" stop="20261224235600 +0100" channel="starz-stz3">
+    <title lang="en">Must Love Christmas</title>
+    <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
   </programme>
-  <programme start="20261223212800 +0100" stop="20261223230400 +0100" channel="starz-stz5">
-    <title lang="en">The Final Cut</title>
-    <desc lang="en">In a future where implants record every memory, a film editor's life is put at risk after he discovers a dark secret in a deceased man's footage.</desc>
+  <programme start="20261224235600 +0100" stop="20261225020400 +0100" channel="starz-stz3">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
   </programme>
-  <programme start="20261223230400 +0100" stop="20261224003900 +0100" channel="starz-stz5">
-    <title lang="en">Plan C</title>
-    <desc lang="en">A secret grassroots organization fights to expand access to abortion pills across the United States.</desc>
+  <programme start="20261225020400 +0100" stop="20261225030700 +0100" channel="starz-stz3">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
   </programme>
-  <programme start="20261224003900 +0100" stop="20261224021200 +0100" channel="starz-stz5">
-    <title lang="en">Singing In My Sleep</title>
-    <desc lang="en">A talented teen songwriter grapples with her late father's musical legacy, confronting his absence as the 20th anniversary of his debut album looms.</desc>
+  <programme start="20261225030700 +0100" stop="20261225043400 +0100" channel="starz-stz3">
+    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
+    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
   </programme>
-  <programme start="20261224021200 +0100" stop="20261224040000 +0100" channel="starz-stz5">
-    <title lang="en">Beast</title>
-    <desc lang="en">A woman in an isolated community is torn between her controlling family and a mysterious outsider suspected of multiple murders.</desc>
-  </programme>
-  <programme start="20261224040000 +0100" stop="20261224053600 +0100" channel="starz-stz5">
-    <title lang="en">The Final Cut</title>
-    <desc lang="en">In a future where implants record every memory, a film editor's life is put at risk after he discovers a dark secret in a deceased man's footage.</desc>
+  <programme start="20261225043400 +0100" stop="20261225060700 +0100" channel="starz-stz3">
+    <title lang="en">Black Christmas</title>
+    <desc lang="en">A masked stalker targets sorority sisters over holiday break. As body counts rise, the young women unite to fight back against the killer.</desc>
   </programme>
   <programme start="20261224053600 +0100" stop="20261224072700 +0100" channel="starz-stz5">
     <title lang="en">The Raven</title>
     <desc lang="en">A young detective in Baltimore teams up with Edgar Allan Poe to stop a killer who is enacting gruesome murders inspired by Poe's own stories.</desc>
   </programme>
-  <programme start="20261223054700 +0100" stop="20261223064100 +0100" channel="starz-stz6">
-    <title lang="en">S1 E4 - Protect Yourself at All Times</title>
-    <desc lang="en">London's gangland is pushed to the brink of war. But for Duke, the consequences strike painfully close to home.</desc>
+  <programme start="20261224072700 +0100" stop="20261224085500 +0100" channel="starz-stz5">
+    <title lang="en">Ava's Possessions</title>
+    <desc lang="en">After an exorcism frees her soul, a young woman attends Spirit Possession Anonymous and meets a fellow victim who wants her demon back.</desc>
   </programme>
-  <programme start="20261223064100 +0100" stop="20261223081700 +0100" channel="starz-stz6">
-    <title lang="en">Black Christmas</title>
-    <desc lang="en">A masked stalker targets sorority sisters over holiday break. As body counts rise, the young women unite to fight back against the killer.</desc>
+  <programme start="20261224085500 +0100" stop="20261224103000 +0100" channel="starz-stz5">
+    <title lang="en">It Only Takes A Night</title>
+    <desc lang="en">After one of them experiences a brutal breakup, a wild night out meant to be a distraction turns into a life altering series of events.</desc>
   </programme>
-  <programme start="20261223081700 +0100" stop="20261223102500 +0100" channel="starz-stz6">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  <programme start="20261224103000 +0100" stop="20261224121800 +0100" channel="starz-stz5">
+    <title lang="en">Come As You Are</title>
+    <desc lang="en">Three disabled young men flee their overbearing parents on a road trip to a Montreal brothel to lose their virginity and claim independence.</desc>
   </programme>
-  <programme start="20261223102500 +0100" stop="20261223122600 +0100" channel="starz-stz6">
-    <title lang="en">Marshall</title>
-    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
+  <programme start="20261224121800 +0100" stop="20261224153500 +0100" channel="starz-stz5">
+    <title lang="en">With/In</title>
+    <desc lang="en">A collection of short films depicting many of the challenges and some of the sweetness of everyday life during the height of the COVID crisis.</desc>
   </programme>
-  <programme start="20261223122600 +0100" stop="20261223142600 +0100" channel="starz-stz6">
-    <title lang="en">Ant-Man</title>
-    <desc lang="en">From Marvel: Looking for a new start, master thief Scott Lang is approached by Dr. Pym, creator of a technology that can shrink a man to insect size.</desc>
+  <programme start="20261224153500 +0100" stop="20261224172300 +0100" channel="starz-stz5">
+    <title lang="en">Beast</title>
+    <desc lang="en">A woman in an isolated community is torn between her controlling family and a mysterious outsider suspected of multiple murders.</desc>
   </programme>
-  <programme start="20261223142600 +0100" stop="20261223161500 +0100" channel="starz-stz6">
-    <title lang="en">Pixels</title>
-    <desc lang="en">When aliens invade using classic arcade games as their battle plans, a former video game champion must lead a team of gamers to stop them.</desc>
+  <programme start="20261224172300 +0100" stop="20261224185100 +0100" channel="starz-stz5">
+    <title lang="en">Ava's Possessions</title>
+    <desc lang="en">After an exorcism frees her soul, a young woman attends Spirit Possession Anonymous and meets a fellow victim who wants her demon back.</desc>
   </programme>
-  <programme start="20261223161500 +0100" stop="20261223175600 +0100" channel="starz-stz6">
-    <title lang="en">A Christmas Destiny</title>
-    <desc lang="en">Five years after one magical Christmas Eve, two strangers who lost touch meet again at a family holiday party, each now with someone else.</desc>
+  <programme start="20261224185100 +0100" stop="20261224211100 +0100" channel="starz-stz5">
+    <title lang="en">The Talented Mr. Ripley</title>
+    <desc lang="en">Tom Ripley travels to Italy to bring home a wealthy heir, but his fascination with Dickie Greenleaf's life soon grows into a dangerous obsession.</desc>
   </programme>
-  <programme start="20261223175600 +0100" stop="20261223192600 +0100" channel="starz-stz6">
-    <title lang="en">Must Love Christmas</title>
-    <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
+  <programme start="20261224211100 +0100" stop="20261224225900 +0100" channel="starz-stz5">
+    <title lang="en">Come As You Are</title>
+    <desc lang="en">Three disabled young men flee their overbearing parents on a road trip to a Montreal brothel to lose their virginity and claim independence.</desc>
   </programme>
-  <programme start="20261223192600 +0100" stop="20261223205600 +0100" channel="starz-stz6">
-    <title lang="en">When Christmas Was Young</title>
-    <desc lang="en">A music manager desperately seeking a hit song falls for a former singer-songwriter while trying to secure the rights to her old Christmas track.</desc>
+  <programme start="20261224225900 +0100" stop="20261225004000 +0100" channel="starz-stz5">
+    <title lang="en">Both Eyes Open</title>
+    <desc lang="en">Ally, a survivor, rebuilds her life while battling hallucinations and cryptic messages, blurring the lines between trust, betrayal, and reality.</desc>
   </programme>
-  <programme start="20261223205600 +0100" stop="20261223230600 +0100" channel="starz-stz6">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  <programme start="20261225004000 +0100" stop="20261225021500 +0100" channel="starz-stz5">
+    <title lang="en">It Only Takes A Night</title>
+    <desc lang="en">After one of them experiences a brutal breakup, a wild night out meant to be a distraction turns into a life altering series of events.</desc>
   </programme>
-  <programme start="20261223230600 +0100" stop="20261224004600 +0100" channel="starz-stz6">
-    <title lang="en">Power Ballad</title>
-    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  <programme start="20261225021500 +0100" stop="20261225040000 +0100" channel="starz-stz5">
+    <title lang="en">Lulu On The Bridge</title>
+    <desc lang="en">A jazz saxophonist's life is transformed when he is accidentally shot.</desc>
   </programme>
-  <programme start="20261224004600 +0100" stop="20261224030000 +0100" channel="starz-stz6">
-    <title lang="en">Fast &amp; Furious 6</title>
-    <desc lang="en">Dominic Toretto and his crew join Hobbs to stop a team of criminal drivers and earn full pardons that could restore their lives.</desc>
-  </programme>
-  <programme start="20261224030000 +0100" stop="20261224035400 +0100" channel="starz-stz6">
-    <title lang="en">S1 E5 - I Want This</title>
-    <desc lang="en">A deadly rescue mission creates new possibilities for Duke, until an almighty twist causes his overwhelming need for revenge to eclipse him once more.</desc>
-  </programme>
-  <programme start="20261224035400 +0100" stop="20261224045100 +0100" channel="starz-stz6">
-    <title lang="en">S1 E6 - There Is a War Coming</title>
-    <desc lang="en">Duke prepares for his long-awaited shot at revenge, while others take matters into their own hands.</desc>
-  </programme>
-  <programme start="20261224045100 +0100" stop="20261224054500 +0100" channel="starz-stz6">
-    <title lang="en">S1 E7 - Without Me, There Is No You</title>
-    <desc lang="en">With time running out, Duke closes in on his target. But an unexpected countermove leaves him staring down the barrel of defeat.</desc>
+  <programme start="20261225040000 +0100" stop="20261225062000 +0100" channel="starz-stz5">
+    <title lang="en">The Talented Mr. Ripley</title>
+    <desc lang="en">Tom Ripley travels to Italy to bring home a wealthy heir, but his fascination with Dickie Greenleaf's life soon grows into a dangerous obsession.</desc>
   </programme>
   <programme start="20261224054500 +0100" stop="20261224063900 +0100" channel="starz-stz6">
     <title lang="en">S1 E8 - You Won't See Me Coming</title>
     <desc lang="en">An explosive showdown leads Duke to a surprising truth, rocking him to the core, as an audacious move captures the world's attention.</desc>
+  </programme>
+  <programme start="20261224063900 +0100" stop="20261224082400 +0100" channel="starz-stz6">
+    <title lang="en">A Bad Moms Christmas</title>
+    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
+  </programme>
+  <programme start="20261224082400 +0100" stop="20261224100500 +0100" channel="starz-stz6">
+    <title lang="en">Wanderlust</title>
+    <desc lang="en">After losing his Manhattan job, George and his wife, Linda, hit the road and land at Elysium, a free-spirited community of hippies and nudists.</desc>
+  </programme>
+  <programme start="20261224100500 +0100" stop="20261224114100 +0100" channel="starz-stz6">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
+  </programme>
+  <programme start="20261224114100 +0100" stop="20261224131000 +0100" channel="starz-stz6">
+    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
+    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
+  </programme>
+  <programme start="20261224131000 +0100" stop="20261224151600 +0100" channel="starz-stz6">
+    <title lang="en">The Preacher's Wife</title>
+    <desc lang="en">When God overhears a church preacher despairing the potential loss of a youth center, he dispatches an angel to help him out.</desc>
+  </programme>
+  <programme start="20261224151600 +0100" stop="20261224165000 +0100" channel="starz-stz6">
+    <title lang="en">Black Nativity</title>
+    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
+  </programme>
+  <programme start="20261224165000 +0100" stop="20261224183500 +0100" channel="starz-stz6">
+    <title lang="en">A Bad Moms Christmas</title>
+    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
+  </programme>
+  <programme start="20261224183500 +0100" stop="20261224202000 +0100" channel="starz-stz6">
+    <title lang="en">Unexpected Christmas</title>
+    <desc lang="en">A family's perfect Christmas reunion is upended when old rivalries, secrets, and romantic mix-ups come to a head.</desc>
+  </programme>
+  <programme start="20261224202000 +0100" stop="20261224215500 +0100" channel="starz-stz6">
+    <title lang="en">A Richer Christmas</title>
+    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
+  </programme>
+  <programme start="20261224215500 +0100" stop="20261224234100 +0100" channel="starz-stz6">
+    <title lang="en">A Bad Moms Christmas</title>
+    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
+  </programme>
+  <programme start="20261224234100 +0100" stop="20261225012600 +0100" channel="starz-stz6">
+    <title lang="en">The Night Before</title>
+    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
+  </programme>
+  <programme start="20261225012600 +0100" stop="20261225030000 +0100" channel="starz-stz6">
+    <title lang="en">Black Nativity</title>
+    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
+  </programme>
+  <programme start="20261225030000 +0100" stop="20261225050500 +0100" channel="starz-stz6">
+    <title lang="en">The Preacher's Wife</title>
+    <desc lang="en">When God overhears a church preacher despairing the potential loss of a youth center, he dispatches an angel to help him out.</desc>
+  </programme>
+  <programme start="20261225050500 +0100" stop="20261225063900 +0100" channel="starz-stz6">
+    <title lang="en">Serendipity</title>
+    <desc lang="en">A chance meeting leads Jonathan and Sara to trust fate. Years later, they remain unable to forget each other despite new lives and commitments.</desc>
   </programme>
   <programme start="20261223051500 +0100" stop="20261223063000 +0100" channel="starz-stz7">
     <title lang="en">The Moon and Back</title>
@@ -349,128 +317,128 @@
     <title lang="en">Small Time</title>
     <desc lang="en">A used car salesman teaches his dropout son the tricks of the trade, creating a monster but a mighty good salesman.</desc>
   </programme>
-  <programme start="20261223054300 +0100" stop="20261223075100 +0100" channel="starz-stz8">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261223075100 +0100" stop="20261223091800 +0100" channel="starz-stz8">
-    <title lang="en">Bending All The Rules</title>
-    <desc lang="en">A free-spirited photographer confronts her fear of commitment when two wildly different men wage a fierce and funny battle for her affections.</desc>
-  </programme>
-  <programme start="20261223091800 +0100" stop="20261223104700 +0100" channel="starz-stz8">
-    <title lang="en">Transit</title>
-    <desc lang="en">A family discovers $4 million in their SUV, planted by robbers. To survive, a father must outdrive the killers in a deadly high-speed chase.</desc>
-  </programme>
-  <programme start="20261223104700 +0100" stop="20261223122000 +0100" channel="starz-stz8">
-    <title lang="en">Frat Pack</title>
-    <desc lang="en">Elliot joins his future brothers-in-law and their sensible neighbor Skylar on a chaotic road trip packed with outrageous detours and misadventures.</desc>
-  </programme>
-  <programme start="20261223122000 +0100" stop="20261223134600 +0100" channel="starz-stz8">
-    <title lang="en">Camel Spiders</title>
-    <desc lang="en">Large, carnivorous camel spiders initially target soldiers in Iraq's desert before spreading their terror to the southwestern United States.</desc>
-  </programme>
-  <programme start="20261223134600 +0100" stop="20261223160600 +0100" channel="starz-stz8">
-    <title lang="en">The Talented Mr. Ripley</title>
-    <desc lang="en">Tom Ripley travels to Italy to bring home a wealthy heir, but his fascination with Dickie Greenleaf's life soon grows into a dangerous obsession.</desc>
-  </programme>
-  <programme start="20261223160600 +0100" stop="20261223174900 +0100" channel="starz-stz8">
-    <title lang="en">Sin City: A Dame To Kill For</title>
-    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
-  </programme>
-  <programme start="20261223174900 +0100" stop="20261223194600 +0100" channel="starz-stz8">
-    <title lang="en">Get Rich Or Die Tryin'</title>
-    <desc lang="en">An inner-city drug dealer decides to leave behind his criminal lifestyle to follow his dream of becoming a rap artist.</desc>
-  </programme>
-  <programme start="20261223194600 +0100" stop="20261223212400 +0100" channel="starz-stz8">
-    <title lang="en">Love, Brooklyn</title>
-    <desc lang="en">Three Brooklynites navigate love, friendship, and careers against the rapidly changing landscape of their beloved city.</desc>
-  </programme>
-  <programme start="20261223212400 +0100" stop="20261223234400 +0100" channel="starz-stz8">
-    <title lang="en">The Talented Mr. Ripley</title>
-    <desc lang="en">Tom Ripley travels to Italy to bring home a wealthy heir, but his fascination with Dickie Greenleaf's life soon grows into a dangerous obsession.</desc>
-  </programme>
-  <programme start="20261223234400 +0100" stop="20261224004700 +0100" channel="starz-stz8">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261224004700 +0100" stop="20261224022300 +0100" channel="starz-stz8">
-    <title lang="en">Alarum</title>
-    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
-  </programme>
-  <programme start="20261224022300 +0100" stop="20261224040100 +0100" channel="starz-stz8">
-    <title lang="en">Love, Brooklyn</title>
-    <desc lang="en">Three Brooklynites navigate love, friendship, and careers against the rapidly changing landscape of their beloved city.</desc>
-  </programme>
-  <programme start="20261224040100 +0100" stop="20261224050400 +0100" channel="starz-stz8">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
   <programme start="20261224050400 +0100" stop="20261224070100 +0100" channel="starz-stz8">
     <title lang="en">Get Rich Or Die Tryin'</title>
     <desc lang="en">An inner-city drug dealer decides to leave behind his criminal lifestyle to follow his dream of becoming a rap artist.</desc>
   </programme>
-  <programme start="20261223054700 +0100" stop="20261223064100 +0100" channel="starz-stz9">
-    <title lang="en">S1 E4 - Protect Yourself at All Times</title>
-    <desc lang="en">London's gangland is pushed to the brink of war. But for Duke, the consequences strike painfully close to home.</desc>
+  <programme start="20261224070100 +0100" stop="20261224082800 +0100" channel="starz-stz8">
+    <title lang="en">Lesbian Vampire Killers</title>
+    <desc lang="en">Two young lads head out to the country and find themselves stuck in a village where all the women have been enslaved by a legendary vampire curse.</desc>
   </programme>
-  <programme start="20261223064100 +0100" stop="20261223081700 +0100" channel="starz-stz9">
-    <title lang="en">Black Christmas</title>
-    <desc lang="en">A masked stalker targets sorority sisters over holiday break. As body counts rise, the young women unite to fight back against the killer.</desc>
+  <programme start="20261224082800 +0100" stop="20261224100100 +0100" channel="starz-stz8">
+    <title lang="en">Nemesis Game</title>
+    <desc lang="en">A college student's fascination with riddles turns frightening when the answers begin leading to deaths, drawing her into a dangerous mystery.</desc>
   </programme>
-  <programme start="20261223081700 +0100" stop="20261223102500 +0100" channel="starz-stz9">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  <programme start="20261224100100 +0100" stop="20261224112730 +0100" channel="starz-stz8">
+    <title lang="en">The Row</title>
+    <desc lang="en">A college freshman discovers a dark secret about the sorority house she's pledging for after a series of murders terrorize the campus.</desc>
   </programme>
-  <programme start="20261223102500 +0100" stop="20261223122600 +0100" channel="starz-stz9">
-    <title lang="en">Marshall</title>
-    <desc lang="en">Thurgood Marshall, a pioneering lawyer destined to become the first African-American Supreme Court Justice, faces a case that defines his career.</desc>
+  <programme start="20261224112730 +0100" stop="20261224124830 +0100" channel="starz-stz8">
+    <title lang="en">Seal Patrol</title>
+    <desc lang="en">An elite team sent to rescue a physicist from a secret lab battles an extra-dimensional creature and must invent new warfare to survive.</desc>
   </programme>
-  <programme start="20261223122600 +0100" stop="20261223142600 +0100" channel="starz-stz9">
-    <title lang="en">Ant-Man</title>
-    <desc lang="en">From Marvel: Looking for a new start, master thief Scott Lang is approached by Dr. Pym, creator of a technology that can shrink a man to insect size.</desc>
+  <programme start="20261224124830 +0100" stop="20261224142830 +0100" channel="starz-stz8">
+    <title lang="en">Hierarchy</title>
+    <desc lang="en">Brothers prepare for the biggest and most dangerous heist of their lives and find themselves caught in a high-stakes game of survival.</desc>
   </programme>
-  <programme start="20261223142600 +0100" stop="20261223161500 +0100" channel="starz-stz9">
-    <title lang="en">Pixels</title>
-    <desc lang="en">When aliens invade using classic arcade games as their battle plans, a former video game champion must lead a team of gamers to stop them.</desc>
+  <programme start="20261224142830 +0100" stop="20261224161000 +0100" channel="starz-stz8">
+    <title lang="en">Eye for an Eye</title>
+    <desc lang="en">Anna finds herself ensnared by Mr. Sandman, who haunts bullies’ dreams before feasting on their eyeballs when they finally wake.</desc>
   </programme>
-  <programme start="20261223161500 +0100" stop="20261223175600 +0100" channel="starz-stz9">
-    <title lang="en">A Christmas Destiny</title>
-    <desc lang="en">Five years after one magical Christmas Eve, two strangers who lost touch meet again at a family holiday party, each now with someone else.</desc>
+  <programme start="20261224161000 +0100" stop="20261224171300 +0100" channel="starz-stz8">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
   </programme>
-  <programme start="20261223175600 +0100" stop="20261223192600 +0100" channel="starz-stz9">
-    <title lang="en">Must Love Christmas</title>
-    <desc lang="en">Snowbound in a charming town, a Christmas romance novelist gets caught in a love triangle with her childhood crush and a desperate reporter.</desc>
+  <programme start="20261224171300 +0100" stop="20261224190900 +0100" channel="starz-stz8">
+    <title lang="en">Triple 9</title>
+    <desc lang="en">Two Atlanta cops suspect their own squad is tied to a bank robbery and race to uncover deep corruption before they become the next targets.</desc>
   </programme>
-  <programme start="20261223192600 +0100" stop="20261223205600 +0100" channel="starz-stz9">
-    <title lang="en">When Christmas Was Young</title>
-    <desc lang="en">A music manager desperately seeking a hit song falls for a former singer-songwriter while trying to secure the rights to her old Christmas track.</desc>
+  <programme start="20261224190900 +0100" stop="20261224201200 +0100" channel="starz-stz8">
+    <title lang="en">S3 E4 - The Big Blind</title>
+    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
   </programme>
-  <programme start="20261223205600 +0100" stop="20261223230600 +0100" channel="starz-stz9">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  <programme start="20261224201200 +0100" stop="20261224215400 +0100" channel="starz-stz8">
+    <title lang="en">The Night Before</title>
+    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
   </programme>
-  <programme start="20261223230600 +0100" stop="20261224004600 +0100" channel="starz-stz9">
-    <title lang="en">Power Ballad</title>
-    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  <programme start="20261224215400 +0100" stop="20261224232900 +0100" channel="starz-stz8">
+    <title lang="en">Small Time</title>
+    <desc lang="en">A used car salesman teaches his dropout son the tricks of the trade, creating a monster but a mighty good salesman.</desc>
   </programme>
-  <programme start="20261224004600 +0100" stop="20261224030000 +0100" channel="starz-stz9">
-    <title lang="en">Fast &amp; Furious 6</title>
-    <desc lang="en">Dominic Toretto and his crew join Hobbs to stop a team of criminal drivers and earn full pardons that could restore their lives.</desc>
+  <programme start="20261224232900 +0100" stop="20261225012500 +0100" channel="starz-stz8">
+    <title lang="en">Triple 9</title>
+    <desc lang="en">Two Atlanta cops suspect their own squad is tied to a bank robbery and race to uncover deep corruption before they become the next targets.</desc>
   </programme>
-  <programme start="20261224030000 +0100" stop="20261224035400 +0100" channel="starz-stz9">
-    <title lang="en">S1 E5 - I Want This</title>
-    <desc lang="en">A deadly rescue mission creates new possibilities for Duke, until an almighty twist causes his overwhelming need for revenge to eclipse him once more.</desc>
+  <programme start="20261225012500 +0100" stop="20261225030000 +0100" channel="starz-stz8">
+    <title lang="en">Hotel Artemis</title>
+    <desc lang="en">A wounded robber checks into a secret criminal hospital, where a deadly assassin's mission turns the facility into a fight for survival.</desc>
   </programme>
-  <programme start="20261224035400 +0100" stop="20261224045100 +0100" channel="starz-stz9">
-    <title lang="en">S1 E6 - There Is a War Coming</title>
-    <desc lang="en">Duke prepares for his long-awaited shot at revenge, while others take matters into their own hands.</desc>
+  <programme start="20261225030000 +0100" stop="20261225043600 +0100" channel="starz-stz8">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
   </programme>
-  <programme start="20261224045100 +0100" stop="20261224054500 +0100" channel="starz-stz9">
-    <title lang="en">S1 E7 - Without Me, There Is No You</title>
-    <desc lang="en">With time running out, Duke closes in on his target. But an unexpected countermove leaves him staring down the barrel of defeat.</desc>
+  <programme start="20261225043600 +0100" stop="20261225061800 +0100" channel="starz-stz8">
+    <title lang="en">The Night Before</title>
+    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
   </programme>
   <programme start="20261224054500 +0100" stop="20261224063900 +0100" channel="starz-stz9">
     <title lang="en">S1 E8 - You Won't See Me Coming</title>
     <desc lang="en">An explosive showdown leads Duke to a surprising truth, rocking him to the core, as an audacious move captures the world's attention.</desc>
+  </programme>
+  <programme start="20261224063900 +0100" stop="20261224082400 +0100" channel="starz-stz9">
+    <title lang="en">A Bad Moms Christmas</title>
+    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
+  </programme>
+  <programme start="20261224082400 +0100" stop="20261224100500 +0100" channel="starz-stz9">
+    <title lang="en">Wanderlust</title>
+    <desc lang="en">After losing his Manhattan job, George and his wife, Linda, hit the road and land at Elysium, a free-spirited community of hippies and nudists.</desc>
+  </programme>
+  <programme start="20261224100500 +0100" stop="20261224114100 +0100" channel="starz-stz9">
+    <title lang="en">Alarum</title>
+    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
+  </programme>
+  <programme start="20261224114100 +0100" stop="20261224131000 +0100" channel="starz-stz9">
+    <title lang="en">Mariah Carey: Merry Christmas to All!</title>
+    <desc lang="en">Pop icon Mariah Carey ushers in the holidays with a festive extravaganza featuring classic hits, seasonal staples and a lineup of very special guests.</desc>
+  </programme>
+  <programme start="20261224131000 +0100" stop="20261224151600 +0100" channel="starz-stz9">
+    <title lang="en">The Preacher's Wife</title>
+    <desc lang="en">When God overhears a church preacher despairing the potential loss of a youth center, he dispatches an angel to help him out.</desc>
+  </programme>
+  <programme start="20261224151600 +0100" stop="20261224165000 +0100" channel="starz-stz9">
+    <title lang="en">Black Nativity</title>
+    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
+  </programme>
+  <programme start="20261224165000 +0100" stop="20261224183500 +0100" channel="starz-stz9">
+    <title lang="en">A Bad Moms Christmas</title>
+    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
+  </programme>
+  <programme start="20261224183500 +0100" stop="20261224202000 +0100" channel="starz-stz9">
+    <title lang="en">Unexpected Christmas</title>
+    <desc lang="en">A family's perfect Christmas reunion is upended when old rivalries, secrets, and romantic mix-ups come to a head.</desc>
+  </programme>
+  <programme start="20261224202000 +0100" stop="20261224215500 +0100" channel="starz-stz9">
+    <title lang="en">A Richer Christmas</title>
+    <desc lang="en">When a wealthy family loses everything before the holidays, their world falls apart — but in the chaos, they discover the true meaning of Christmas.</desc>
+  </programme>
+  <programme start="20261224215500 +0100" stop="20261224234100 +0100" channel="starz-stz9">
+    <title lang="en">A Bad Moms Christmas</title>
+    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
+  </programme>
+  <programme start="20261224234100 +0100" stop="20261225012600 +0100" channel="starz-stz9">
+    <title lang="en">The Night Before</title>
+    <desc lang="en">Three lifelong friends set out for one last unforgettable Christmas Eve in search of the Holy Grail of Christmas parties in New York.</desc>
+  </programme>
+  <programme start="20261225012600 +0100" stop="20261225030000 +0100" channel="starz-stz9">
+    <title lang="en">Black Nativity</title>
+    <desc lang="en">Sent to live with his estranged grandparents in New York City, Langston embarks on a journey of self-discovery that brings his family closer together.</desc>
+  </programme>
+  <programme start="20261225030000 +0100" stop="20261225050500 +0100" channel="starz-stz9">
+    <title lang="en">The Preacher's Wife</title>
+    <desc lang="en">When God overhears a church preacher despairing the potential loss of a youth center, he dispatches an angel to help him out.</desc>
+  </programme>
+  <programme start="20261225050500 +0100" stop="20261225063900 +0100" channel="starz-stz9">
+    <title lang="en">Serendipity</title>
+    <desc lang="en">A chance meeting leads Jonathan and Sara to trust fate. Years later, they remain unable to forget each other despite new lives and commitments.</desc>
   </programme>
 </tv>
