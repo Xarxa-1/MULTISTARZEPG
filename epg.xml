@@ -89,57 +89,61 @@
     <title lang="en">2 Guns</title>
     <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
   </programme>
-  <programme start="20261226051900 +0100" stop="20261226072400 +0100" channel="starz-stz3">
-    <title lang="en">The Preacher's Wife</title>
-    <desc lang="en">When God overhears a church preacher despairing the potential loss of a youth center, he dispatches an angel to help him out.</desc>
-  </programme>
-  <programme start="20261226072400 +0100" stop="20261226094300 +0100" channel="starz-stz3">
-    <title lang="en">Flight</title>
-    <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
-  </programme>
-  <programme start="20261226094300 +0100" stop="20261226110700 +0100" channel="starz-stz3">
-    <title lang="en">Lethal Ninja</title>
-    <desc lang="en">A retired CIA agent enlists the help of an American ninja in order to save his wife who has been taken by a sadistic chemist.</desc>
-  </programme>
-  <programme start="20261226110700 +0100" stop="20261226130600 +0100" channel="starz-stz3">
-    <title lang="en">The Bone Collector</title>
-    <desc lang="en">A serial killer leaves cryptic puzzle pieces, forcing quadriplegic ex-detective Lincoln Rhyme and rookie Amelia Donaghy to team up and solve the case.</desc>
-  </programme>
-  <programme start="20261226130600 +0100" stop="20261226152500 +0100" channel="starz-stz3">
-    <title lang="en">Flight</title>
-    <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
-  </programme>
-  <programme start="20261226152500 +0100" stop="20261226170100 +0100" channel="starz-stz3">
-    <title lang="en">Alarum</title>
-    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
-  </programme>
-  <programme start="20261226170100 +0100" stop="20261226185800 +0100" channel="starz-stz3">
-    <title lang="en">Get Rich Or Die Tryin'</title>
-    <desc lang="en">An inner-city drug dealer decides to leave behind his criminal lifestyle to follow his dream of becoming a rap artist.</desc>
-  </programme>
-  <programme start="20261226185800 +0100" stop="20261226205700 +0100" channel="starz-stz3">
-    <title lang="en">The Bone Collector</title>
-    <desc lang="en">A serial killer leaves cryptic puzzle pieces, forcing quadriplegic ex-detective Lincoln Rhyme and rookie Amelia Donaghy to team up and solve the case.</desc>
-  </programme>
-  <programme start="20261226205700 +0100" stop="20261226224500 +0100" channel="starz-stz3">
-    <title lang="en">The Fast and the Furious</title>
-    <desc lang="en">A young L.A. cop goes undercover to infiltrate a gang of street racers who operate a hijacking ring - but what will happen when his cover gets blown?</desc>
-  </programme>
-  <programme start="20261226224500 +0100" stop="20261227010400 +0100" channel="starz-stz3">
-    <title lang="en">Flight</title>
-    <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
-  </programme>
-  <programme start="20261227010400 +0100" stop="20261227030100 +0100" channel="starz-stz3">
-    <title lang="en">Get Rich Or Die Tryin'</title>
-    <desc lang="en">An inner-city drug dealer decides to leave behind his criminal lifestyle to follow his dream of becoming a rap artist.</desc>
-  </programme>
-  <programme start="20261227030100 +0100" stop="20261227043700 +0100" channel="starz-stz3">
-    <title lang="en">Alarum</title>
-    <desc lang="en">A retired assassin couple’s quiet life is upended after a plane crash puts them in possession of a secret file sought by government operatives.</desc>
-  </programme>
   <programme start="20261227043700 +0100" stop="20261227062500 +0100" channel="starz-stz3">
     <title lang="en">The Fast and the Furious</title>
     <desc lang="en">A young L.A. cop goes undercover to infiltrate a gang of street racers who operate a hijacking ring - but what will happen when his cover gets blown?</desc>
+  </programme>
+  <programme start="20261227062500 +0100" stop="20261227081300 +0100" channel="starz-stz3">
+    <title lang="en">2 Fast 2 Furious</title>
+    <desc lang="en">Fugitive ex‑cop Brian O'Conner returns to street racing when he's recruited for a risky mission to take down a powerful drug lord.</desc>
+  </programme>
+  <programme start="20261227081300 +0100" stop="20261227095800 +0100" channel="starz-stz3">
+    <title lang="en">The Fast and the Furious: Tokyo Drift</title>
+    <desc lang="en">In Tokyo, street racer Sean Boswell embraces drifting and finds himself caught between racing glory and the criminal underworld.</desc>
+  </programme>
+  <programme start="20261227095800 +0100" stop="20261227114600 +0100" channel="starz-stz3">
+    <title lang="en">Fast &amp; Furious</title>
+    <desc lang="en">Seeking revenge, Dominic Toretto returns home and clashes once again with Brian O’Conner. A shared enemy forces the rivals into an uneasy alliance.</desc>
+  </programme>
+  <programme start="20261227114600 +0100" stop="20261227133400 +0100" channel="starz-stz3">
+    <title lang="en">The Fast and the Furious</title>
+    <desc lang="en">A young L.A. cop goes undercover to infiltrate a gang of street racers who operate a hijacking ring - but what will happen when his cover gets blown?</desc>
+  </programme>
+  <programme start="20261227133400 +0100" stop="20261227152300 +0100" channel="starz-stz3">
+    <title lang="en">2 Fast 2 Furious</title>
+    <desc lang="en">Fugitive ex‑cop Brian O'Conner returns to street racing when he's recruited for a risky mission to take down a powerful drug lord.</desc>
+  </programme>
+  <programme start="20261227152300 +0100" stop="20261227170800 +0100" channel="starz-stz3">
+    <title lang="en">The Fast and the Furious: Tokyo Drift</title>
+    <desc lang="en">In Tokyo, street racer Sean Boswell embraces drifting and finds himself caught between racing glory and the criminal underworld.</desc>
+  </programme>
+  <programme start="20261227170800 +0100" stop="20261227185600 +0100" channel="starz-stz3">
+    <title lang="en">Fast &amp; Furious</title>
+    <desc lang="en">Seeking revenge, Dominic Toretto returns home and clashes once again with Brian O’Conner. A shared enemy forces the rivals into an uneasy alliance.</desc>
+  </programme>
+  <programme start="20261227185600 +0100" stop="20261227210700 +0100" channel="starz-stz3">
+    <title lang="en">Fast Five</title>
+    <desc lang="en">Hunted in Rio by a federal agent and a drug kingpin, Dominic Toretto and Brian O’Conner plan a massive heist to win their freedom.</desc>
+  </programme>
+  <programme start="20261227210700 +0100" stop="20261227231800 +0100" channel="starz-stz3">
+    <title lang="en">Fast &amp; Furious 6</title>
+    <desc lang="en">Dominic Toretto and his crew join Hobbs to stop a team of criminal drivers and earn full pardons that could restore their lives.</desc>
+  </programme>
+  <programme start="20261227231800 +0100" stop="20261228013600 +0100" channel="starz-stz3">
+    <title lang="en">Furious 7</title>
+    <desc lang="en">Dom and his crew reunite to stop a relentless assassin and secure a powerful device, embarking on a global mission to protect their family.</desc>
+  </programme>
+  <programme start="20261228013600 +0100" stop="20261228034400 +0100" channel="starz-stz3">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261228034400 +0100" stop="20261228044500 +0100" channel="starz-stz3">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261228044500 +0100" stop="20261228063300 +0100" channel="starz-stz3">
+    <title lang="en">Fast &amp; Furious</title>
+    <desc lang="en">Seeking revenge, Dominic Toretto returns home and clashes once again with Brian O’Conner. A shared enemy forces the rivals into an uneasy alliance.</desc>
   </programme>
   <programme start="20261227054000 +0100" stop="20261227072200 +0100" channel="starz-stz5">
     <title lang="en">2 Days In Paris</title>
