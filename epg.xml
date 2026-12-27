@@ -21,73 +21,73 @@
   <channel id="starz-stz9">
     <display-name>STARZ Encore (STZ9)</display-name>
   </channel>
-  <programme start="20261226051000 +0100" stop="20261226064900 +0100" channel="starz-stz1">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
-  </programme>
-  <programme start="20261226064900 +0100" stop="20261226075200 +0100" channel="starz-stz1">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20261226075200 +0100" stop="20261226095000 +0100" channel="starz-stz1">
-    <title lang="en">Atomic Blonde</title>
-    <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
-  </programme>
-  <programme start="20261226095000 +0100" stop="20261226105300 +0100" channel="starz-stz1">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20261226105300 +0100" stop="20261226123000 +0100" channel="starz-stz1">
-    <title lang="en">Hotel Artemis</title>
-    <desc lang="en">A wounded robber checks into a secret criminal hospital, where a deadly assassin's mission turns the facility into a fight for survival.</desc>
-  </programme>
-  <programme start="20261226123000 +0100" stop="20261226140000 +0100" channel="starz-stz1">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
-  </programme>
-  <programme start="20261226140000 +0100" stop="20261226155500 +0100" channel="starz-stz1">
-    <title lang="en">Pitch Perfect</title>
-    <desc lang="en">Freshman Beca shakes up an all-girl a cappella group with fresh mash-ups as they fight to climb to the top of college music competitions.</desc>
-  </programme>
-  <programme start="20261226155500 +0100" stop="20261226175300 +0100" channel="starz-stz1">
-    <title lang="en">Pitch Perfect 2</title>
-    <desc lang="en">After a scandal threatens their senior year, the Barden Bellas fight to redeem themselves against a powerhouse German team at the World Championship.</desc>
-  </programme>
-  <programme start="20261226175300 +0100" stop="20261226194000 +0100" channel="starz-stz1">
-    <title lang="en">Ted</title>
-    <desc lang="en">A man whose childhood wish brought his foul-mouthed teddy bear to life must choose between his magical best friend and his long-term girlfriend.</desc>
-  </programme>
-  <programme start="20261226194000 +0100" stop="20261226213600 +0100" channel="starz-stz1">
-    <title lang="en">Ted 2</title>
-    <desc lang="en">Declared legal property by the state, a foulmouthed teddy bear and his best friend team up with a pot-loving lawyer to fight for his personhood.</desc>
-  </programme>
-  <programme start="20261226213600 +0100" stop="20261226233100 +0100" channel="starz-stz1">
-    <title lang="en">Welcome Home Roscoe Jenkins</title>
-    <desc lang="en">Returning to his Southern hometown, a celebrated TV host faces outrageous predicaments as his big-city attitude collides with small-town values.</desc>
-  </programme>
-  <programme start="20261226233100 +0100" stop="20261227004300 +0100" channel="starz-stz1">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
-  </programme>
-  <programme start="20261227004300 +0100" stop="20261227015600 +0100" channel="starz-stz1">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
-  </programme>
-  <programme start="20261227015600 +0100" stop="20261227030000 +0100" channel="starz-stz1">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261227030000 +0100" stop="20261227040500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261227040500 +0100" stop="20261227050600 +0100" channel="starz-stz1">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
   <programme start="20261227050600 +0100" stop="20261227070400 +0100" channel="starz-stz1">
     <title lang="en">Atomic Blonde</title>
     <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
+  </programme>
+  <programme start="20261227070400 +0100" stop="20261227080600 +0100" channel="starz-stz1">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261227080600 +0100" stop="20261227103300 +0100" channel="starz-stz1">
+    <title lang="en">Minority Report</title>
+    <desc lang="en">In 2054, Officer John Anderton is accused of a future murder. On the run from his own unit, he kidnaps a precog and races to uncover the truth.</desc>
+  </programme>
+  <programme start="20261227103300 +0100" stop="20261227121200 +0100" channel="starz-stz1">
+    <title lang="en">A Christmas Destiny</title>
+    <desc lang="en">Five years after one magical Christmas Eve, two strangers who lost touch meet again at a family holiday party, each now with someone else.</desc>
+  </programme>
+  <programme start="20261227121200 +0100" stop="20261227140500 +0100" channel="starz-stz1">
+    <title lang="en">Pitch Perfect</title>
+    <desc lang="en">Freshman Beca shakes up an all-girl a cappella group with fresh mash-ups as they fight to climb to the top of college music competitions.</desc>
+  </programme>
+  <programme start="20261227140500 +0100" stop="20261227154600 +0100" channel="starz-stz1">
+    <title lang="en">Power Ballad</title>
+    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  </programme>
+  <programme start="20261227154600 +0100" stop="20261227172500 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261227172500 +0100" stop="20261227182600 +0100" channel="starz-stz1">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261227182600 +0100" stop="20261227200500 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261227200500 +0100" stop="20261227210700 +0100" channel="starz-stz1">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261227210700 +0100" stop="20261227230000 +0100" channel="starz-stz1">
+    <title lang="en">2 Guns</title>
+    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
+  </programme>
+  <programme start="20261227230000 +0100" stop="20261228000100 +0100" channel="starz-stz1">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261228000100 +0100" stop="20261228020500 +0100" channel="starz-stz1">
+    <title lang="en">Training Day</title>
+    <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
+  </programme>
+  <programme start="20261228020500 +0100" stop="20261228030600 +0100" channel="starz-stz1">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261228030600 +0100" stop="20261228040700 +0100" channel="starz-stz1">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261228040700 +0100" stop="20261228051000 +0100" channel="starz-stz1">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261228051000 +0100" stop="20261228070300 +0100" channel="starz-stz1">
+    <title lang="en">2 Guns</title>
+    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
   </programme>
   <programme start="20261226051900 +0100" stop="20261226072400 +0100" channel="starz-stz3">
     <title lang="en">The Preacher's Wife</title>
@@ -141,321 +141,328 @@
     <title lang="en">The Fast and the Furious</title>
     <desc lang="en">A young L.A. cop goes undercover to infiltrate a gang of street racers who operate a hijacking ring - but what will happen when his cover gets blown?</desc>
   </programme>
-  <programme start="20261226044600 +0100" stop="20261226070200 +0100" channel="starz-stz5">
-    <title lang="en">I'm Not There</title>
-    <desc lang="en">The life of Bob Dylan is examined through multiple variations of his own personality and career, as played by a series of different actors.</desc>
-  </programme>
-  <programme start="20261226070200 +0100" stop="20261226084400 +0100" channel="starz-stz5">
-    <title lang="en">Night Raiders</title>
-    <desc lang="en">A mother joins an underground band of vigilantes to try to rescue her daughter from a state-run institution.</desc>
-  </programme>
-  <programme start="20261226084400 +0100" stop="20261226100400 +0100" channel="starz-stz5">
-    <title lang="en">Bart Got A Room</title>
-    <desc lang="en">Danny spends $600 on prom but lacks a date. Bad advice and teasing friends cause panic - especially when Bart, the school's biggest nerd, gets a date.</desc>
-  </programme>
-  <programme start="20261226100400 +0100" stop="20261226113600 +0100" channel="starz-stz5">
-    <title lang="en">All Creatures Here Below</title>
-    <desc lang="en">A desperate couple seek refuge in Kansas City, Mo., after committing a crime in Los Angeles.</desc>
-  </programme>
-  <programme start="20261226113600 +0100" stop="20261226131000 +0100" channel="starz-stz5">
-    <title lang="en">You, Me, &amp; Her</title>
-    <desc lang="en">Mags and Ash meet a flirty nomad on a tense trip. A wild idea, a threesome, might be the spark they need to reignite their rocky marriage.</desc>
-  </programme>
-  <programme start="20261226131000 +0100" stop="20261226152500 +0100" channel="starz-stz5">
-    <title lang="en">Hostiles</title>
-    <desc lang="en">In 1892, a legendary Army captain reluctantly agrees to escort a Cheyenne chief and his family through dangerous territory.</desc>
-  </programme>
-  <programme start="20261226152500 +0100" stop="20261226171200 +0100" channel="starz-stz5">
-    <title lang="en">Mad To Be Normal</title>
-    <desc lang="en">Psychiatrist R.D. Laing's radical 1960s LSD experiments with mentally ill patients sparked fierce medical outrage and reshaped global mental health.</desc>
-  </programme>
-  <programme start="20261226171200 +0100" stop="20261226183500 +0100" channel="starz-stz5">
-    <title lang="en">Phobic</title>
-    <desc lang="en">A fragile homicide detective sees similarities between herself and the victims of a killer who is murdering phobics by exposing them to their fears.</desc>
-  </programme>
-  <programme start="20261226183500 +0100" stop="20261226202600 +0100" channel="starz-stz5">
-    <title lang="en">Away From Her</title>
-    <desc lang="en">A man grappling with his wife's Alzheimer's faces a turning point when she forms a bond with another patient at her nursing home.</desc>
-  </programme>
-  <programme start="20261226202600 +0100" stop="20261226224100 +0100" channel="starz-stz5">
-    <title lang="en">Hostiles</title>
-    <desc lang="en">In 1892, a legendary Army captain reluctantly agrees to escort a Cheyenne chief and his family through dangerous territory.</desc>
-  </programme>
-  <programme start="20261226224100 +0100" stop="20261227002300 +0100" channel="starz-stz5">
-    <title lang="en">2 Days In Paris</title>
-    <desc lang="en">A New York couple attempt to re-infuse their relationship with romance on a European vacation.</desc>
-  </programme>
-  <programme start="20261227002300 +0100" stop="20261227020900 +0100" channel="starz-stz5">
-    <title lang="en">Mad To Be Normal</title>
-    <desc lang="en">Psychiatrist R.D. Laing's radical 1960s LSD experiments with mentally ill patients sparked fierce medical outrage and reshaped global mental health.</desc>
-  </programme>
-  <programme start="20261227020900 +0100" stop="20261227040000 +0100" channel="starz-stz5">
-    <title lang="en">Away From Her</title>
-    <desc lang="en">A man grappling with his wife's Alzheimer's faces a turning point when she forms a bond with another patient at her nursing home.</desc>
-  </programme>
-  <programme start="20261227040000 +0100" stop="20261227054000 +0100" channel="starz-stz5">
-    <title lang="en">'71</title>
-    <desc lang="en">Abandoned during a 1971 Belfast riot, a young British soldier must survive the night alone and find a safe way out of hostile territory.</desc>
-  </programme>
   <programme start="20261227054000 +0100" stop="20261227072200 +0100" channel="starz-stz5">
     <title lang="en">2 Days In Paris</title>
     <desc lang="en">A New York couple attempt to re-infuse their relationship with romance on a European vacation.</desc>
   </programme>
-  <programme start="20261226051000 +0100" stop="20261226064900 +0100" channel="starz-stz6">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  <programme start="20261227072200 +0100" stop="20261227090400 +0100" channel="starz-stz5">
+    <title lang="en">Catching Dust</title>
+    <desc lang="en">Geena finally decides to leave her criminal husband Clyde and their isolated Texas hideout.</desc>
   </programme>
-  <programme start="20261226064900 +0100" stop="20261226075200 +0100" channel="starz-stz6">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  <programme start="20261227090400 +0100" stop="20261227104500 +0100" channel="starz-stz5">
+    <title lang="en">There's Something In The Barn</title>
+    <desc lang="en">A family inherits a remote Norwegian estate, unaware a deadly barn elf lurks there, ready to defend its land from outsiders.</desc>
   </programme>
-  <programme start="20261226075200 +0100" stop="20261226095000 +0100" channel="starz-stz6">
-    <title lang="en">Atomic Blonde</title>
-    <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
+  <programme start="20261227104500 +0100" stop="20261227122000 +0100" channel="starz-stz5">
+    <title lang="en">A Girl Like Grace</title>
+    <desc lang="en">A bullied 17-year-old seeks guidance from her best friend's older sister while dealing with loss and exploring her sexuality.</desc>
   </programme>
-  <programme start="20261226095000 +0100" stop="20261226105300 +0100" channel="starz-stz6">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  <programme start="20261227122000 +0100" stop="20261227140000 +0100" channel="starz-stz5">
+    <title lang="en">Ex-Husbands</title>
+    <desc lang="en">Peter is facing a midlife crisis after his wife of 35 years leaves him. On a whim, he books a trip to Mexico, only to crash his son’s bachelor party.</desc>
   </programme>
-  <programme start="20261226105300 +0100" stop="20261226123000 +0100" channel="starz-stz6">
-    <title lang="en">Hotel Artemis</title>
-    <desc lang="en">A wounded robber checks into a secret criminal hospital, where a deadly assassin's mission turns the facility into a fight for survival.</desc>
+  <programme start="20261227140000 +0100" stop="20261227153500 +0100" channel="starz-stz5">
+    <title lang="en">The Parts You Lose</title>
+    <desc lang="en">A fugitive forms an unlikely bond with a deaf child when he takes refuge in an abandoned barn on the boy's family's farm.</desc>
   </programme>
-  <programme start="20261226123000 +0100" stop="20261226140000 +0100" channel="starz-stz6">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
+  <programme start="20261227153500 +0100" stop="20261227171500 +0100" channel="starz-stz5">
+    <title lang="en">'71</title>
+    <desc lang="en">Abandoned during a 1971 Belfast riot, a young British soldier must survive the night alone and find a safe way out of hostile territory.</desc>
   </programme>
-  <programme start="20261226140000 +0100" stop="20261226155500 +0100" channel="starz-stz6">
-    <title lang="en">Pitch Perfect</title>
-    <desc lang="en">Freshman Beca shakes up an all-girl a cappella group with fresh mash-ups as they fight to climb to the top of college music competitions.</desc>
+  <programme start="20261227171500 +0100" stop="20261227190900 +0100" channel="starz-stz5">
+    <title lang="en">Macbeth</title>
+    <desc lang="en">The story of a fearless Scottish General, Macbeth, whose ambitious wife urges him to use wicked means to gain power of the throne.</desc>
   </programme>
-  <programme start="20261226155500 +0100" stop="20261226175300 +0100" channel="starz-stz6">
-    <title lang="en">Pitch Perfect 2</title>
-    <desc lang="en">After a scandal threatens their senior year, the Barden Bellas fight to redeem themselves against a powerhouse German team at the World Championship.</desc>
+  <programme start="20261227190900 +0100" stop="20261227205100 +0100" channel="starz-stz5">
+    <title lang="en">Catching Dust</title>
+    <desc lang="en">Geena finally decides to leave her criminal husband Clyde and their isolated Texas hideout.</desc>
   </programme>
-  <programme start="20261226175300 +0100" stop="20261226194000 +0100" channel="starz-stz6">
-    <title lang="en">Ted</title>
-    <desc lang="en">A man whose childhood wish brought his foul-mouthed teddy bear to life must choose between his magical best friend and his long-term girlfriend.</desc>
+  <programme start="20261227205100 +0100" stop="20261227223900 +0100" channel="starz-stz5">
+    <title lang="en">Beast</title>
+    <desc lang="en">A woman in an isolated community is torn between her controlling family and a mysterious outsider suspected of multiple murders.</desc>
   </programme>
-  <programme start="20261226194000 +0100" stop="20261226213600 +0100" channel="starz-stz6">
-    <title lang="en">Ted 2</title>
-    <desc lang="en">Declared legal property by the state, a foulmouthed teddy bear and his best friend team up with a pot-loving lawyer to fight for his personhood.</desc>
+  <programme start="20261227223900 +0100" stop="20261228001400 +0100" channel="starz-stz5">
+    <title lang="en">The Parts You Lose</title>
+    <desc lang="en">A fugitive forms an unlikely bond with a deaf child when he takes refuge in an abandoned barn on the boy's family's farm.</desc>
   </programme>
-  <programme start="20261226213600 +0100" stop="20261226233100 +0100" channel="starz-stz6">
-    <title lang="en">Welcome Home Roscoe Jenkins</title>
-    <desc lang="en">Returning to his Southern hometown, a celebrated TV host faces outrageous predicaments as his big-city attitude collides with small-town values.</desc>
+  <programme start="20261228001400 +0100" stop="20261228014900 +0100" channel="starz-stz5">
+    <title lang="en">A Girl Like Grace</title>
+    <desc lang="en">A bullied 17-year-old seeks guidance from her best friend's older sister while dealing with loss and exploring her sexuality.</desc>
   </programme>
-  <programme start="20261226233100 +0100" stop="20261227004300 +0100" channel="starz-stz6">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  <programme start="20261228014900 +0100" stop="20261228040000 +0100" channel="starz-stz5">
+    <title lang="en">The Red Violin</title>
+    <desc lang="en">An antique violin, made in 1681 and painted with a maker's wife's blood, travels through four countries before reaching a Montreal auction.</desc>
   </programme>
-  <programme start="20261227004300 +0100" stop="20261227015600 +0100" channel="starz-stz6">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261228040000 +0100" stop="20261228055400 +0100" channel="starz-stz5">
+    <title lang="en">Macbeth</title>
+    <desc lang="en">The story of a fearless Scottish General, Macbeth, whose ambitious wife urges him to use wicked means to gain power of the throne.</desc>
   </programme>
-  <programme start="20261227015600 +0100" stop="20261227030000 +0100" channel="starz-stz6">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261227030000 +0100" stop="20261227040500 +0100" channel="starz-stz6">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261227040500 +0100" stop="20261227050600 +0100" channel="starz-stz6">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  <programme start="20261228055400 +0100" stop="20261228074200 +0100" channel="starz-stz5">
+    <title lang="en">Beast</title>
+    <desc lang="en">A woman in an isolated community is torn between her controlling family and a mysterious outsider suspected of multiple murders.</desc>
   </programme>
   <programme start="20261227050600 +0100" stop="20261227070400 +0100" channel="starz-stz6">
     <title lang="en">Atomic Blonde</title>
     <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
   </programme>
-  <programme start="20261226054800 +0100" stop="20261226074900 +0100" channel="starz-stz7">
-    <title lang="en">It's Complicated</title>
-    <desc lang="en">A decade after their divorce, a bakery owner and her ex-husband start a secret affair, complicating their lives with new partners and old feelings.</desc>
+  <programme start="20261227070400 +0100" stop="20261227080600 +0100" channel="starz-stz6">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
   </programme>
-  <programme start="20261226074900 +0100" stop="20261226085200 +0100" channel="starz-stz7">
-    <title lang="en">Another Merry Deranged Holy Unhinged Christmas Affair</title>
-    <desc lang="en">Two couples come together for the holidays, encountering humor, surprises, and plenty of holiday cheer.</desc>
+  <programme start="20261227080600 +0100" stop="20261227103300 +0100" channel="starz-stz6">
+    <title lang="en">Minority Report</title>
+    <desc lang="en">In 2054, Officer John Anderton is accused of a future murder. On the run from his own unit, he kidnaps a precog and races to uncover the truth.</desc>
   </programme>
-  <programme start="20261226085200 +0100" stop="20261226103900 +0100" channel="starz-stz7">
-    <title lang="en">Pixels</title>
-    <desc lang="en">When aliens invade using classic arcade games as their battle plans, a former video game champion must lead a team of gamers to stop them.</desc>
+  <programme start="20261227103300 +0100" stop="20261227121200 +0100" channel="starz-stz6">
+    <title lang="en">A Christmas Destiny</title>
+    <desc lang="en">Five years after one magical Christmas Eve, two strangers who lost touch meet again at a family holiday party, each now with someone else.</desc>
   </programme>
-  <programme start="20261226103900 +0100" stop="20261226123500 +0100" channel="starz-stz7">
-    <title lang="en">I Now Pronounce You Chuck &amp; Larry</title>
-    <desc lang="en">Firefighters Chuck and Larry fake being partners for benefits, but must act like newlyweds when a nosy official starts asking too many questions.</desc>
+  <programme start="20261227121200 +0100" stop="20261227140500 +0100" channel="starz-stz6">
+    <title lang="en">Pitch Perfect</title>
+    <desc lang="en">Freshman Beca shakes up an all-girl a cappella group with fresh mash-ups as they fight to climb to the top of college music competitions.</desc>
   </programme>
-  <programme start="20261226123500 +0100" stop="20261226141500 +0100" channel="starz-stz7">
-    <title lang="en">Ex-Husbands</title>
-    <desc lang="en">Peter is facing a midlife crisis after his wife of 35 years leaves him. On a whim, he books a trip to Mexico, only to crash his son’s bachelor party.</desc>
+  <programme start="20261227140500 +0100" stop="20261227154600 +0100" channel="starz-stz6">
+    <title lang="en">Power Ballad</title>
+    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
   </programme>
-  <programme start="20261226141500 +0100" stop="20261226154700 +0100" channel="starz-stz7">
-    <title lang="en">Dummy</title>
-    <desc lang="en">A socially inept young man who struggles to express his feelings learns to communicate with the world through his dummy and the art of ventriloquism.</desc>
+  <programme start="20261227154600 +0100" stop="20261227172500 +0100" channel="starz-stz6">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
   </programme>
-  <programme start="20261226154700 +0100" stop="20261226172400 +0100" channel="starz-stz7">
-    <title lang="en">Get the Gringo</title>
-    <desc lang="en">Trapped in a brutal Mexican prison after a heist, a criminal teams up with a streetwise 10-year-old to survive corrupt cops and drug lords.</desc>
+  <programme start="20261227172500 +0100" stop="20261227182600 +0100" channel="starz-stz6">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
   </programme>
-  <programme start="20261226172400 +0100" stop="20261226192000 +0100" channel="starz-stz7">
-    <title lang="en">I Now Pronounce You Chuck &amp; Larry</title>
-    <desc lang="en">Firefighters Chuck and Larry fake being partners for benefits, but must act like newlyweds when a nosy official starts asking too many questions.</desc>
+  <programme start="20261227182600 +0100" stop="20261227200500 +0100" channel="starz-stz6">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
   </programme>
-  <programme start="20261226192000 +0100" stop="20261226210700 +0100" channel="starz-stz7">
-    <title lang="en">Pixels</title>
-    <desc lang="en">When aliens invade using classic arcade games as their battle plans, a former video game champion must lead a team of gamers to stop them.</desc>
+  <programme start="20261227200500 +0100" stop="20261227210700 +0100" channel="starz-stz6">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
   </programme>
-  <programme start="20261226210700 +0100" stop="20261226224700 +0100" channel="starz-stz7">
-    <title lang="en">Ex-Husbands</title>
-    <desc lang="en">Peter is facing a midlife crisis after his wife of 35 years leaves him. On a whim, he books a trip to Mexico, only to crash his son’s bachelor party.</desc>
+  <programme start="20261227210700 +0100" stop="20261227230000 +0100" channel="starz-stz6">
+    <title lang="en">2 Guns</title>
+    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
   </programme>
-  <programme start="20261226224700 +0100" stop="20261227002400 +0100" channel="starz-stz7">
-    <title lang="en">Get the Gringo</title>
-    <desc lang="en">Trapped in a brutal Mexican prison after a heist, a criminal teams up with a streetwise 10-year-old to survive corrupt cops and drug lords.</desc>
+  <programme start="20261227230000 +0100" stop="20261228000100 +0100" channel="starz-stz6">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
   </programme>
-  <programme start="20261227002400 +0100" stop="20261227015600 +0100" channel="starz-stz7">
-    <title lang="en">Dummy</title>
-    <desc lang="en">A socially inept young man who struggles to express his feelings learns to communicate with the world through his dummy and the art of ventriloquism.</desc>
+  <programme start="20261228000100 +0100" stop="20261228020500 +0100" channel="starz-stz6">
+    <title lang="en">Training Day</title>
+    <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
   </programme>
-  <programme start="20261227015600 +0100" stop="20261227034300 +0100" channel="starz-stz7">
-    <title lang="en">Pixels</title>
-    <desc lang="en">When aliens invade using classic arcade games as their battle plans, a former video game champion must lead a team of gamers to stop them.</desc>
+  <programme start="20261228020500 +0100" stop="20261228030600 +0100" channel="starz-stz6">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
   </programme>
-  <programme start="20261227034300 +0100" stop="20261227053900 +0100" channel="starz-stz7">
-    <title lang="en">I Now Pronounce You Chuck &amp; Larry</title>
-    <desc lang="en">Firefighters Chuck and Larry fake being partners for benefits, but must act like newlyweds when a nosy official starts asking too many questions.</desc>
+  <programme start="20261228030600 +0100" stop="20261228040700 +0100" channel="starz-stz6">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261228040700 +0100" stop="20261228051000 +0100" channel="starz-stz6">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261228051000 +0100" stop="20261228070300 +0100" channel="starz-stz6">
+    <title lang="en">2 Guns</title>
+    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
   </programme>
   <programme start="20261227053900 +0100" stop="20261227071600 +0100" channel="starz-stz7">
     <title lang="en">Get the Gringo</title>
     <desc lang="en">Trapped in a brutal Mexican prison after a heist, a criminal teams up with a streetwise 10-year-old to survive corrupt cops and drug lords.</desc>
   </programme>
-  <programme start="20261226050800 +0100" stop="20261226065300 +0100" channel="starz-stz8">
-    <title lang="en">A Bad Moms Christmas</title>
-    <desc lang="en">Amy, Kiki, and Carla rebel against the Super Bowl for moms: Christmas, while hosting and entertaining their own mothers during the holiday chaos.</desc>
+  <programme start="20261227071600 +0100" stop="20261227084800 +0100" channel="starz-stz7">
+    <title lang="en">Fist Fight</title>
+    <desc lang="en">When a teacher's actions cost a colleague his job, the dispute escalates into an after-school showdown.</desc>
   </programme>
-  <programme start="20261226065300 +0100" stop="20261226084900 +0100" channel="starz-stz8">
-    <title lang="en">The Rise Of The Krays</title>
-    <desc lang="en">Two brothers unleash a psychotic reign of terror on their journey to build an empire of unprecedented power in the British Mafia.
+  <programme start="20261227084800 +0100" stop="20261227095800 +0100" channel="starz-stz7">
+    <title lang="en">A Christmas Scam</title>
+    <desc lang="en">An R&amp;B singer’s Christmas concert is threatened by missing money, a trusted friend’s betrayal and a family secret that could change everything.</desc>
+  </programme>
+  <programme start="20261227095800 +0100" stop="20261227113100 +0100" channel="starz-stz7">
+    <title lang="en">Happy Gilmore</title>
+    <desc lang="en">A hot-headed failed hockey player enters a professional golf tournament, using his massive drive to win prize money and save his grandma's home.</desc>
+  </programme>
+  <programme start="20261227113100 +0100" stop="20261227130200 +0100" channel="starz-stz7">
+    <title lang="en">Billy Madison</title>
+    <desc lang="en">Billy must redo all 12 grades to inherit the family business, surviving rivals, crushes, and plenty of chaos.</desc>
+  </programme>
+  <programme start="20261227130200 +0100" stop="20261227144900 +0100" channel="starz-stz7">
+    <title lang="en">The Family Fang</title>
+    <desc lang="en">After a lifetime of pranks by their parents, two siblings have reservations when told their parents are missing and presumed dead by foul play.
 </desc>
   </programme>
-  <programme start="20261226084900 +0100" stop="20261226102600 +0100" channel="starz-stz8">
-    <title lang="en">Lords Of London</title>
-    <desc lang="en">After a shakedown goes awry, London gangster Tony Lord must confront his ruthless father's past to alter the gritty, abusive path of his life.</desc>
+  <programme start="20261227144900 +0100" stop="20261227162100 +0100" channel="starz-stz7">
+    <title lang="en">Fist Fight</title>
+    <desc lang="en">When a teacher's actions cost a colleague his job, the dispute escalates into an after-school showdown.</desc>
   </programme>
-  <programme start="20261226102600 +0100" stop="20261226115200 +0100" channel="starz-stz8">
-    <title lang="en">Holla</title>
-    <desc lang="en">A TV star is stranded with seven of her friends and a murderous sociopath in a cabin on the grounds of Camp Diamond Creek.</desc>
+  <programme start="20261227162100 +0100" stop="20261227175900 +0100" channel="starz-stz7">
+    <title lang="en">Home Again</title>
+    <desc lang="en">A single mother in Los Angeles experiences an unexpected twist in her life when she invites three young men to live with her.</desc>
   </programme>
-  <programme start="20261226115200 +0100" stop="20261226132600 +0100" channel="starz-stz8">
-    <title lang="en">Splash City</title>
-    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
+  <programme start="20261227175900 +0100" stop="20261227193000 +0100" channel="starz-stz7">
+    <title lang="en">Billy Madison</title>
+    <desc lang="en">Billy must redo all 12 grades to inherit the family business, surviving rivals, crushes, and plenty of chaos.</desc>
   </programme>
-  <programme start="20261226132600 +0100" stop="20261226150100 +0100" channel="starz-stz8">
-    <title lang="en">The Hatred</title>
-    <desc lang="en">Four young women travel to their college professor's new country home for a weekend getaway, only to discover that the house has a malevolent past.</desc>
+  <programme start="20261227193000 +0100" stop="20261227210300 +0100" channel="starz-stz7">
+    <title lang="en">Happy Gilmore</title>
+    <desc lang="en">A hot-headed failed hockey player enters a professional golf tournament, using his massive drive to win prize money and save his grandma's home.</desc>
   </programme>
-  <programme start="20261226150100 +0100" stop="20261226163000 +0100" channel="starz-stz8">
-    <title lang="en">Bloodthirst</title>
-    <desc lang="en">In a world dominated by vampires, a skilled vampire hunter races to destroy the master vampire before he becomes the next victim.</desc>
+  <programme start="20261227210300 +0100" stop="20261227223500 +0100" channel="starz-stz7">
+    <title lang="en">Fist Fight</title>
+    <desc lang="en">When a teacher's actions cost a colleague his job, the dispute escalates into an after-school showdown.</desc>
   </programme>
-  <programme start="20261226163000 +0100" stop="20261226180000 +0100" channel="starz-stz8">
-    <title lang="en">Enter Nowhere</title>
-    <desc lang="en">Stranded in a remote cabin, three strangers uncover a mysterious connection and learn what they must do to escape the freezing woods alive.</desc>
+  <programme start="20261227223500 +0100" stop="20261228002200 +0100" channel="starz-stz7">
+    <title lang="en">The Family Fang</title>
+    <desc lang="en">After a lifetime of pranks by their parents, two siblings have reservations when told their parents are missing and presumed dead by foul play.
+</desc>
   </programme>
-  <programme start="20261226180000 +0100" stop="20261226193700 +0100" channel="starz-stz8">
-    <title lang="en">Lords Of London</title>
-    <desc lang="en">After a shakedown goes awry, London gangster Tony Lord must confront his ruthless father's past to alter the gritty, abusive path of his life.</desc>
+  <programme start="20261228002200 +0100" stop="20261228020000 +0100" channel="starz-stz7">
+    <title lang="en">Home Again</title>
+    <desc lang="en">A single mother in Los Angeles experiences an unexpected twist in her life when she invites three young men to live with her.</desc>
   </programme>
-  <programme start="20261226193700 +0100" stop="20261226211900 +0100" channel="starz-stz8">
-    <title lang="en">Alex Cross</title>
-    <desc lang="en">A detective faces his darkest case yet: a lethal assassin who tortures victims and tests every limit of his resolve, morality, and physical endurance.</desc>
+  <programme start="20261228020000 +0100" stop="20261228033300 +0100" channel="starz-stz7">
+    <title lang="en">Happy Gilmore</title>
+    <desc lang="en">A hot-headed failed hockey player enters a professional golf tournament, using his massive drive to win prize money and save his grandma's home.</desc>
   </programme>
-  <programme start="20261226211900 +0100" stop="20261226230700 +0100" channel="starz-stz8">
-    <title lang="en">A Lot Like Love</title>
-    <desc lang="en">A young couple spark on their first meeting, but decide to pass - except they keep running into one another before fanning the flames of love.</desc>
+  <programme start="20261228033300 +0100" stop="20261228050400 +0100" channel="starz-stz7">
+    <title lang="en">Billy Madison</title>
+    <desc lang="en">Billy must redo all 12 grades to inherit the family business, surviving rivals, crushes, and plenty of chaos.</desc>
   </programme>
-  <programme start="20261226230700 +0100" stop="20261227004100 +0100" channel="starz-stz8">
-    <title lang="en">Splash City</title>
-    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
-  </programme>
-  <programme start="20261227004100 +0100" stop="20261227030100 +0100" channel="starz-stz8">
-    <title lang="en">Get On Up</title>
-    <desc lang="en">A fearless look at the life of James Brown, tracking his rise from childhood poverty to becoming the iconic Godfather of Soul.</desc>
-  </programme>
-  <programme start="20261227030100 +0100" stop="20261227044300 +0100" channel="starz-stz8">
-    <title lang="en">Alex Cross</title>
-    <desc lang="en">A detective faces his darkest case yet: a lethal assassin who tortures victims and tests every limit of his resolve, morality, and physical endurance.</desc>
+  <programme start="20261228050400 +0100" stop="20261228065100 +0100" channel="starz-stz7">
+    <title lang="en">The Family Fang</title>
+    <desc lang="en">After a lifetime of pranks by their parents, two siblings have reservations when told their parents are missing and presumed dead by foul play.
+</desc>
   </programme>
   <programme start="20261227044300 +0100" stop="20261227062200 +0100" channel="starz-stz8">
     <title lang="en">Power Ballad</title>
     <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
   </programme>
-  <programme start="20261226051000 +0100" stop="20261226064900 +0100" channel="starz-stz9">
-    <title lang="en">Mutiny</title>
-    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  <programme start="20261227062200 +0100" stop="20261227075100 +0100" channel="starz-stz8">
+    <title lang="en">Transit</title>
+    <desc lang="en">A family discovers $4 million in their SUV, planted by robbers. To survive, a father must outdrive the killers in a deadly high-speed chase.</desc>
   </programme>
-  <programme start="20261226064900 +0100" stop="20261226075200 +0100" channel="starz-stz9">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  <programme start="20261227075100 +0100" stop="20261227092300 +0100" channel="starz-stz8">
+    <title lang="en">Lovely &amp; Amazing</title>
+    <desc lang="en">Jane and her daughters face identity struggles and family chaos. When Jane's health declines, they must come together for comfort and strength.</desc>
   </programme>
-  <programme start="20261226075200 +0100" stop="20261226095000 +0100" channel="starz-stz9">
-    <title lang="en">Atomic Blonde</title>
-    <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
+  <programme start="20261227092300 +0100" stop="20261227105200 +0100" channel="starz-stz8">
+    <title lang="en">The Center of the World</title>
+    <desc lang="en">A tech genius pays a stripper $10,000 for three days in Vegas. When he breaks her rules, a paid arrangement sparks an intense erotic journey.</desc>
   </programme>
-  <programme start="20261226095000 +0100" stop="20261226105300 +0100" channel="starz-stz9">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  <programme start="20261227105200 +0100" stop="20261227122400 +0100" channel="starz-stz8">
+    <title lang="en">Peacock</title>
+    <desc lang="en">After a train accident exposes his secluded life, a quiet Nebraska bank clerk struggles to keep a deeply hidden secret from his small town.</desc>
   </programme>
-  <programme start="20261226105300 +0100" stop="20261226123000 +0100" channel="starz-stz9">
-    <title lang="en">Hotel Artemis</title>
-    <desc lang="en">A wounded robber checks into a secret criminal hospital, where a deadly assassin's mission turns the facility into a fight for survival.</desc>
+  <programme start="20261227122400 +0100" stop="20261227143600 +0100" channel="starz-stz8">
+    <title lang="en">Van Helsing</title>
+    <desc lang="en">Monster hunter Dr. Van Helsing is sent to Transylvania to vanquish Count Dracula - along with a vampire killer, they battle supernatural predators!</desc>
   </programme>
-  <programme start="20261226123000 +0100" stop="20261226140000 +0100" channel="starz-stz9">
-    <title lang="en">Oscar Shaw</title>
-    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
+  <programme start="20261227143600 +0100" stop="20261227160500 +0100" channel="starz-stz8">
+    <title lang="en">Transit</title>
+    <desc lang="en">A family discovers $4 million in their SUV, planted by robbers. To survive, a father must outdrive the killers in a deadly high-speed chase.</desc>
   </programme>
-  <programme start="20261226140000 +0100" stop="20261226155500 +0100" channel="starz-stz9">
-    <title lang="en">Pitch Perfect</title>
-    <desc lang="en">Freshman Beca shakes up an all-girl a cappella group with fresh mash-ups as they fight to climb to the top of college music competitions.</desc>
+  <programme start="20261227160500 +0100" stop="20261227174500 +0100" channel="starz-stz8">
+    <title lang="en">Hierarchy</title>
+    <desc lang="en">Brothers prepare for the biggest and most dangerous heist of their lives and find themselves caught in a high-stakes game of survival.</desc>
   </programme>
-  <programme start="20261226155500 +0100" stop="20261226175300 +0100" channel="starz-stz9">
-    <title lang="en">Pitch Perfect 2</title>
-    <desc lang="en">After a scandal threatens their senior year, the Barden Bellas fight to redeem themselves against a powerhouse German team at the World Championship.</desc>
+  <programme start="20261227174500 +0100" stop="20261227191400 +0100" channel="starz-stz8">
+    <title lang="en">The Center of the World</title>
+    <desc lang="en">A tech genius pays a stripper $10,000 for three days in Vegas. When he breaks her rules, a paid arrangement sparks an intense erotic journey.</desc>
   </programme>
-  <programme start="20261226175300 +0100" stop="20261226194000 +0100" channel="starz-stz9">
-    <title lang="en">Ted</title>
-    <desc lang="en">A man whose childhood wish brought his foul-mouthed teddy bear to life must choose between his magical best friend and his long-term girlfriend.</desc>
+  <programme start="20261227191400 +0100" stop="20261227213400 +0100" channel="starz-stz8">
+    <title lang="en">Get On Up</title>
+    <desc lang="en">A fearless look at the life of James Brown, tracking his rise from childhood poverty to becoming the iconic Godfather of Soul.</desc>
   </programme>
-  <programme start="20261226194000 +0100" stop="20261226213600 +0100" channel="starz-stz9">
-    <title lang="en">Ted 2</title>
-    <desc lang="en">Declared legal property by the state, a foulmouthed teddy bear and his best friend team up with a pot-loving lawyer to fight for his personhood.</desc>
+  <programme start="20261227213400 +0100" stop="20261227230600 +0100" channel="starz-stz8">
+    <title lang="en">Lovely &amp; Amazing</title>
+    <desc lang="en">Jane and her daughters face identity struggles and family chaos. When Jane's health declines, they must come together for comfort and strength.</desc>
   </programme>
-  <programme start="20261226213600 +0100" stop="20261226233100 +0100" channel="starz-stz9">
-    <title lang="en">Welcome Home Roscoe Jenkins</title>
-    <desc lang="en">Returning to his Southern hometown, a celebrated TV host faces outrageous predicaments as his big-city attitude collides with small-town values.</desc>
+  <programme start="20261227230600 +0100" stop="20261228004800 +0100" channel="starz-stz8">
+    <title lang="en">Shanghai Calling</title>
+    <desc lang="en">Sent to Shanghai instead of making partner, an ambitious attorney discovers unexpected opportunities beyond his career goals.</desc>
   </programme>
-  <programme start="20261226233100 +0100" stop="20261227004300 +0100" channel="starz-stz9">
-    <title lang="en">S3 E1 - Stack City</title>
-    <desc lang="en">It's Re-Re-RE Opening time, y'all! Lil' Murda brings Memphissippi's finest to the Pynk, while Roulette causes mayhem at Promised Land Casino.</desc>
+  <programme start="20261228004800 +0100" stop="20261228030000 +0100" channel="starz-stz8">
+    <title lang="en">Van Helsing</title>
+    <desc lang="en">Monster hunter Dr. Van Helsing is sent to Transylvania to vanquish Count Dracula - along with a vampire killer, they battle supernatural predators!</desc>
   </programme>
-  <programme start="20261227004300 +0100" stop="20261227015600 +0100" channel="starz-stz9">
-    <title lang="en">S3 E2 - Monster</title>
-    <desc lang="en">Roulette reconnects with an old friend in the most unlikely of places, while Lil' Murda and Uncle Clifford take things to the next level.</desc>
+  <programme start="20261228030000 +0100" stop="20261228045400 +0100" channel="starz-stz8">
+    <title lang="en">The Furious</title>
+    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
+</desc>
   </programme>
-  <programme start="20261227015600 +0100" stop="20261227030000 +0100" channel="starz-stz9">
-    <title lang="en">S3 E3 - A Dance with Chance</title>
-    <desc lang="en">Uncle Clifford's latest scrilla-makin' scheme has the ladies of The Pynk seeing red. Meanwhile, Lil' Murda's latest track sets the streets ablaze.</desc>
-  </programme>
-  <programme start="20261227030000 +0100" stop="20261227040500 +0100" channel="starz-stz9">
-    <title lang="en">S3 E4 - The Big Blind</title>
-    <desc lang="en">When high rollers hit Chucalissa for the casino's celebrity poker tournament, Roulette and her girls resolve to secure the bag - by hook or by crook.</desc>
-  </programme>
-  <programme start="20261227040500 +0100" stop="20261227050600 +0100" channel="starz-stz9">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  <programme start="20261228045400 +0100" stop="20261228063700 +0100" channel="starz-stz8">
+    <title lang="en">Sin City: A Dame To Kill For</title>
+    <desc lang="en">Weaving together two of Miller's classic stories, the town's most hard boiled citizens cross paths with some of its more reviled inhabitants.</desc>
   </programme>
   <programme start="20261227050600 +0100" stop="20261227070400 +0100" channel="starz-stz9">
     <title lang="en">Atomic Blonde</title>
     <desc lang="en">MI6 assassin Lorraine Broughton enters Cold War Berlin on a dangerous mission to recover a vital dossier while navigating a web of spies and betrayal.</desc>
+  </programme>
+  <programme start="20261227070400 +0100" stop="20261227080600 +0100" channel="starz-stz9">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261227080600 +0100" stop="20261227103300 +0100" channel="starz-stz9">
+    <title lang="en">Minority Report</title>
+    <desc lang="en">In 2054, Officer John Anderton is accused of a future murder. On the run from his own unit, he kidnaps a precog and races to uncover the truth.</desc>
+  </programme>
+  <programme start="20261227103300 +0100" stop="20261227121200 +0100" channel="starz-stz9">
+    <title lang="en">A Christmas Destiny</title>
+    <desc lang="en">Five years after one magical Christmas Eve, two strangers who lost touch meet again at a family holiday party, each now with someone else.</desc>
+  </programme>
+  <programme start="20261227121200 +0100" stop="20261227140500 +0100" channel="starz-stz9">
+    <title lang="en">Pitch Perfect</title>
+    <desc lang="en">Freshman Beca shakes up an all-girl a cappella group with fresh mash-ups as they fight to climb to the top of college music competitions.</desc>
+  </programme>
+  <programme start="20261227140500 +0100" stop="20261227154600 +0100" channel="starz-stz9">
+    <title lang="en">Power Ballad</title>
+    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  </programme>
+  <programme start="20261227154600 +0100" stop="20261227172500 +0100" channel="starz-stz9">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261227172500 +0100" stop="20261227182600 +0100" channel="starz-stz9">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261227182600 +0100" stop="20261227200500 +0100" channel="starz-stz9">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261227200500 +0100" stop="20261227210700 +0100" channel="starz-stz9">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261227210700 +0100" stop="20261227230000 +0100" channel="starz-stz9">
+    <title lang="en">2 Guns</title>
+    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
+  </programme>
+  <programme start="20261227230000 +0100" stop="20261228000100 +0100" channel="starz-stz9">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261228000100 +0100" stop="20261228020500 +0100" channel="starz-stz9">
+    <title lang="en">Training Day</title>
+    <desc lang="en">An idealistic rookie cop spends 24 hours with a corrupt veteran LA narcotics officer who tests his ethics and drags him into a dangerous web.</desc>
+  </programme>
+  <programme start="20261228020500 +0100" stop="20261228030600 +0100" channel="starz-stz9">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261228030600 +0100" stop="20261228040700 +0100" channel="starz-stz9">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261228040700 +0100" stop="20261228051000 +0100" channel="starz-stz9">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261228051000 +0100" stop="20261228070300 +0100" channel="starz-stz9">
+    <title lang="en">2 Guns</title>
+    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
   </programme>
 </tv>
