@@ -21,61 +21,61 @@
   <channel id="starz-stz9">
     <display-name>STARZ Encore (STZ9)</display-name>
   </channel>
-  <programme start="20261228051000 +0100" stop="20261228070300 +0100" channel="starz-stz1">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
-  </programme>
-  <programme start="20261228070300 +0100" stop="20261228080600 +0100" channel="starz-stz1">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20261228080600 +0100" stop="20261228095500 +0100" channel="starz-stz1">
-    <title lang="en">12 Baes of Christmas</title>
-    <desc lang="en">Following a painful split from her longtime partner, a woman plunges into the online dating world, determined to find a partner for the holidays.</desc>
-  </programme>
-  <programme start="20261228095500 +0100" stop="20261228121000 +0100" channel="starz-stz1">
-    <title lang="en">Van Helsing</title>
-    <desc lang="en">Monster hunter Dr. Van Helsing is sent to Transylvania to vanquish Count Dracula - along with a vampire killer, they battle supernatural predators!</desc>
-  </programme>
-  <programme start="20261228121000 +0100" stop="20261228140000 +0100" channel="starz-stz1">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
-  </programme>
-  <programme start="20261228140000 +0100" stop="20261228153700 +0100" channel="starz-stz1">
-    <title lang="en">She's All That</title>
-    <desc lang="en">After his popular girlfriend leaves him, Zack bets his friends that he can transform the socially awkward Laney into the next prom queen.</desc>
-  </programme>
-  <programme start="20261228153700 +0100" stop="20261228180500 +0100" channel="starz-stz1">
-    <title lang="en">Funny People</title>
-    <desc lang="en">Given a fresh start, comedian George Simmons reconnects with his past - returning to old comedy clubs and to the woman he once let go.</desc>
-  </programme>
-  <programme start="20261228180500 +0100" stop="20261228190700 +0100" channel="starz-stz1">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20261228190700 +0100" stop="20261228212700 +0100" channel="starz-stz1">
-    <title lang="en">Star Wars: The Force Awakens</title>
-    <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
-  </programme>
-  <programme start="20261228212700 +0100" stop="20261228223000 +0100" channel="starz-stz1">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20261228223000 +0100" stop="20261229005000 +0100" channel="starz-stz1">
-    <title lang="en">Flight</title>
-    <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
-  </programme>
-  <programme start="20261229005000 +0100" stop="20261229030000 +0100" channel="starz-stz1">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261229030000 +0100" stop="20261229040300 +0100" channel="starz-stz1">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
   <programme start="20261229040300 +0100" stop="20261229062300 +0100" channel="starz-stz1">
     <title lang="en">Star Wars: The Force Awakens</title>
     <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
+  </programme>
+  <programme start="20261229062300 +0100" stop="20261229083800 +0100" channel="starz-stz1">
+    <title lang="en">Van Helsing</title>
+    <desc lang="en">Monster hunter Dr. Van Helsing is sent to Transylvania to vanquish Count Dracula - along with a vampire killer, they battle supernatural predators!</desc>
+  </programme>
+  <programme start="20261229083800 +0100" stop="20261229094500 +0100" channel="starz-stz1">
+    <title lang="en">Another Merry Deranged Holy Unhinged Christmas Affair</title>
+    <desc lang="en">Two couples come together for the holidays, encountering humor, surprises, and plenty of holiday cheer.</desc>
+  </programme>
+  <programme start="20261229094500 +0100" stop="20261229120000 +0100" channel="starz-stz1">
+    <title lang="en">Hostiles</title>
+    <desc lang="en">In 1892, a legendary Army captain reluctantly agrees to escort a Cheyenne chief and his family through dangerous territory.</desc>
+  </programme>
+  <programme start="20261229120000 +0100" stop="20261229135000 +0100" channel="starz-stz1">
+    <title lang="en">Life</title>
+    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
+  </programme>
+  <programme start="20261229135000 +0100" stop="20261229160300 +0100" channel="starz-stz1">
+    <title lang="en">Van Helsing</title>
+    <desc lang="en">Monster hunter Dr. Van Helsing is sent to Transylvania to vanquish Count Dracula - along with a vampire killer, they battle supernatural predators!</desc>
+  </programme>
+  <programme start="20261229160300 +0100" stop="20261229180000 +0100" channel="starz-stz1">
+    <title lang="en">Beast</title>
+    <desc lang="en">When his brother is at risk, a former MMA champ steps back into the ring for a final battle against a fierce reigning champion.</desc>
+  </programme>
+  <programme start="20261229180000 +0100" stop="20261229195200 +0100" channel="starz-stz1">
+    <title lang="en">Forgetting Sarah Marshall</title>
+    <desc lang="en">Dumped by his TV star girlfriend for a rock star, a musician takes a Hawaiian vacation to move on, only to find his ex at the same resort.</desc>
+  </programme>
+  <programme start="20261229195200 +0100" stop="20261229213000 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261229213000 +0100" stop="20261229231100 +0100" channel="starz-stz1">
+    <title lang="en">Keanu</title>
+    <desc lang="en">Two cousins must face gangs, hit men, and drug dealers to rescue a kitten that once belonged to an L.A. crime boss and is now wanted by everyone.</desc>
+  </programme>
+  <programme start="20261229231100 +0100" stop="20261230011000 +0100" channel="starz-stz1">
+    <title lang="en">The Bone Collector</title>
+    <desc lang="en">A serial killer leaves cryptic puzzle pieces, forcing quadriplegic ex-detective Lincoln Rhyme and rookie Amelia Donaghy to team up and solve the case.</desc>
+  </programme>
+  <programme start="20261230011000 +0100" stop="20261230030100 +0100" channel="starz-stz1">
+    <title lang="en">Life</title>
+    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
+  </programme>
+  <programme start="20261230030100 +0100" stop="20261230044000 +0100" channel="starz-stz1">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261230044000 +0100" stop="20261230064000 +0100" channel="starz-stz1">
+    <title lang="en">Beast</title>
+    <desc lang="en">When his brother is at risk, a former MMA champ steps back into the ring for a final battle against a fierce reigning champion.</desc>
   </programme>
   <programme start="20261228044500 +0100" stop="20261228063300 +0100" channel="starz-stz3">
     <title lang="en">Fast &amp; Furious</title>
@@ -201,61 +201,61 @@
     <title lang="en">Whitewash</title>
     <desc lang="en">After an accidental killing, Bruce hides the body and flees into the winter wilderness, where guilt and buried truths begin to destroy him.</desc>
   </programme>
-  <programme start="20261228051000 +0100" stop="20261228070300 +0100" channel="starz-stz6">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
-  </programme>
-  <programme start="20261228070300 +0100" stop="20261228080600 +0100" channel="starz-stz6">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20261228080600 +0100" stop="20261228095500 +0100" channel="starz-stz6">
-    <title lang="en">12 Baes of Christmas</title>
-    <desc lang="en">Following a painful split from her longtime partner, a woman plunges into the online dating world, determined to find a partner for the holidays.</desc>
-  </programme>
-  <programme start="20261228095500 +0100" stop="20261228121000 +0100" channel="starz-stz6">
-    <title lang="en">Van Helsing</title>
-    <desc lang="en">Monster hunter Dr. Van Helsing is sent to Transylvania to vanquish Count Dracula - along with a vampire killer, they battle supernatural predators!</desc>
-  </programme>
-  <programme start="20261228121000 +0100" stop="20261228140000 +0100" channel="starz-stz6">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
-  </programme>
-  <programme start="20261228140000 +0100" stop="20261228153700 +0100" channel="starz-stz6">
-    <title lang="en">She's All That</title>
-    <desc lang="en">After his popular girlfriend leaves him, Zack bets his friends that he can transform the socially awkward Laney into the next prom queen.</desc>
-  </programme>
-  <programme start="20261228153700 +0100" stop="20261228180500 +0100" channel="starz-stz6">
-    <title lang="en">Funny People</title>
-    <desc lang="en">Given a fresh start, comedian George Simmons reconnects with his past - returning to old comedy clubs and to the woman he once let go.</desc>
-  </programme>
-  <programme start="20261228180500 +0100" stop="20261228190700 +0100" channel="starz-stz6">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20261228190700 +0100" stop="20261228212700 +0100" channel="starz-stz6">
-    <title lang="en">Star Wars: The Force Awakens</title>
-    <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
-  </programme>
-  <programme start="20261228212700 +0100" stop="20261228223000 +0100" channel="starz-stz6">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20261228223000 +0100" stop="20261229005000 +0100" channel="starz-stz6">
-    <title lang="en">Flight</title>
-    <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
-  </programme>
-  <programme start="20261229005000 +0100" stop="20261229030000 +0100" channel="starz-stz6">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261229030000 +0100" stop="20261229040300 +0100" channel="starz-stz6">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
   <programme start="20261229040300 +0100" stop="20261229062300 +0100" channel="starz-stz6">
     <title lang="en">Star Wars: The Force Awakens</title>
     <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
+  </programme>
+  <programme start="20261229062300 +0100" stop="20261229083800 +0100" channel="starz-stz6">
+    <title lang="en">Van Helsing</title>
+    <desc lang="en">Monster hunter Dr. Van Helsing is sent to Transylvania to vanquish Count Dracula - along with a vampire killer, they battle supernatural predators!</desc>
+  </programme>
+  <programme start="20261229083800 +0100" stop="20261229094500 +0100" channel="starz-stz6">
+    <title lang="en">Another Merry Deranged Holy Unhinged Christmas Affair</title>
+    <desc lang="en">Two couples come together for the holidays, encountering humor, surprises, and plenty of holiday cheer.</desc>
+  </programme>
+  <programme start="20261229094500 +0100" stop="20261229120000 +0100" channel="starz-stz6">
+    <title lang="en">Hostiles</title>
+    <desc lang="en">In 1892, a legendary Army captain reluctantly agrees to escort a Cheyenne chief and his family through dangerous territory.</desc>
+  </programme>
+  <programme start="20261229120000 +0100" stop="20261229135000 +0100" channel="starz-stz6">
+    <title lang="en">Life</title>
+    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
+  </programme>
+  <programme start="20261229135000 +0100" stop="20261229160300 +0100" channel="starz-stz6">
+    <title lang="en">Van Helsing</title>
+    <desc lang="en">Monster hunter Dr. Van Helsing is sent to Transylvania to vanquish Count Dracula - along with a vampire killer, they battle supernatural predators!</desc>
+  </programme>
+  <programme start="20261229160300 +0100" stop="20261229180000 +0100" channel="starz-stz6">
+    <title lang="en">Beast</title>
+    <desc lang="en">When his brother is at risk, a former MMA champ steps back into the ring for a final battle against a fierce reigning champion.</desc>
+  </programme>
+  <programme start="20261229180000 +0100" stop="20261229195200 +0100" channel="starz-stz6">
+    <title lang="en">Forgetting Sarah Marshall</title>
+    <desc lang="en">Dumped by his TV star girlfriend for a rock star, a musician takes a Hawaiian vacation to move on, only to find his ex at the same resort.</desc>
+  </programme>
+  <programme start="20261229195200 +0100" stop="20261229213000 +0100" channel="starz-stz6">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261229213000 +0100" stop="20261229231100 +0100" channel="starz-stz6">
+    <title lang="en">Keanu</title>
+    <desc lang="en">Two cousins must face gangs, hit men, and drug dealers to rescue a kitten that once belonged to an L.A. crime boss and is now wanted by everyone.</desc>
+  </programme>
+  <programme start="20261229231100 +0100" stop="20261230011000 +0100" channel="starz-stz6">
+    <title lang="en">The Bone Collector</title>
+    <desc lang="en">A serial killer leaves cryptic puzzle pieces, forcing quadriplegic ex-detective Lincoln Rhyme and rookie Amelia Donaghy to team up and solve the case.</desc>
+  </programme>
+  <programme start="20261230011000 +0100" stop="20261230030100 +0100" channel="starz-stz6">
+    <title lang="en">Life</title>
+    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
+  </programme>
+  <programme start="20261230030100 +0100" stop="20261230044000 +0100" channel="starz-stz6">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261230044000 +0100" stop="20261230064000 +0100" channel="starz-stz6">
+    <title lang="en">Beast</title>
+    <desc lang="en">When his brother is at risk, a former MMA champ steps back into the ring for a final battle against a fierce reigning champion.</desc>
   </programme>
   <programme start="20261228050400 +0100" stop="20261228065100 +0100" channel="starz-stz7">
     <title lang="en">The Family Fang</title>
@@ -382,60 +382,60 @@
     <title lang="en">Flight</title>
     <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
   </programme>
-  <programme start="20261228051000 +0100" stop="20261228070300 +0100" channel="starz-stz9">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
-  </programme>
-  <programme start="20261228070300 +0100" stop="20261228080600 +0100" channel="starz-stz9">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20261228080600 +0100" stop="20261228095500 +0100" channel="starz-stz9">
-    <title lang="en">12 Baes of Christmas</title>
-    <desc lang="en">Following a painful split from her longtime partner, a woman plunges into the online dating world, determined to find a partner for the holidays.</desc>
-  </programme>
-  <programme start="20261228095500 +0100" stop="20261228121000 +0100" channel="starz-stz9">
-    <title lang="en">Van Helsing</title>
-    <desc lang="en">Monster hunter Dr. Van Helsing is sent to Transylvania to vanquish Count Dracula - along with a vampire killer, they battle supernatural predators!</desc>
-  </programme>
-  <programme start="20261228121000 +0100" stop="20261228140000 +0100" channel="starz-stz9">
-    <title lang="en">2 Guns</title>
-    <desc lang="en">A failed cartel sting forces two undercover operatives to run. Neither knows the other is an agent, and trusting each other becomes their only hope.</desc>
-  </programme>
-  <programme start="20261228140000 +0100" stop="20261228153700 +0100" channel="starz-stz9">
-    <title lang="en">She's All That</title>
-    <desc lang="en">After his popular girlfriend leaves him, Zack bets his friends that he can transform the socially awkward Laney into the next prom queen.</desc>
-  </programme>
-  <programme start="20261228153700 +0100" stop="20261228180500 +0100" channel="starz-stz9">
-    <title lang="en">Funny People</title>
-    <desc lang="en">Given a fresh start, comedian George Simmons reconnects with his past - returning to old comedy clubs and to the woman he once let go.</desc>
-  </programme>
-  <programme start="20261228180500 +0100" stop="20261228190700 +0100" channel="starz-stz9">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20261228190700 +0100" stop="20261228212700 +0100" channel="starz-stz9">
-    <title lang="en">Star Wars: The Force Awakens</title>
-    <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
-  </programme>
-  <programme start="20261228212700 +0100" stop="20261228223000 +0100" channel="starz-stz9">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20261228223000 +0100" stop="20261229005000 +0100" channel="starz-stz9">
-    <title lang="en">Flight</title>
-    <desc lang="en">Hailed as a hero after miraculously landing a doomed plane, an airline pilot faces intense scrutiny over who or what was really at fault.</desc>
-  </programme>
-  <programme start="20261229005000 +0100" stop="20261229030000 +0100" channel="starz-stz9">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
-  </programme>
-  <programme start="20261229030000 +0100" stop="20261229040300 +0100" channel="starz-stz9">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
   <programme start="20261229040300 +0100" stop="20261229062300 +0100" channel="starz-stz9">
     <title lang="en">Star Wars: The Force Awakens</title>
     <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
+  </programme>
+  <programme start="20261229062300 +0100" stop="20261229083800 +0100" channel="starz-stz9">
+    <title lang="en">Van Helsing</title>
+    <desc lang="en">Monster hunter Dr. Van Helsing is sent to Transylvania to vanquish Count Dracula - along with a vampire killer, they battle supernatural predators!</desc>
+  </programme>
+  <programme start="20261229083800 +0100" stop="20261229094500 +0100" channel="starz-stz9">
+    <title lang="en">Another Merry Deranged Holy Unhinged Christmas Affair</title>
+    <desc lang="en">Two couples come together for the holidays, encountering humor, surprises, and plenty of holiday cheer.</desc>
+  </programme>
+  <programme start="20261229094500 +0100" stop="20261229120000 +0100" channel="starz-stz9">
+    <title lang="en">Hostiles</title>
+    <desc lang="en">In 1892, a legendary Army captain reluctantly agrees to escort a Cheyenne chief and his family through dangerous territory.</desc>
+  </programme>
+  <programme start="20261229120000 +0100" stop="20261229135000 +0100" channel="starz-stz9">
+    <title lang="en">Life</title>
+    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
+  </programme>
+  <programme start="20261229135000 +0100" stop="20261229160300 +0100" channel="starz-stz9">
+    <title lang="en">Van Helsing</title>
+    <desc lang="en">Monster hunter Dr. Van Helsing is sent to Transylvania to vanquish Count Dracula - along with a vampire killer, they battle supernatural predators!</desc>
+  </programme>
+  <programme start="20261229160300 +0100" stop="20261229180000 +0100" channel="starz-stz9">
+    <title lang="en">Beast</title>
+    <desc lang="en">When his brother is at risk, a former MMA champ steps back into the ring for a final battle against a fierce reigning champion.</desc>
+  </programme>
+  <programme start="20261229180000 +0100" stop="20261229195200 +0100" channel="starz-stz9">
+    <title lang="en">Forgetting Sarah Marshall</title>
+    <desc lang="en">Dumped by his TV star girlfriend for a rock star, a musician takes a Hawaiian vacation to move on, only to find his ex at the same resort.</desc>
+  </programme>
+  <programme start="20261229195200 +0100" stop="20261229213000 +0100" channel="starz-stz9">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261229213000 +0100" stop="20261229231100 +0100" channel="starz-stz9">
+    <title lang="en">Keanu</title>
+    <desc lang="en">Two cousins must face gangs, hit men, and drug dealers to rescue a kitten that once belonged to an L.A. crime boss and is now wanted by everyone.</desc>
+  </programme>
+  <programme start="20261229231100 +0100" stop="20261230011000 +0100" channel="starz-stz9">
+    <title lang="en">The Bone Collector</title>
+    <desc lang="en">A serial killer leaves cryptic puzzle pieces, forcing quadriplegic ex-detective Lincoln Rhyme and rookie Amelia Donaghy to team up and solve the case.</desc>
+  </programme>
+  <programme start="20261230011000 +0100" stop="20261230030100 +0100" channel="starz-stz9">
+    <title lang="en">Life</title>
+    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
+  </programme>
+  <programme start="20261230030100 +0100" stop="20261230044000 +0100" channel="starz-stz9">
+    <title lang="en">Mutiny</title>
+    <desc lang="en">Framed for his boss's murder, a former marine stows away on a cargo ship, battling mercenaries to uncover a massive international conspiracy.</desc>
+  </programme>
+  <programme start="20261230044000 +0100" stop="20261230064000 +0100" channel="starz-stz9">
+    <title lang="en">Beast</title>
+    <desc lang="en">When his brother is at risk, a former MMA champ steps back into the ring for a final battle against a fierce reigning champion.</desc>
   </programme>
 </tv>
