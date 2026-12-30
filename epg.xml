@@ -77,69 +77,65 @@
     <title lang="en">Star Wars: The Force Awakens</title>
     <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
   </programme>
-  <programme start="20261229052600 +0100" stop="20261229070500 +0100" channel="starz-stz3">
-    <title lang="en">Premium</title>
-    <desc lang="en">Cool, a struggling actor, tries to win back his ex-fiancée before her wedding, learning the biggest role of his life may change everything.</desc>
-  </programme>
-  <programme start="20261229070500 +0100" stop="20261229083700 +0100" channel="starz-stz3">
-    <title lang="en">Blowback</title>
-    <desc lang="en">After witnessing a killer's execution, Detective Morell is shocked when former jurors are murdered with the executed killer's signature messages.</desc>
-  </programme>
-  <programme start="20261229083700 +0100" stop="20261229095500 +0100" channel="starz-stz3">
-    <title lang="en">After Sex</title>
-    <desc lang="en">What do we talk about when sex is over? Eight couples face pleasure, anger, confusion, regret and laughter in intimacy’s emotional aftermath.</desc>
-  </programme>
-  <programme start="20261229095500 +0100" stop="20261229105000 +0100" channel="starz-stz3">
-    <title lang="en">Scandalize My Name</title>
-    <desc lang="en">This potent documentary examines several prominent Black performers in the American film and television industries during the 1950s.</desc>
-  </programme>
-  <programme start="20261229105000 +0100" stop="20261229121800 +0100" channel="starz-stz3">
-    <title lang="en">Motives</title>
-    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
-  </programme>
-  <programme start="20261229121800 +0100" stop="20261229135300 +0100" channel="starz-stz3">
-    <title lang="en">Motives 2: Retribution</title>
-    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
-  </programme>
-  <programme start="20261229135300 +0100" stop="20261229155700 +0100" channel="starz-stz3">
-    <title lang="en">Notorious</title>
-    <desc lang="en">Biggie rises from Brooklyn to rap fame, juggling family, fame, and controversy to become one of hip-hop's greatest MCs.</desc>
-  </programme>
-  <programme start="20261229155700 +0100" stop="20261229173200 +0100" channel="starz-stz3">
-    <title lang="en">Splash City</title>
-    <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
-  </programme>
-  <programme start="20261229173200 +0100" stop="20261229190800 +0100" channel="starz-stz3">
-    <title lang="en">Juice</title>
-    <desc lang="en">Four urban teens become entangled in their quest for power and happiness, which they call &quot;the juice.&quot;</desc>
-  </programme>
-  <programme start="20261229190800 +0100" stop="20261229202900 +0100" channel="starz-stz3">
-    <title lang="en">Welcome to Sudden Death</title>
-    <desc lang="en">When terrorists take a packed arena and kidnap his daughter, an ex-special forces security guard races against the clock to save everyone inside.</desc>
-  </programme>
-  <programme start="20261229202900 +0100" stop="20261229221100 +0100" channel="starz-stz3">
-    <title lang="en">Baby Mama's Club</title>
-    <desc lang="en">When two friends become fathers at the same time, they seek out an eccentric style of counseling to aid them in relationships with their baby mamas.</desc>
-  </programme>
-  <programme start="20261229221100 +0100" stop="20261229233900 +0100" channel="starz-stz3">
-    <title lang="en">Motives</title>
-    <desc lang="en">After Emery Simms betrays his wife for a one-night stand, he learns that in a world of high society and shady business, someone is always watching.</desc>
-  </programme>
-  <programme start="20261229233900 +0100" stop="20261230011400 +0100" channel="starz-stz3">
-    <title lang="en">Motives 2: Retribution</title>
-    <desc lang="en">After a framed convict is killed in prison, his brother uncovers evidence implicating his best friend, pulling him into a deadly web of lies.</desc>
-  </programme>
-  <programme start="20261230011400 +0100" stop="20261230025000 +0100" channel="starz-stz3">
-    <title lang="en">Juice</title>
-    <desc lang="en">Four urban teens become entangled in their quest for power and happiness, which they call &quot;the juice.&quot;</desc>
-  </programme>
-  <programme start="20261230025000 +0100" stop="20261230045400 +0100" channel="starz-stz3">
-    <title lang="en">Notorious</title>
-    <desc lang="en">Biggie rises from Brooklyn to rap fame, juggling family, fame, and controversy to become one of hip-hop's greatest MCs.</desc>
-  </programme>
   <programme start="20261230045400 +0100" stop="20261230062900 +0100" channel="starz-stz3">
     <title lang="en">Splash City</title>
     <desc lang="en">In this gritty crime thriller, two brothers navigate the streets of San Francisco as loyalty and survival are put to the test.</desc>
+  </programme>
+  <programme start="20261230062900 +0100" stop="20261230073000 +0100" channel="starz-stz3">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261230073000 +0100" stop="20261230093800 +0100" channel="starz-stz3">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261230093800 +0100" stop="20261230115800 +0100" channel="starz-stz3">
+    <title lang="en">Get On Up</title>
+    <desc lang="en">A fearless look at the life of James Brown, tracking his rise from childhood poverty to becoming the iconic Godfather of Soul.</desc>
+  </programme>
+  <programme start="20261230115800 +0100" stop="20261230132000 +0100" channel="starz-stz3">
+    <title lang="en">The Knife</title>
+    <desc lang="en">After a home invasion, a young family is pushed to their breaking point as a relentless detective unearths secrets they’ve fought to keep buried.</desc>
+  </programme>
+  <programme start="20261230132000 +0100" stop="20261230144900 +0100" channel="starz-stz3">
+    <title lang="en">Wrapped Up in Christmas</title>
+    <desc lang="en">A cynical mall manager must close struggling stores for Christmas, but unknowingly falls for the substitute mall Santa hired to decorate the mall.</desc>
+  </programme>
+  <programme start="20261230144900 +0100" stop="20261230165800 +0100" channel="starz-stz3">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261230165800 +0100" stop="20261230175900 +0100" channel="starz-stz3">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261230175900 +0100" stop="20261230201900 +0100" channel="starz-stz3">
+    <title lang="en">Get On Up</title>
+    <desc lang="en">A fearless look at the life of James Brown, tracking his rise from childhood poverty to becoming the iconic Godfather of Soul.</desc>
+  </programme>
+  <programme start="20261230201900 +0100" stop="20261230220100 +0100" channel="starz-stz3">
+    <title lang="en">Alex Cross</title>
+    <desc lang="en">A detective faces his darkest case yet: a lethal assassin who tortures victims and tests every limit of his resolve, morality, and physical endurance.</desc>
+  </programme>
+  <programme start="20261230220100 +0100" stop="20261230230200 +0100" channel="starz-stz3">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  </programme>
+  <programme start="20261230230200 +0100" stop="20261231003200 +0100" channel="starz-stz3">
+    <title lang="en">Oscar Shaw</title>
+    <desc lang="en">A retired cop embarks on a quest for vengeance after his best friend's death, determined to achieve justice on his own terms.</desc>
+  </programme>
+  <programme start="20261231003200 +0100" stop="20261231025200 +0100" channel="starz-stz3">
+    <title lang="en">Get On Up</title>
+    <desc lang="en">A fearless look at the life of James Brown, tracking his rise from childhood poverty to becoming the iconic Godfather of Soul.</desc>
+  </programme>
+  <programme start="20261231025200 +0100" stop="20261231050000 +0100" channel="starz-stz3">
+    <title lang="en">Michael</title>
+    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231060100 +0100" channel="starz-stz3">
+    <title lang="en">S3 E5 - Eclipse</title>
+    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
   </programme>
   <programme start="20261230053200 +0100" stop="20261230070600 +0100" channel="starz-stz5">
     <title lang="en">Naked Singularity</title>
@@ -254,69 +250,69 @@
     <title lang="en">Star Wars: The Force Awakens</title>
     <desc lang="en">As a new threat emerges, Rey, a scavenger from the desert, and Finn, a former stormtrooper, team up with Han Solo to find the key to restoring peace.</desc>
   </programme>
-  <programme start="20261229052900 +0100" stop="20261229071100 +0100" channel="starz-stz7">
-    <title lang="en">Goon: Last Of The Enforcers</title>
-    <desc lang="en">An injured hockey enforcer faces retirement when a fierce newcomer threatens his spot as the league's toughest player.</desc>
-  </programme>
-  <programme start="20261229071100 +0100" stop="20261229083300 +0100" channel="starz-stz7">
-    <title lang="en">Hittin' It!</title>
-    <desc lang="en">Two college roommates plan the ultimate beach getaway, but a wild party leaves their borrowed Miami house in ruins days before its owner returns.</desc>
-  </programme>
-  <programme start="20261229083300 +0100" stop="20261229101300 +0100" channel="starz-stz7">
-    <title lang="en">Man About Town</title>
-    <desc lang="en">Jack, a powerful Hollywood agent, joins a self-help class to fix his life—sparking gossip and laughs when word gets out.</desc>
-  </programme>
-  <programme start="20261229101300 +0100" stop="20261229120300 +0100" channel="starz-stz7">
-    <title lang="en">What's Cooking?</title>
-    <desc lang="en">Tensions between family members arise and hilarity ensues when four ethnically diverse Los Angeles families set about preparing a Thanksgiving meal.</desc>
-  </programme>
-  <programme start="20261229120300 +0100" stop="20261229134900 +0100" channel="starz-stz7">
-    <title lang="en">Everybody Wants To Be Italian</title>
-    <desc lang="en">Jake fakes being Italian to impress a stunning woman - leading to a romantic case of mistaken identity that might help him love again.</desc>
-  </programme>
-  <programme start="20261229134900 +0100" stop="20261229152300 +0100" channel="starz-stz7">
-    <title lang="en">How High</title>
-    <desc lang="en">Slacker friends Silas and Jamal land at Harvard, where their outrageous antics and love of partying turn campus life upside down.</desc>
-  </programme>
-  <programme start="20261229152300 +0100" stop="20261229165200 +0100" channel="starz-stz7">
-    <title lang="en">How High 2</title>
-    <desc lang="en">Two jobless friends find a weed bible and mythical bud, but when both are stolen, they race across Atlanta to recover the stash and save their dream.</desc>
-  </programme>
-  <programme start="20261229165200 +0100" stop="20261229182300 +0100" channel="starz-stz7">
-    <title lang="en">The Art of the Steal</title>
-    <desc lang="en">Crunch Calhoun, a third rate motorcycle daredevil and semi-reformed art thief, agrees to pull off one last heist with his conniving brother, Nicky.</desc>
-  </programme>
-  <programme start="20261229182300 +0100" stop="20261229195800 +0100" channel="starz-stz7">
-    <title lang="en">Lay The Favorite</title>
-    <desc lang="en">Beth goes from stripper to sports gambling assistant for Dink in Vegas - only to face the wrath of his jealous wife.</desc>
-  </programme>
-  <programme start="20261229195800 +0100" stop="20261229212700 +0100" channel="starz-stz7">
-    <title lang="en">Phat Beach</title>
-    <desc lang="en">Benny's dull summer job takes a turn when Durrell arrives. They go to the beach to sell sunglasses, but fun and bikinis quickly become the real focus.</desc>
-  </programme>
-  <programme start="20261229212700 +0100" stop="20261229230100 +0100" channel="starz-stz7">
-    <title lang="en">How High</title>
-    <desc lang="en">Slacker friends Silas and Jamal land at Harvard, where their outrageous antics and love of partying turn campus life upside down.</desc>
-  </programme>
-  <programme start="20261229230100 +0100" stop="20261230003000 +0100" channel="starz-stz7">
-    <title lang="en">How High 2</title>
-    <desc lang="en">Two jobless friends find a weed bible and mythical bud, but when both are stolen, they race across Atlanta to recover the stash and save their dream.</desc>
-  </programme>
-  <programme start="20261230003000 +0100" stop="20261230020500 +0100" channel="starz-stz7">
-    <title lang="en">Walk Of Shame</title>
-    <desc lang="en">Stranded in L.A. after a one-night stand, a reporter races to make the biggest job interview of her life - without her phone, ID, car, or money.</desc>
-  </programme>
-  <programme start="20261230020500 +0100" stop="20261230035200 +0100" channel="starz-stz7">
-    <title lang="en">The Break-Up</title>
-    <desc lang="en">After breaking up, Gary and Brooke refuse to give up their condo. Living together as feuding roommates turns their breakup into an all-out battle.</desc>
-  </programme>
-  <programme start="20261230035200 +0100" stop="20261230052700 +0100" channel="starz-stz7">
-    <title lang="en">Lay The Favorite</title>
-    <desc lang="en">Beth goes from stripper to sports gambling assistant for Dink in Vegas - only to face the wrath of his jealous wife.</desc>
-  </programme>
   <programme start="20261230052700 +0100" stop="20261230065800 +0100" channel="starz-stz7">
     <title lang="en">The Art of the Steal</title>
     <desc lang="en">Crunch Calhoun, a third rate motorcycle daredevil and semi-reformed art thief, agrees to pull off one last heist with his conniving brother, Nicky.</desc>
+  </programme>
+  <programme start="20261230065800 +0100" stop="20261230082600 +0100" channel="starz-stz7">
+    <title lang="en">Lesbian Vampire Killers</title>
+    <desc lang="en">Two young lads head out to the country and find themselves stuck in a village where all the women have been enslaved by a legendary vampire curse.</desc>
+  </programme>
+  <programme start="20261230082600 +0100" stop="20261230095400 +0100" channel="starz-stz7">
+    <title lang="en">When Christmas Was Young</title>
+    <desc lang="en">A music manager desperately seeking a hit song falls for a former singer-songwriter while trying to secure the rights to her old Christmas track.</desc>
+  </programme>
+  <programme start="20261230095400 +0100" stop="20261230114100 +0100" channel="starz-stz7">
+    <title lang="en">Roger Dodger</title>
+    <desc lang="en">Roger helps his nephew with a crash course in seduction, only to learn he still has a lot to discover about women and himself.</desc>
+  </programme>
+  <programme start="20261230114100 +0100" stop="20261230132800 +0100" channel="starz-stz7">
+    <title lang="en">The Break-Up</title>
+    <desc lang="en">After breaking up, Gary and Brooke refuse to give up their condo. Living together as feuding roommates turns their breakup into an all-out battle.</desc>
+  </programme>
+  <programme start="20261230132800 +0100" stop="20261230150700 +0100" channel="starz-stz7">
+    <title lang="en">Power Ballad</title>
+    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  </programme>
+  <programme start="20261230150700 +0100" stop="20261230164600 +0100" channel="starz-stz7">
+    <title lang="en">Wanderlust</title>
+    <desc lang="en">After losing his Manhattan job, George and his wife, Linda, hit the road and land at Elysium, a free-spirited community of hippies and nudists.</desc>
+  </programme>
+  <programme start="20261230164600 +0100" stop="20261230181600 +0100" channel="starz-stz7">
+    <title lang="en">Barefoot</title>
+    <desc lang="en">The &quot;black sheep&quot; from a prominent family brings a naive yet charming psychiatric patient home to meet his uptight clan.</desc>
+  </programme>
+  <programme start="20261230181600 +0100" stop="20261230201000 +0100" channel="starz-stz7">
+    <title lang="en">Dudes &amp; Dragons</title>
+    <desc lang="en">When an evil wizard ravages the land with an army of dragons, it's up to two brothers to fight back and save the damsel in distress.</desc>
+  </programme>
+  <programme start="20261230201000 +0100" stop="20261230214900 +0100" channel="starz-stz7">
+    <title lang="en">Power Ballad</title>
+    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  </programme>
+  <programme start="20261230214900 +0100" stop="20261230231500 +0100" channel="starz-stz7">
+    <title lang="en">Knights Of Badassdom</title>
+    <desc lang="en">When a LARPing adventure unleashes a deadly demon, three friends must become real heroes to survive a fantasy that's suddenly all too real.</desc>
+  </programme>
+  <programme start="20261230231500 +0100" stop="20261231005300 +0100" channel="starz-stz7">
+    <title lang="en">Home Again</title>
+    <desc lang="en">A single mother in Los Angeles experiences an unexpected twist in her life when she invites three young men to live with her.</desc>
+  </programme>
+  <programme start="20261231005300 +0100" stop="20261231023200 +0100" channel="starz-stz7">
+    <title lang="en">Wanderlust</title>
+    <desc lang="en">After losing his Manhattan job, George and his wife, Linda, hit the road and land at Elysium, a free-spirited community of hippies and nudists.</desc>
+  </programme>
+  <programme start="20261231023200 +0100" stop="20261231041100 +0100" channel="starz-stz7">
+    <title lang="en">Power Ballad</title>
+    <desc lang="en">A past-his-prime wedding singer bonds with a fading boy-band star, but when his song reignites the star's career, he risks everything for recognition.</desc>
+  </programme>
+  <programme start="20261231041100 +0100" stop="20261231054100 +0100" channel="starz-stz7">
+    <title lang="en">Barefoot</title>
+    <desc lang="en">The &quot;black sheep&quot; from a prominent family brings a naive yet charming psychiatric patient home to meet his uptight clan.</desc>
+  </programme>
+  <programme start="20261231054100 +0100" stop="20261231072400 +0100" channel="starz-stz7">
+    <title lang="en">The Details</title>
+    <desc lang="en">When a family of raccoons discover Jeff and Nealy's backyard, the pest problem causes a chain reaction of domestic mayhem.</desc>
   </programme>
   <programme start="20261230053700 +0100" stop="20261230071900 +0100" channel="starz-stz8">
     <title lang="en">The Night Before</title>
