@@ -21,149 +21,129 @@
   <channel id="starz-stz9">
     <display-name>STARZ Encore (STZ9)</display-name>
   </channel>
-  <programme start="20270101054600 +0100" stop="20270101064700 +0100" channel="starz-stz1">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20270101064700 +0100" stop="20270101082700 +0100" channel="starz-stz1">
-    <title lang="en">Fall 2: Deadpoint</title>
-    <desc lang="en">Grieving her sister Shiloh's death, Jax and Shiloh's friend climb Mount Kwan in Thailand. When a rockslide traps them, Jax must fight to survive.</desc>
-  </programme>
-  <programme start="20270101082700 +0100" stop="20270101102900 +0100" channel="starz-stz1">
-    <title lang="en">The Snowman</title>
-    <desc lang="en">Detective Harry Hole delves into the case of a missing woman, with a chilling clue: her scarf is draped around a sinister snowman.</desc>
-  </programme>
-  <programme start="20270101102900 +0100" stop="20270101120000 +0100" channel="starz-stz1">
-    <title lang="en">The Mortician</title>
-    <desc lang="en">A solitary mortician's life is turned upside down when a boy shows up at his doorstep after witnessing his mother's murder.</desc>
-  </programme>
-  <programme start="20270101120000 +0100" stop="20270101134000 +0100" channel="starz-stz1">
-    <title lang="en">In The Grey</title>
-    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
-  </programme>
-  <programme start="20270101134000 +0100" stop="20270101152000 +0100" channel="starz-stz1">
-    <title lang="en">The Last Kiss</title>
-    <desc lang="en">Cursed to foresee the death of anyone she kisses, a girl races to unmask a killer targeting her friends before her crush becomes the next victim.</desc>
-  </programme>
-  <programme start="20270101152000 +0100" stop="20270101170000 +0100" channel="starz-stz1">
-    <title lang="en">Fall 2: Deadpoint</title>
-    <desc lang="en">Grieving her sister Shiloh's death, Jax and Shiloh's friend climb Mount Kwan in Thailand. When a rockslide traps them, Jax must fight to survive.</desc>
-  </programme>
-  <programme start="20270101170000 +0100" stop="20270101174700 +0100" channel="starz-stz1">
-    <title lang="en">S1 E1 - Clean Entry</title>
-    <desc lang="en">After a fatal decision costs him his career, Hondo Harrelson gets one shot at redemption: build a brand-new S.W.A.T. unit from LA's overlooked talent.</desc>
-  </programme>
-  <programme start="20270101174700 +0100" stop="20270101183600 +0100" channel="starz-stz1">
-    <title lang="en">S1 E2 - Take the Shot</title>
-    <desc lang="en">Taking point as Scout for the first time, Malik faces an impossible call; one that will haunt him, and the squad, long after the smoke clears.</desc>
-  </programme>
-  <programme start="20270101183600 +0100" stop="20270101192500 +0100" channel="starz-stz1">
-    <title lang="en">S1 E3 - Burn Zone</title>
-    <desc lang="en">When a decision Hondo made comes back to bite him, he realizes someone close to him may already know more than they're letting on.</desc>
-  </programme>
-  <programme start="20270101192500 +0100" stop="20270101201500 +0100" channel="starz-stz1">
-    <title lang="en">S1 E4 - Get Clear</title>
-    <desc lang="en">Called before a Force Review Board after a chaotic ICE raid, Hondo uncovers footage that changes everything he thought he knew about his squad.</desc>
-  </programme>
-  <programme start="20270101201500 +0100" stop="20270101210000 +0100" channel="starz-stz1">
-    <title lang="en">S1 E5 - Molotov Cocktail Attire</title>
-    <desc lang="en">The Exiles race to protect a targeted dignitary at a gala. Malik's growing web of secrets puts him on a collision course with the rest of the team.</desc>
-  </programme>
-  <programme start="20270101210000 +0100" stop="20270101214800 +0100" channel="starz-stz1">
-    <title lang="en">S1 E6 - Hate Crime</title>
-    <desc lang="en">Pulled back undercover by the FBI, Jude infiltrates a white supremacist crew, forcing the Exiles to question if they can still trust him.</desc>
-  </programme>
-  <programme start="20270101214800 +0100" stop="20270101223500 +0100" channel="starz-stz1">
-    <title lang="en">S1 E7 - The Project</title>
-    <desc lang="en">Malik's abrupt transfer sends shockwaves through the squad, but only Hondo and Ethan know just how deep undercover he's about to go.</desc>
-  </programme>
-  <programme start="20270101223500 +0100" stop="20270101232200 +0100" channel="starz-stz1">
-    <title lang="en">S1 E8 - Edgemont</title>
-    <desc lang="en">A school lockdown turns personal when an AI-radicalized student targets his old campus. The Exiles realize the real threat may be wearing a badge.</desc>
-  </programme>
-  <programme start="20270101232200 +0100" stop="20270102001000 +0100" channel="starz-stz1">
-    <title lang="en">S1 E9 - The Vault</title>
-    <desc lang="en">Hondo is pulled into an off-the-books mission after a conspiracy surfaces. As the Exiles close in on the truth, the line between ally and enemy blurs.</desc>
-  </programme>
-  <programme start="20270102001000 +0100" stop="20270102010000 +0100" channel="starz-stz1">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20270102010000 +0100" stop="20270102020100 +0100" channel="starz-stz1">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20270102020100 +0100" stop="20270102032500 +0100" channel="starz-stz1">
-    <title lang="en">S3 E6 - Nine Nights</title>
-    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
-  </programme>
-  <programme start="20270102032500 +0100" stop="20270102044900 +0100" channel="starz-stz1">
-    <title lang="en">S3 E6 - Nine Nights</title>
-    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
-  </programme>
   <programme start="20270102044900 +0100" stop="20270102061500 +0100" channel="starz-stz1">
     <title lang="en">S3 E6 - Nine Nights</title>
     <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
   </programme>
-  <programme start="20270101050000 +0100" stop="20270101060100 +0100" channel="starz-stz3">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  <programme start="20270102061500 +0100" stop="20270102073900 +0100" channel="starz-stz1">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
   </programme>
-  <programme start="20270101060100 +0100" stop="20270101080600 +0100" channel="starz-stz3">
-    <title lang="en">Waiting To Exhale</title>
-    <desc lang="en">Four successful Black women navigate their romantic relationships, each bringing a unique perspective to their experiences with men.</desc>
+  <programme start="20270102073900 +0100" stop="20270102094100 +0100" channel="starz-stz1">
+    <title lang="en">Collateral</title>
+    <desc lang="en">A meticulous hitman hires a cabbie for a night of five contract kills, pulling the unsuspecting driver into danger that will change them both forever.</desc>
   </programme>
-  <programme start="20270101080600 +0100" stop="20270101090700 +0100" channel="starz-stz3">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  <programme start="20270102094100 +0100" stop="20270102110500 +0100" channel="starz-stz1">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
   </programme>
-  <programme start="20270101090700 +0100" stop="20270101104600 +0100" channel="starz-stz3">
-    <title lang="en">New Jersey Drive</title>
-    <desc lang="en">On the streets of Newark, NJ, two teenagers decide to start carjacking for fun and profit - but soon find themselves the target of every cop in town.</desc>
+  <programme start="20270102110500 +0100" stop="20270102131000 +0100" channel="starz-stz1">
+    <title lang="en">Hot Fuzz</title>
+    <desc lang="en">When elite cop Nicholas Angel is sent to a sleepy village, suspicious deaths force him and his bumbling partner into action.</desc>
   </programme>
-  <programme start="20270101104600 +0100" stop="20270101122500 +0100" channel="starz-stz3">
-    <title lang="en">Little Man</title>
-    <desc lang="en">A pint-sized thief hides a diamond in a woman's bag, then pretends to be her baby. Chaos, diapers, and laughs follow as he tries to grab it back!</desc>
+  <programme start="20270102131000 +0100" stop="20270102150500 +0100" channel="starz-stz1">
+    <title lang="en">Stomp The Yard</title>
+    <desc lang="en">Struggling to heal after his brother's death, a talented street dancer joins a Southern fraternity's step team to battle for a national championship.</desc>
   </programme>
-  <programme start="20270101122500 +0100" stop="20270101141100 +0100" channel="starz-stz3">
-    <title lang="en">Tower Heist</title>
-    <desc lang="en">After discovering they've been swindled by their wealthy boss, a group of hard-working men plot to rob his high-rise residence and get their revenge.</desc>
+  <programme start="20270102150500 +0100" stop="20270102164500 +0100" channel="starz-stz1">
+    <title lang="en">Baby Mama</title>
+    <desc lang="en">A successful, single businesswoman who dreams of having a baby discovers she's infertile and hires a working class woman to be her unlikely surrogate.</desc>
   </programme>
-  <programme start="20270101141100 +0100" stop="20270101162000 +0100" channel="starz-stz3">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  <programme start="20270102164500 +0100" stop="20270102183600 +0100" channel="starz-stz1">
+    <title lang="en">Life</title>
+    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
   </programme>
-  <programme start="20270101162000 +0100" stop="20270101181000 +0100" channel="starz-stz3">
-    <title lang="en">White Chicks</title>
-    <desc lang="en">After a botched drug bust, two FBI agents are forced to go deep undercover as blonde hotel heiresses to protect the socialites from a kidnapping plot.</desc>
+  <programme start="20270102183600 +0100" stop="20270102200000 +0100" channel="starz-stz1">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
   </programme>
-  <programme start="20270101181000 +0100" stop="20270101201500 +0100" channel="starz-stz3">
-    <title lang="en">Waiting To Exhale</title>
-    <desc lang="en">Four successful Black women navigate their romantic relationships, each bringing a unique perspective to their experiences with men.</desc>
+  <programme start="20270102200000 +0100" stop="20270102214000 +0100" channel="starz-stz1">
+    <title lang="en">Fall 2: Deadpoint</title>
+    <desc lang="en">Grieving her sister Shiloh's death, Jax and Shiloh's friend climb Mount Kwan in Thailand. When a rockslide traps them, Jax must fight to survive.</desc>
   </programme>
-  <programme start="20270101201500 +0100" stop="20270101211600 +0100" channel="starz-stz3">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  <programme start="20270102214000 +0100" stop="20270102230100 +0100" channel="starz-stz1">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
   </programme>
-  <programme start="20270101211600 +0100" stop="20270101225500 +0100" channel="starz-stz3">
-    <title lang="en">Little Man</title>
-    <desc lang="en">A pint-sized thief hides a diamond in a woman's bag, then pretends to be her baby. Chaos, diapers, and laughs follow as he tries to grab it back!</desc>
+  <programme start="20270102230100 +0100" stop="20270103004600 +0100" channel="starz-stz1">
+    <title lang="en">Get Out</title>
+    <desc lang="en">When a young Black photographer visits his white girlfriend's family estate, he becomes ensnared in the more sinister, real reason for the invitation.</desc>
   </programme>
-  <programme start="20270101225500 +0100" stop="20270102004500 +0100" channel="starz-stz3">
-    <title lang="en">White Chicks</title>
-    <desc lang="en">After a botched drug bust, two FBI agents are forced to go deep undercover as blonde hotel heiresses to protect the socialites from a kidnapping plot.</desc>
+  <programme start="20270103004600 +0100" stop="20270103021000 +0100" channel="starz-stz1">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
   </programme>
-  <programme start="20270102004500 +0100" stop="20270102025400 +0100" channel="starz-stz3">
-    <title lang="en">Michael</title>
-    <desc lang="en">An intimate portrait of Michael Jackson’s rise from child prodigy to global icon, revealing the man behind the music.</desc>
+  <programme start="20270103021000 +0100" stop="20270103040000 +0100" channel="starz-stz1">
+    <title lang="en">Fall</title>
+    <desc lang="en">Stranded 2,000 feet at the top of a remote tower, two expert climbers are put to the ultimate test as they desperately fight to survive the elements.</desc>
   </programme>
-  <programme start="20270102025400 +0100" stop="20270102050100 +0100" channel="starz-stz3">
-    <title lang="en">Gridiron Gang</title>
-    <desc lang="en">A probation officer forms a detention center football team to teach troubled teens discipline and keep them off the streets.</desc>
+  <programme start="20270103040000 +0100" stop="20270103054000 +0100" channel="starz-stz1">
+    <title lang="en">Fall 2: Deadpoint</title>
+    <desc lang="en">Grieving her sister Shiloh's death, Jax and Shiloh's friend climb Mount Kwan in Thailand. When a rockslide traps them, Jax must fight to survive.</desc>
+  </programme>
+  <programme start="20270103054000 +0100" stop="20270103070500 +0100" channel="starz-stz1">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
   </programme>
   <programme start="20270102050100 +0100" stop="20270102064600 +0100" channel="starz-stz3">
     <title lang="en">Tower Heist</title>
     <desc lang="en">After discovering they've been swindled by their wealthy boss, a group of hard-working men plot to rob his high-rise residence and get their revenge.</desc>
+  </programme>
+  <programme start="20270102064600 +0100" stop="20270102080900 +0100" channel="starz-stz3">
+    <title lang="en">4Play</title>
+    <desc lang="en">Successful Chicago lounge owner Todd dates three women at once, until an unexpected connection between them turns his plan upside down.</desc>
+  </programme>
+  <programme start="20270102080900 +0100" stop="20270102090400 +0100" channel="starz-stz3">
+    <title lang="en">Scandalize My Name</title>
+    <desc lang="en">This potent documentary examines several prominent Black performers in the American film and television industries during the 1950s.</desc>
+  </programme>
+  <programme start="20270102090400 +0100" stop="20270102113200 +0100" channel="starz-stz3">
+    <title lang="en">Straight Outta Compton</title>
+    <desc lang="en">Emerging from Compton's tough streets in the mid-1980s, the group NWA transforms culture with their groundbreaking music and vivid stories of life.</desc>
+  </programme>
+  <programme start="20270102113200 +0100" stop="20270102132000 +0100" channel="starz-stz3">
+    <title lang="en">The Wood</title>
+    <desc lang="en">Hours before his wedding, Roland leans on his friends as they revisit growing up in Inglewood, where hard lessons and missteps shaped him.</desc>
+  </programme>
+  <programme start="20270102132000 +0100" stop="20270102144400 +0100" channel="starz-stz3">
+    <title lang="en">Saturday Church</title>
+    <desc lang="en">A 14 year-old struggling with gender identity and religion begins to use fantasy to escape life in the inner city and find passion in the process.</desc>
+  </programme>
+  <programme start="20270102144400 +0100" stop="20270102161400 +0100" channel="starz-stz3">
+    <title lang="en">Don't Be A Menace To South Central While Drinking Your Juice In The Hood</title>
+    <desc lang="en">A Los Angeles teen with an irresponsible father seeks guidance from a cousin whose weapons color-coordinate with his sneakers.</desc>
+  </programme>
+  <programme start="20270102161400 +0100" stop="20270102184200 +0100" channel="starz-stz3">
+    <title lang="en">Straight Outta Compton</title>
+    <desc lang="en">Emerging from Compton's tough streets in the mid-1980s, the group NWA transforms culture with their groundbreaking music and vivid stories of life.</desc>
+  </programme>
+  <programme start="20270102184200 +0100" stop="20270102203500 +0100" channel="starz-stz3">
+    <title lang="en">The Distinguished Gentleman</title>
+    <desc lang="en">A man cons his way into Congress. Once elected, he learns the game and fights back the only way he knows - with a con.</desc>
+  </programme>
+  <programme start="20270102203500 +0100" stop="20270102222300 +0100" channel="starz-stz3">
+    <title lang="en">The Wood</title>
+    <desc lang="en">Hours before his wedding, Roland leans on his friends as they revisit growing up in Inglewood, where hard lessons and missteps shaped him.</desc>
+  </programme>
+  <programme start="20270102222300 +0100" stop="20270102235300 +0100" channel="starz-stz3">
+    <title lang="en">Don't Be A Menace To South Central While Drinking Your Juice In The Hood</title>
+    <desc lang="en">A Los Angeles teen with an irresponsible father seeks guidance from a cousin whose weapons color-coordinate with his sneakers.</desc>
+  </programme>
+  <programme start="20270102235300 +0100" stop="20270103011700 +0100" channel="starz-stz3">
+    <title lang="en">Saturday Church</title>
+    <desc lang="en">A 14 year-old struggling with gender identity and religion begins to use fantasy to escape life in the inner city and find passion in the process.</desc>
+  </programme>
+  <programme start="20270103011700 +0100" stop="20270103031000 +0100" channel="starz-stz3">
+    <title lang="en">The Distinguished Gentleman</title>
+    <desc lang="en">A man cons his way into Congress. Once elected, he learns the game and fights back the only way he knows - with a con.</desc>
+  </programme>
+  <programme start="20270103031000 +0100" stop="20270103053800 +0100" channel="starz-stz3">
+    <title lang="en">Straight Outta Compton</title>
+    <desc lang="en">Emerging from Compton's tough streets in the mid-1980s, the group NWA transforms culture with their groundbreaking music and vivid stories of life.</desc>
+  </programme>
+  <programme start="20270103053800 +0100" stop="20270103070800 +0100" channel="starz-stz3">
+    <title lang="en">Don't Be A Menace To South Central While Drinking Your Juice In The Hood</title>
+    <desc lang="en">A Los Angeles teen with an irresponsible father seeks guidance from a cousin whose weapons color-coordinate with his sneakers.</desc>
   </programme>
   <programme start="20270101055000 +0100" stop="20270101072300 +0100" channel="starz-stz5">
     <title lang="en">Dummy</title>
@@ -226,87 +206,67 @@
     <title lang="en">Fear</title>
     <desc lang="en">A teenage girl falls for a charming young man - but when she tries to end the relationship, he reveals his brutal, disturbing side.</desc>
   </programme>
-  <programme start="20270101054600 +0100" stop="20270101064700 +0100" channel="starz-stz6">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20270101064700 +0100" stop="20270101082700 +0100" channel="starz-stz6">
-    <title lang="en">Fall 2: Deadpoint</title>
-    <desc lang="en">Grieving her sister Shiloh's death, Jax and Shiloh's friend climb Mount Kwan in Thailand. When a rockslide traps them, Jax must fight to survive.</desc>
-  </programme>
-  <programme start="20270101082700 +0100" stop="20270101102900 +0100" channel="starz-stz6">
-    <title lang="en">The Snowman</title>
-    <desc lang="en">Detective Harry Hole delves into the case of a missing woman, with a chilling clue: her scarf is draped around a sinister snowman.</desc>
-  </programme>
-  <programme start="20270101102900 +0100" stop="20270101120000 +0100" channel="starz-stz6">
-    <title lang="en">The Mortician</title>
-    <desc lang="en">A solitary mortician's life is turned upside down when a boy shows up at his doorstep after witnessing his mother's murder.</desc>
-  </programme>
-  <programme start="20270101120000 +0100" stop="20270101134000 +0100" channel="starz-stz6">
-    <title lang="en">In The Grey</title>
-    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
-  </programme>
-  <programme start="20270101134000 +0100" stop="20270101152000 +0100" channel="starz-stz6">
-    <title lang="en">The Last Kiss</title>
-    <desc lang="en">Cursed to foresee the death of anyone she kisses, a girl races to unmask a killer targeting her friends before her crush becomes the next victim.</desc>
-  </programme>
-  <programme start="20270101152000 +0100" stop="20270101170000 +0100" channel="starz-stz6">
-    <title lang="en">Fall 2: Deadpoint</title>
-    <desc lang="en">Grieving her sister Shiloh's death, Jax and Shiloh's friend climb Mount Kwan in Thailand. When a rockslide traps them, Jax must fight to survive.</desc>
-  </programme>
-  <programme start="20270101170000 +0100" stop="20270101174700 +0100" channel="starz-stz6">
-    <title lang="en">S1 E1 - Clean Entry</title>
-    <desc lang="en">After a fatal decision costs him his career, Hondo Harrelson gets one shot at redemption: build a brand-new S.W.A.T. unit from LA's overlooked talent.</desc>
-  </programme>
-  <programme start="20270101174700 +0100" stop="20270101183600 +0100" channel="starz-stz6">
-    <title lang="en">S1 E2 - Take the Shot</title>
-    <desc lang="en">Taking point as Scout for the first time, Malik faces an impossible call; one that will haunt him, and the squad, long after the smoke clears.</desc>
-  </programme>
-  <programme start="20270101183600 +0100" stop="20270101192500 +0100" channel="starz-stz6">
-    <title lang="en">S1 E3 - Burn Zone</title>
-    <desc lang="en">When a decision Hondo made comes back to bite him, he realizes someone close to him may already know more than they're letting on.</desc>
-  </programme>
-  <programme start="20270101192500 +0100" stop="20270101201500 +0100" channel="starz-stz6">
-    <title lang="en">S1 E4 - Get Clear</title>
-    <desc lang="en">Called before a Force Review Board after a chaotic ICE raid, Hondo uncovers footage that changes everything he thought he knew about his squad.</desc>
-  </programme>
-  <programme start="20270101201500 +0100" stop="20270101210000 +0100" channel="starz-stz6">
-    <title lang="en">S1 E5 - Molotov Cocktail Attire</title>
-    <desc lang="en">The Exiles race to protect a targeted dignitary at a gala. Malik's growing web of secrets puts him on a collision course with the rest of the team.</desc>
-  </programme>
-  <programme start="20270101210000 +0100" stop="20270101214800 +0100" channel="starz-stz6">
-    <title lang="en">S1 E6 - Hate Crime</title>
-    <desc lang="en">Pulled back undercover by the FBI, Jude infiltrates a white supremacist crew, forcing the Exiles to question if they can still trust him.</desc>
-  </programme>
-  <programme start="20270101214800 +0100" stop="20270101223500 +0100" channel="starz-stz6">
-    <title lang="en">S1 E7 - The Project</title>
-    <desc lang="en">Malik's abrupt transfer sends shockwaves through the squad, but only Hondo and Ethan know just how deep undercover he's about to go.</desc>
-  </programme>
-  <programme start="20270101223500 +0100" stop="20270101232200 +0100" channel="starz-stz6">
-    <title lang="en">S1 E8 - Edgemont</title>
-    <desc lang="en">A school lockdown turns personal when an AI-radicalized student targets his old campus. The Exiles realize the real threat may be wearing a badge.</desc>
-  </programme>
-  <programme start="20270101232200 +0100" stop="20270102001000 +0100" channel="starz-stz6">
-    <title lang="en">S1 E9 - The Vault</title>
-    <desc lang="en">Hondo is pulled into an off-the-books mission after a conspiracy surfaces. As the Exiles close in on the truth, the line between ally and enemy blurs.</desc>
-  </programme>
-  <programme start="20270102001000 +0100" stop="20270102010000 +0100" channel="starz-stz6">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20270102010000 +0100" stop="20270102020100 +0100" channel="starz-stz6">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20270102020100 +0100" stop="20270102032500 +0100" channel="starz-stz6">
-    <title lang="en">S3 E6 - Nine Nights</title>
-    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
-  </programme>
-  <programme start="20270102032500 +0100" stop="20270102044900 +0100" channel="starz-stz6">
-    <title lang="en">S3 E6 - Nine Nights</title>
-    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
-  </programme>
   <programme start="20270102044900 +0100" stop="20270102061500 +0100" channel="starz-stz6">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
+  </programme>
+  <programme start="20270102061500 +0100" stop="20270102073900 +0100" channel="starz-stz6">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
+  </programme>
+  <programme start="20270102073900 +0100" stop="20270102094100 +0100" channel="starz-stz6">
+    <title lang="en">Collateral</title>
+    <desc lang="en">A meticulous hitman hires a cabbie for a night of five contract kills, pulling the unsuspecting driver into danger that will change them both forever.</desc>
+  </programme>
+  <programme start="20270102094100 +0100" stop="20270102110500 +0100" channel="starz-stz6">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
+  </programme>
+  <programme start="20270102110500 +0100" stop="20270102131000 +0100" channel="starz-stz6">
+    <title lang="en">Hot Fuzz</title>
+    <desc lang="en">When elite cop Nicholas Angel is sent to a sleepy village, suspicious deaths force him and his bumbling partner into action.</desc>
+  </programme>
+  <programme start="20270102131000 +0100" stop="20270102150500 +0100" channel="starz-stz6">
+    <title lang="en">Stomp The Yard</title>
+    <desc lang="en">Struggling to heal after his brother's death, a talented street dancer joins a Southern fraternity's step team to battle for a national championship.</desc>
+  </programme>
+  <programme start="20270102150500 +0100" stop="20270102164500 +0100" channel="starz-stz6">
+    <title lang="en">Baby Mama</title>
+    <desc lang="en">A successful, single businesswoman who dreams of having a baby discovers she's infertile and hires a working class woman to be her unlikely surrogate.</desc>
+  </programme>
+  <programme start="20270102164500 +0100" stop="20270102183600 +0100" channel="starz-stz6">
+    <title lang="en">Life</title>
+    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
+  </programme>
+  <programme start="20270102183600 +0100" stop="20270102200000 +0100" channel="starz-stz6">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
+  </programme>
+  <programme start="20270102200000 +0100" stop="20270102214000 +0100" channel="starz-stz6">
+    <title lang="en">Fall 2: Deadpoint</title>
+    <desc lang="en">Grieving her sister Shiloh's death, Jax and Shiloh's friend climb Mount Kwan in Thailand. When a rockslide traps them, Jax must fight to survive.</desc>
+  </programme>
+  <programme start="20270102214000 +0100" stop="20270102230100 +0100" channel="starz-stz6">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
+  </programme>
+  <programme start="20270102230100 +0100" stop="20270103004600 +0100" channel="starz-stz6">
+    <title lang="en">Get Out</title>
+    <desc lang="en">When a young Black photographer visits his white girlfriend's family estate, he becomes ensnared in the more sinister, real reason for the invitation.</desc>
+  </programme>
+  <programme start="20270103004600 +0100" stop="20270103021000 +0100" channel="starz-stz6">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
+  </programme>
+  <programme start="20270103021000 +0100" stop="20270103040000 +0100" channel="starz-stz6">
+    <title lang="en">Fall</title>
+    <desc lang="en">Stranded 2,000 feet at the top of a remote tower, two expert climbers are put to the ultimate test as they desperately fight to survive the elements.</desc>
+  </programme>
+  <programme start="20270103040000 +0100" stop="20270103054000 +0100" channel="starz-stz6">
+    <title lang="en">Fall 2: Deadpoint</title>
+    <desc lang="en">Grieving her sister Shiloh's death, Jax and Shiloh's friend climb Mount Kwan in Thailand. When a rockslide traps them, Jax must fight to survive.</desc>
+  </programme>
+  <programme start="20270103054000 +0100" stop="20270103070500 +0100" channel="starz-stz6">
     <title lang="en">S3 E6 - Nine Nights</title>
     <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
   </programme>
@@ -374,144 +334,119 @@
     <title lang="en">First Sunday</title>
     <desc lang="en">Two desperate men try to rob a church, but when the money disappears, they hold the congregation hostage to find out who stole it first.</desc>
   </programme>
-  <programme start="20270101043900 +0100" stop="20270101063300 +0100" channel="starz-stz8">
-    <title lang="en">The Furious</title>
-    <desc lang="en">When his daughter is kidnapped and police fail him, Wang Wei joins forces with a journalist, launching a ruthless fight against a criminal network.
-</desc>
-  </programme>
-  <programme start="20270101063300 +0100" stop="20270101073400 +0100" channel="starz-stz8">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20270101073400 +0100" stop="20270101092300 +0100" channel="starz-stz8">
-    <title lang="en">Black And Blue</title>
-    <desc lang="en">A rookie cop accidentally records corrupt officers committing murder. Hunted by rogue cops and criminals, she relies on an ally to survive.</desc>
-  </programme>
-  <programme start="20270101092300 +0100" stop="20270101105500 +0100" channel="starz-stz8">
-    <title lang="en">Sucker Punch</title>
-    <desc lang="en">Buchinsky seeks revenge on the fighter who knocked him out. When they go toe to toe, he'll make sure his fists do the talking.</desc>
-  </programme>
-  <programme start="20270101105500 +0100" stop="20270101124600 +0100" channel="starz-stz8">
-    <title lang="en">Speak No Evil</title>
-    <desc lang="en">A family accepts an invitation to spend a weekend at a secluded country home, only to discover unsettling truths about their hosts as the days unfold.</desc>
-  </programme>
-  <programme start="20270101124600 +0100" stop="20270101152000 +0100" channel="starz-stz8">
-    <title lang="en">Inglourious Basterds</title>
-    <desc lang="en">A redneck officer leads an all-Jewish squad into World War II France to kill as many Nazis as possible and spread fear throughout the Axis powers.</desc>
-  </programme>
-  <programme start="20270101152000 +0100" stop="20270101165800 +0100" channel="starz-stz8">
-    <title lang="en">In The Grey</title>
-    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
-  </programme>
-  <programme start="20270101165800 +0100" stop="20270101192000 +0100" channel="starz-stz8">
-    <title lang="en">Avengers: Age Of Ultron</title>
-    <desc lang="en">From Marvel Studios: An A.I. known as Ultron has the promise to bring world peace. But when Ultron turns against humanity, The Avengers must assemble.</desc>
-  </programme>
-  <programme start="20270101192000 +0100" stop="20270101204900 +0100" channel="starz-stz8">
-    <title lang="en">Paper Heart</title>
-    <desc lang="en">Charlyne Yi questions love while traveling the country. But when she meets Michael Cera, her investigation clashes with her own budding relationship.</desc>
-  </programme>
-  <programme start="20270101204900 +0100" stop="20270101230000 +0100" channel="starz-stz8">
-    <title lang="en">Dreamgirls</title>
-    <desc lang="en">Three singers in the 1960s rise to fame as &quot;The Dreams,&quot; but success and jealousy test their friendship and reveal the cost of chasing stardom.</desc>
-  </programme>
-  <programme start="20270101230000 +0100" stop="20270102000100 +0100" channel="starz-stz8">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20270102000100 +0100" stop="20270102015000 +0100" channel="starz-stz8">
-    <title lang="en">Black And Blue</title>
-    <desc lang="en">A rookie cop accidentally records corrupt officers committing murder. Hunted by rogue cops and criminals, she relies on an ally to survive.</desc>
-  </programme>
-  <programme start="20270102015000 +0100" stop="20270102032800 +0100" channel="starz-stz8">
-    <title lang="en">In The Grey</title>
-    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
-  </programme>
   <programme start="20270102032800 +0100" stop="20270102060200 +0100" channel="starz-stz8">
     <title lang="en">Inglourious Basterds</title>
     <desc lang="en">A redneck officer leads an all-Jewish squad into World War II France to kill as many Nazis as possible and spread fear throughout the Axis powers.</desc>
   </programme>
-  <programme start="20270101054600 +0100" stop="20270101064700 +0100" channel="starz-stz9">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
+  <programme start="20270102060200 +0100" stop="20270102073400 +0100" channel="starz-stz8">
+    <title lang="en">Sucker Punch</title>
+    <desc lang="en">Buchinsky seeks revenge on the fighter who knocked him out. When they go toe to toe, he'll make sure his fists do the talking.</desc>
   </programme>
-  <programme start="20270101064700 +0100" stop="20270101082700 +0100" channel="starz-stz9">
-    <title lang="en">Fall 2: Deadpoint</title>
-    <desc lang="en">Grieving her sister Shiloh's death, Jax and Shiloh's friend climb Mount Kwan in Thailand. When a rockslide traps them, Jax must fight to survive.</desc>
-  </programme>
-  <programme start="20270101082700 +0100" stop="20270101102900 +0100" channel="starz-stz9">
-    <title lang="en">The Snowman</title>
-    <desc lang="en">Detective Harry Hole delves into the case of a missing woman, with a chilling clue: her scarf is draped around a sinister snowman.</desc>
-  </programme>
-  <programme start="20270101102900 +0100" stop="20270101120000 +0100" channel="starz-stz9">
-    <title lang="en">The Mortician</title>
-    <desc lang="en">A solitary mortician's life is turned upside down when a boy shows up at his doorstep after witnessing his mother's murder.</desc>
-  </programme>
-  <programme start="20270101120000 +0100" stop="20270101134000 +0100" channel="starz-stz9">
-    <title lang="en">In The Grey</title>
-    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
-  </programme>
-  <programme start="20270101134000 +0100" stop="20270101152000 +0100" channel="starz-stz9">
+  <programme start="20270102073400 +0100" stop="20270102091200 +0100" channel="starz-stz8">
     <title lang="en">The Last Kiss</title>
     <desc lang="en">Cursed to foresee the death of anyone she kisses, a girl races to unmask a killer targeting her friends before her crush becomes the next victim.</desc>
   </programme>
-  <programme start="20270101152000 +0100" stop="20270101170000 +0100" channel="starz-stz9">
+  <programme start="20270102091200 +0100" stop="20270102112300 +0100" channel="starz-stz8">
+    <title lang="en">Dreamgirls</title>
+    <desc lang="en">Three singers in the 1960s rise to fame as &quot;The Dreams,&quot; but success and jealousy test their friendship and reveal the cost of chasing stardom.</desc>
+  </programme>
+  <programme start="20270102112300 +0100" stop="20270102130100 +0100" channel="starz-stz8">
+    <title lang="en">In The Grey</title>
+    <desc lang="en">A covert team is sent to recover a billion-dollar fortune, but the mission spirals into a high-stakes battle of strategy, deception, and survival.</desc>
+  </programme>
+  <programme start="20270102130100 +0100" stop="20270102152300 +0100" channel="starz-stz8">
+    <title lang="en">Avengers: Age Of Ultron</title>
+    <desc lang="en">From Marvel Studios: An A.I. known as Ultron has the promise to bring world peace. But when Ultron turns against humanity, The Avengers must assemble.</desc>
+  </programme>
+  <programme start="20270102152300 +0100" stop="20270102183100 +0100" channel="starz-stz8">
+    <title lang="en">King Kong</title>
+    <desc lang="en">Actress Ann Darrow meets Kong, a giant gorilla on a lost island. Captured and brought to New York, Kong must fight for his survival.</desc>
+  </programme>
+  <programme start="20270102183100 +0100" stop="20270102202600 +0100" channel="starz-stz8">
+    <title lang="en">Beast</title>
+    <desc lang="en">When his brother is at risk, a former MMA champ steps back into the ring for a final battle against a fierce reigning champion.</desc>
+  </programme>
+  <programme start="20270102202600 +0100" stop="20270102221700 +0100" channel="starz-stz8">
+    <title lang="en">The Rhythm Section</title>
+    <desc lang="en">Stephanie learns her family’s fatal crash was no accident and trains with an ex‑MI6 agent for revenge, only to find the truth is not so simple.</desc>
+  </programme>
+  <programme start="20270102221700 +0100" stop="20270102235500 +0100" channel="starz-stz8">
+    <title lang="en">The Last Kiss</title>
+    <desc lang="en">Cursed to foresee the death of anyone she kisses, a girl races to unmask a killer targeting her friends before her crush becomes the next victim.</desc>
+  </programme>
+  <programme start="20270102235500 +0100" stop="20270103030300 +0100" channel="starz-stz8">
+    <title lang="en">King Kong</title>
+    <desc lang="en">Actress Ann Darrow meets Kong, a giant gorilla on a lost island. Captured and brought to New York, Kong must fight for his survival.</desc>
+  </programme>
+  <programme start="20270103030300 +0100" stop="20270103045800 +0100" channel="starz-stz8">
+    <title lang="en">Beast</title>
+    <desc lang="en">When his brother is at risk, a former MMA champ steps back into the ring for a final battle against a fierce reigning champion.</desc>
+  </programme>
+  <programme start="20270103045800 +0100" stop="20270103064900 +0100" channel="starz-stz8">
+    <title lang="en">The Rhythm Section</title>
+    <desc lang="en">Stephanie learns her family’s fatal crash was no accident and trains with an ex‑MI6 agent for revenge, only to find the truth is not so simple.</desc>
+  </programme>
+  <programme start="20270102044900 +0100" stop="20270102061500 +0100" channel="starz-stz9">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
+  </programme>
+  <programme start="20270102061500 +0100" stop="20270102073900 +0100" channel="starz-stz9">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
+  </programme>
+  <programme start="20270102073900 +0100" stop="20270102094100 +0100" channel="starz-stz9">
+    <title lang="en">Collateral</title>
+    <desc lang="en">A meticulous hitman hires a cabbie for a night of five contract kills, pulling the unsuspecting driver into danger that will change them both forever.</desc>
+  </programme>
+  <programme start="20270102094100 +0100" stop="20270102110500 +0100" channel="starz-stz9">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
+  </programme>
+  <programme start="20270102110500 +0100" stop="20270102131000 +0100" channel="starz-stz9">
+    <title lang="en">Hot Fuzz</title>
+    <desc lang="en">When elite cop Nicholas Angel is sent to a sleepy village, suspicious deaths force him and his bumbling partner into action.</desc>
+  </programme>
+  <programme start="20270102131000 +0100" stop="20270102150500 +0100" channel="starz-stz9">
+    <title lang="en">Stomp The Yard</title>
+    <desc lang="en">Struggling to heal after his brother's death, a talented street dancer joins a Southern fraternity's step team to battle for a national championship.</desc>
+  </programme>
+  <programme start="20270102150500 +0100" stop="20270102164500 +0100" channel="starz-stz9">
+    <title lang="en">Baby Mama</title>
+    <desc lang="en">A successful, single businesswoman who dreams of having a baby discovers she's infertile and hires a working class woman to be her unlikely surrogate.</desc>
+  </programme>
+  <programme start="20270102164500 +0100" stop="20270102183600 +0100" channel="starz-stz9">
+    <title lang="en">Life</title>
+    <desc lang="en">In Mississippi, two Black men are framed for murder and sentenced to life in prison. They spend the next 60 years planning their big escape.</desc>
+  </programme>
+  <programme start="20270102183600 +0100" stop="20270102200000 +0100" channel="starz-stz9">
+    <title lang="en">S3 E6 - Nine Nights</title>
+    <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
+  </programme>
+  <programme start="20270102200000 +0100" stop="20270102214000 +0100" channel="starz-stz9">
     <title lang="en">Fall 2: Deadpoint</title>
     <desc lang="en">Grieving her sister Shiloh's death, Jax and Shiloh's friend climb Mount Kwan in Thailand. When a rockslide traps them, Jax must fight to survive.</desc>
   </programme>
-  <programme start="20270101170000 +0100" stop="20270101174700 +0100" channel="starz-stz9">
-    <title lang="en">S1 E1 - Clean Entry</title>
-    <desc lang="en">After a fatal decision costs him his career, Hondo Harrelson gets one shot at redemption: build a brand-new S.W.A.T. unit from LA's overlooked talent.</desc>
-  </programme>
-  <programme start="20270101174700 +0100" stop="20270101183600 +0100" channel="starz-stz9">
-    <title lang="en">S1 E2 - Take the Shot</title>
-    <desc lang="en">Taking point as Scout for the first time, Malik faces an impossible call; one that will haunt him, and the squad, long after the smoke clears.</desc>
-  </programme>
-  <programme start="20270101183600 +0100" stop="20270101192500 +0100" channel="starz-stz9">
-    <title lang="en">S1 E3 - Burn Zone</title>
-    <desc lang="en">When a decision Hondo made comes back to bite him, he realizes someone close to him may already know more than they're letting on.</desc>
-  </programme>
-  <programme start="20270101192500 +0100" stop="20270101201500 +0100" channel="starz-stz9">
-    <title lang="en">S1 E4 - Get Clear</title>
-    <desc lang="en">Called before a Force Review Board after a chaotic ICE raid, Hondo uncovers footage that changes everything he thought he knew about his squad.</desc>
-  </programme>
-  <programme start="20270101201500 +0100" stop="20270101210000 +0100" channel="starz-stz9">
-    <title lang="en">S1 E5 - Molotov Cocktail Attire</title>
-    <desc lang="en">The Exiles race to protect a targeted dignitary at a gala. Malik's growing web of secrets puts him on a collision course with the rest of the team.</desc>
-  </programme>
-  <programme start="20270101210000 +0100" stop="20270101214800 +0100" channel="starz-stz9">
-    <title lang="en">S1 E6 - Hate Crime</title>
-    <desc lang="en">Pulled back undercover by the FBI, Jude infiltrates a white supremacist crew, forcing the Exiles to question if they can still trust him.</desc>
-  </programme>
-  <programme start="20270101214800 +0100" stop="20270101223500 +0100" channel="starz-stz9">
-    <title lang="en">S1 E7 - The Project</title>
-    <desc lang="en">Malik's abrupt transfer sends shockwaves through the squad, but only Hondo and Ethan know just how deep undercover he's about to go.</desc>
-  </programme>
-  <programme start="20270101223500 +0100" stop="20270101232200 +0100" channel="starz-stz9">
-    <title lang="en">S1 E8 - Edgemont</title>
-    <desc lang="en">A school lockdown turns personal when an AI-radicalized student targets his old campus. The Exiles realize the real threat may be wearing a badge.</desc>
-  </programme>
-  <programme start="20270101232200 +0100" stop="20270102001000 +0100" channel="starz-stz9">
-    <title lang="en">S1 E9 - The Vault</title>
-    <desc lang="en">Hondo is pulled into an off-the-books mission after a conspiracy surfaces. As the Exiles close in on the truth, the line between ally and enemy blurs.</desc>
-  </programme>
-  <programme start="20270102001000 +0100" stop="20270102010000 +0100" channel="starz-stz9">
-    <title lang="en">S1 E10 - Hard Exit</title>
-    <desc lang="en">With bodies piling up, Hondo and the Exiles make their final move against the conspiracy that's been hunting S.W.A.T. from the inside.</desc>
-  </programme>
-  <programme start="20270102010000 +0100" stop="20270102020100 +0100" channel="starz-stz9">
-    <title lang="en">S3 E5 - Eclipse</title>
-    <desc lang="en">It's time for the annual Nonconnah County Fair and Uncle Clifford's Rule #111 is in full effect: &quot;The Fair ain't to be missed!&quot;</desc>
-  </programme>
-  <programme start="20270102020100 +0100" stop="20270102032500 +0100" channel="starz-stz9">
+  <programme start="20270102214000 +0100" stop="20270102230100 +0100" channel="starz-stz9">
     <title lang="en">S3 E6 - Nine Nights</title>
     <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
   </programme>
-  <programme start="20270102032500 +0100" stop="20270102044900 +0100" channel="starz-stz9">
+  <programme start="20270102230100 +0100" stop="20270103004600 +0100" channel="starz-stz9">
+    <title lang="en">Get Out</title>
+    <desc lang="en">When a young Black photographer visits his white girlfriend's family estate, he becomes ensnared in the more sinister, real reason for the invitation.</desc>
+  </programme>
+  <programme start="20270103004600 +0100" stop="20270103021000 +0100" channel="starz-stz9">
     <title lang="en">S3 E6 - Nine Nights</title>
     <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
   </programme>
-  <programme start="20270102044900 +0100" stop="20270102061500 +0100" channel="starz-stz9">
+  <programme start="20270103021000 +0100" stop="20270103040000 +0100" channel="starz-stz9">
+    <title lang="en">Fall</title>
+    <desc lang="en">Stranded 2,000 feet at the top of a remote tower, two expert climbers are put to the ultimate test as they desperately fight to survive the elements.</desc>
+  </programme>
+  <programme start="20270103040000 +0100" stop="20270103054000 +0100" channel="starz-stz9">
+    <title lang="en">Fall 2: Deadpoint</title>
+    <desc lang="en">Grieving her sister Shiloh's death, Jax and Shiloh's friend climb Mount Kwan in Thailand. When a rockslide traps them, Jax must fight to survive.</desc>
+  </programme>
+  <programme start="20270103054000 +0100" stop="20270103070500 +0100" channel="starz-stz9">
     <title lang="en">S3 E6 - Nine Nights</title>
     <desc lang="en">What happens at The Fair doesn't always stay at The Fair...</desc>
   </programme>
